@@ -1,0 +1,1449 @@
+<!-- START KASZMIR MEBLE — ROZRYS PRO v5.3 FINAL (PATCH 3B + FIX BLATÓW L/U + FIX DRC GTV + TV65 16MM + CSV SAFE + KM_BRIDGE v3.3, WEBADOR-SAFE) -->
+<!-- UWAGA WDROŻENIOWA WEBADOR: W ustawieniach podstrony /rozrys-pro włącz jednocześnie: Hasło + Ukryj w menu + Ukryj przed wyszukiwarkami (noindex). Nie blokuj w robots.txt. -->
+<div id="km-rozrys-pro-v53" class="kmr-root">
+<style>
+header[data-testid="Header"],.wa-header,.jw-header,.jw-header-container,.jw-menu-wrap,.jw-mobile-menu,.jw-mobile-contact,.jw-mobile-bar,.jw-footer-social,.jw-social-follow{display:none!important}
+html,body{overflow-x:clip!important}
+.kmr-root,.kmr-root *,.kmr-root *::before,.kmr-root *::after{box-sizing:border-box;min-width:0}
+.kmr-root{--kmr-bg:#f6f3ee;--kmr-surface:#ffffff;--kmr-kaszmir:#d5cbbd;--kmr-kaszmir-soft:#ebe5dc;--kmr-dark:#171716;--kmr-ink:#1a1917;--kmr-muted:#5a544c;--kmr-line:#ddd5c9;--kmr-gold:#c8a96e;--kmr-gold-dark:#785923;--kmr-wa:#047857;--kmr-wa-hover:#065f46;--kmr-ok-bg:#edf7f2;--kmr-ok-bd:#9bd1b9;--kmr-ok-tx:#0f5132;--kmr-warn-bg:#f8f2e4;--kmr-warn-bd:#d5be8a;--kmr-warn-tx:#5c4314;--kmr-err-bg:#fdf0f0;--kmr-err-bd:#e2b1b1;--kmr-err-tx:#8a2424;width:100%;max-width:1460px;margin:10px auto 36px;padding:12px;background:var(--kmr-bg);color:var(--kmr-ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;line-height:1.45;border-radius:18px;border:1px solid var(--kmr-line);box-shadow:0 14px 36px rgba(23,23,22,0.06);overflow-x:clip;color-scheme:light only}
+@media (min-width:900px){.kmr-root{padding:18px 20px;margin:16px auto 44px}}
+.kmr-root :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--kmr-gold);outline-offset:2px}
+.kmr-root .kmr-num{font-variant-numeric:tabular-nums}
+.kmr-root .kmr-topbar{background:var(--kmr-dark);color:#f6f3ee;border-radius:14px;padding:14px 16px;border:1px solid rgba(200,169,110,0.42);margin-bottom:12px}
+.kmr-root .kmr-top-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.kmr-root .kmr-brand{display:flex;align-items:center;gap:10px}
+.kmr-root .kmr-sygnet{width:36px;height:36px;border-radius:9px;border:1.5px solid var(--kmr-gold);background:rgba(200,169,110,0.14);color:var(--kmr-gold);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;flex-shrink:0}
+.kmr-root .kmr-title-wrap h1{margin:0;font-size:clamp(15px,2.1vw,20px);font-weight:800;color:#f6f3ee;letter-spacing:-0.01em}
+.kmr-root .kmr-title-sub{font-size:11px;color:var(--kmr-gold);font-weight:700;letter-spacing:0.06em;text-transform:uppercase}
+.kmr-root .kmr-mode-switch{display:inline-flex;flex-wrap:wrap;padding:4px;border-radius:11px;background:rgba(255,255,255,0.08);border:1px solid rgba(200,169,110,0.32);gap:4px}
+.kmr-root .kmr-mode-btn{appearance:none;border:0;background:transparent;color:#d8d1c7;min-height:40px;padding:7px 12px;border-radius:8px;font-size:12px;font-weight:800;cursor:pointer;font-family:inherit}
+.kmr-root .kmr-mode-btn.is-active{background:var(--kmr-gold);color:var(--kmr-dark)}
+.kmr-root .kmr-export-bar{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;padding-top:11px;border-top:1px solid rgba(213,203,189,0.16)}
+.kmr-root .kmr-btn{appearance:none;border:1px solid rgba(213,203,189,0.3);background:rgba(255,255,255,0.08);color:#f6f3ee;border-radius:9px;min-height:44px;padding:7px 12px;font-size:12px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:5px;font-family:inherit}
+.kmr-root .kmr-btn-gold{background:var(--kmr-gold);color:var(--kmr-dark);border-color:var(--kmr-gold)}
+.kmr-root .kmr-btn-wa{background:var(--kmr-wa);color:#ffffff;border-color:var(--kmr-wa)}
+.kmr-root .kmr-import-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--kmr-surface);border:1px solid var(--kmr-line);border-radius:12px;padding:10px 12px;margin-bottom:12px}
+.kmr-root .kmr-import-input{flex:1 1 260px;min-height:46px;padding:7px 11px;border-radius:9px;border:1px solid #cfc5b5;background:#fcfaf7;color:var(--kmr-ink);font-size:16px;font-family:inherit}
+.kmr-root .kmr-btn-dark{appearance:none;border:1px solid var(--kmr-dark);background:var(--kmr-dark);color:var(--kmr-gold);border-radius:9px;min-height:46px;padding:8px 14px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmr-root .kmr-toast{width:100%;font-size:12.5px;font-weight:700;color:var(--kmr-wa)}
+.kmr-root .kmr-grid{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}
+@media (min-width:1080px){.kmr-root .kmr-grid{grid-template-columns:minmax(0,1.15fr) minmax(380px,0.92fr)}.kmr-root .kmr-sticky-col{position:sticky;top:12px}}
+.kmr-root .kmr-card{background:var(--kmr-surface);border:1px solid var(--kmr-line);border-radius:14px;padding:14px;box-shadow:0 6px 20px rgba(23,23,22,0.04);margin-bottom:14px}
+.kmr-root .kmr-card:last-child{margin-bottom:0}
+.kmr-root .kmr-sec-title{margin:0 0 8px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:var(--kmr-gold-dark)}
+.kmr-root .kmr-drc-bar{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.kmr-root .kmr-drc-pill{padding:5px 10px;border-radius:9px;font-size:11.5px;font-weight:700;border:1px solid transparent}
+.kmr-root .kmr-drc-pill.is-ok{background:var(--kmr-ok-bg);border-color:var(--kmr-ok-bd);color:var(--kmr-ok-tx)}
+.kmr-root .kmr-drc-pill.is-warn{background:var(--kmr-warn-bg);border-color:var(--kmr-warn-bd);color:var(--kmr-warn-tx)}
+.kmr-root .kmr-drc-pill.is-err{background:var(--kmr-err-bg);border-color:var(--kmr-err-bd);color:var(--kmr-err-tx)}
+.kmr-root .kmr-view-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.kmr-root .kmr-view-tabs{display:flex;flex-wrap:wrap;gap:5px}
+.kmr-root .kmr-view-btn{appearance:none;border:1px solid var(--kmr-line);background:var(--kmr-bg);color:var(--kmr-ink);border-radius:8px;min-height:42px;padding:6px 11px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmr-root .kmr-view-btn.is-active{background:var(--kmr-dark);color:var(--kmr-gold);border-color:var(--kmr-dark)}
+.kmr-root .kmr-canvas-shell{position:relative;width:100%;background:#faf8f4;border:1px solid var(--kmr-line);border-radius:12px;overflow:hidden}
+.kmr-root .kmr-canvas{display:block;width:100%;height:390px;cursor:pointer;touch-action:pan-y}
+.kmr-root .kmr-sheet-selector{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:9px;padding:8px 10px;border-radius:10px;background:var(--kmr-bg);border:1px solid var(--kmr-line);font-size:12px;font-weight:700}
+.kmr-root .kmr-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
+@media (min-width:640px){.kmr-root .kmr-kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.kmr-root .kmr-kpi{background:var(--kmr-surface);border:1px solid var(--kmr-line);border-radius:12px;padding:10px 12px}
+.kmr-root .kmr-kpi.is-dark{background:var(--kmr-dark);color:#f6f3ee;border-color:rgba(200,169,110,0.5)}
+.kmr-root .kmr-kpi-lbl{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--kmr-muted)}
+.kmr-root .kmr-kpi.is-dark .kmr-kpi-lbl{color:var(--kmr-gold)}
+.kmr-root .kmr-kpi-val{font-size:16px;font-weight:800;margin:2px 0;font-variant-numeric:tabular-nums}
+.kmr-root .kmr-kpi-sub{font-size:11px;color:var(--kmr-muted)}
+.kmr-root .kmr-kpi.is-dark .kmr-kpi-sub{color:#d5cbbd}
+.kmr-root .kmr-presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:11px}
+.kmr-root .kmr-preset-btn{appearance:none;border:1px solid var(--kmr-line);background:var(--kmr-bg);color:var(--kmr-ink);border-radius:9px;min-height:42px;padding:6px 11px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmr-root .kmr-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:12px}
+@media (min-width:480px){.kmr-root .kmr-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kmr-root .kmr-tab-btn{appearance:none;border:1px solid var(--kmr-line);background:var(--kmr-kaszmir-soft);color:var(--kmr-ink);border-radius:9px;min-height:44px;padding:8px 5px;font-size:11.5px;font-weight:700;cursor:pointer;text-align:center;font-family:inherit}
+.kmr-root .kmr-tab-btn.is-active{background:var(--kmr-dark);color:var(--kmr-gold);border-color:var(--kmr-dark)}
+.kmr-root .kmr-pane[hidden]{display:none}
+.kmr-root .kmr-row-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:9px}
+.kmr-root .kmr-row-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:9px}
+.kmr-root .kmr-field{margin-bottom:9px}
+.kmr-root .kmr-field label{display:block;font-size:11.5px;font-weight:700;margin-bottom:3px;color:var(--kmr-ink)}
+.kmr-root .kmr-input,.kmr-root .kmr-select{width:100%;min-height:46px;padding:6px 9px;border-radius:9px;border:1px solid #cfc5b5;background:#fcfaf7;color:var(--kmr-ink);font-size:16px;font-weight:600;font-family:inherit}
+.kmr-root .kmr-check{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 10px;border-radius:9px;border:1px solid var(--kmr-line);background:var(--kmr-bg);font-size:12px;font-weight:600;cursor:pointer;margin-bottom:8px}
+.kmr-root .kmr-check input{width:18px;height:18px;accent-color:var(--kmr-gold-dark);flex-shrink:0}
+.kmr-root .kmr-pill-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
+.kmr-root .kmr-pill-btn{appearance:none;border:1px solid var(--kmr-line);background:var(--kmr-bg);color:var(--kmr-ink);border-radius:999px;min-height:40px;padding:5px 12px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmr-root .kmr-pill-btn.is-active{background:var(--kmr-dark);color:var(--kmr-gold);border-color:var(--kmr-dark)}
+.kmr-root .kmr-balance{padding:8px 10px;border-radius:10px;font-size:11.5px;font-weight:700;margin-bottom:9px;border:1px solid transparent}
+.kmr-root .kmr-balance.is-ok{background:var(--kmr-ok-bg);border-color:var(--kmr-ok-bd);color:var(--kmr-ok-tx)}
+.kmr-root .kmr-balance.is-warn{background:var(--kmr-warn-bg);border-color:var(--kmr-warn-bd);color:var(--kmr-warn-tx)}
+.kmr-root .kmr-balance.is-err{background:var(--kmr-err-bg);border-color:var(--kmr-err-bd);color:var(--kmr-err-tx)}
+.kmr-root .kmr-chips{display:flex;flex-wrap:wrap;gap:5px;padding:8px;border-radius:10px;background:var(--kmr-bg);border:1px solid var(--kmr-line);margin-bottom:9px}
+.kmr-root .kmr-chip{appearance:none;border:1px solid #cfc5b5;background:#ffffff;color:var(--kmr-ink);border-radius:8px;min-height:40px;padding:5px 9px;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmr-root .kmr-chip.is-active{background:var(--kmr-dark);color:var(--kmr-gold);border-color:var(--kmr-gold)}
+.kmr-root .kmr-act-row{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.kmr-root .kmr-act{appearance:none;border:1px solid #cfc5b5;background:var(--kmr-kaszmir-soft);color:var(--kmr-ink);border-radius:8px;min-height:42px;padding:6px 11px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmr-root .kmr-act.is-primary{background:var(--kmr-dark);color:#f6f3ee;border-color:var(--kmr-dark)}
+.kmr-root .kmr-act.is-danger{background:var(--kmr-err-bg);color:var(--kmr-err-tx);border-color:var(--kmr-err-bd)}
+.kmr-root .kmr-act:disabled{opacity:0.42;cursor:not-allowed}
+.kmr-root .kmr-subbox{padding:10px;border-radius:10px;background:var(--kmr-bg);border:1px solid var(--kmr-line)}
+.kmr-root .kmr-table-wrap{width:100%;overflow-x:auto;border:1px solid var(--kmr-line);border-radius:10px}
+.kmr-root .kmr-table{width:100%;border-collapse:collapse;font-size:12px;background:#ffffff}
+.kmr-root .kmr-table th{background:var(--kmr-kaszmir-soft);color:var(--kmr-ink);text-align:left;padding:7px 8px;font-size:11px;font-weight:800;border-bottom:1px solid var(--kmr-line);white-space:nowrap}
+.kmr-root .kmr-table td{padding:6px 8px;border-bottom:1px solid #eee8df;vertical-align:middle}
+.kmr-root .kmr-table tr:last-child td{border-bottom:0}
+.kmr-root .kmr-tag-pur{display:inline-block;padding:2px 7px;border-radius:999px;font-size:10.5px;font-weight:700;background:#fdf6e7;border:1px solid var(--kmr-gold);color:#6b4e16}
+.kmr-root .kmr-modal[hidden]{display:none}
+.kmr-root .kmr-modal{position:fixed;inset:0;z-index:9999;background:rgba(23,23,22,0.82);display:flex;align-items:center;justify-content:center;padding:14px}
+.kmr-root .kmr-modal-box{width:100%;max-width:1240px;max-height:94vh;overflow-y:auto;background:var(--kmr-surface);border-radius:16px;border:1px solid var(--kmr-gold);padding:16px}
+.kmr-root .kmr-modal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.kmr-root .kmr-lupa-canvas{display:block;width:100%;height:520px;border:1px solid var(--kmr-line);border-radius:10px;background:#faf8f4}
+@media print{.kmr-root{margin:0;padding:0;border:0;box-shadow:none;background:#ffffff;max-width:100%}.kmr-root .kmr-export-bar,.kmr-root .kmr-import-bar,.kmr-root .kmr-controls-col,.kmr-root .kmr-view-bar,.kmr-root .kmr-sheet-selector,.kmr-root .kmr-pill-row,.kmr-root .kmr-mode-switch,.kmr-root .kmr-modal{display:none!important}.kmr-root .kmr-grid{display:block!important}.kmr-root .kmr-card{break-inside:avoid;box-shadow:none;border:1px solid #cccccc}}
+</style>
+
+<header class="kmr-topbar">
+  <div class="kmr-top-row">
+    <div class="kmr-brand">
+      <span class="kmr-sygnet" aria-hidden="true">K</span>
+      <div class="kmr-title-wrap">
+        <div class="kmr-title-sub">Panel Warsztatowy • Patch 3B (GTV 84/116/167/199 mm) • CNC 2800×2070 • noindex</div>
+        <h1>Kaszmir Meble — ROZRYS PRO v5.3 (Kuchnie &amp; Szafy • Daro / eRozrys)</h1>
+      </div>
+    </div>
+    <div class="kmr-mode-switch" role="tablist">
+      <button type="button" id="kmrModeKitchen" class="kmr-mode-btn is-active">KUCHNIA PRO</button>
+      <button type="button" id="kmrModeWardrobe" class="kmr-mode-btn">SZAFA MONOLIT</button>
+      <button type="button" id="kmrBtnDemoL" class="kmr-mode-btn">Przykładowa kuchnia L</button>
+    </div>
+  </div>
+  <div class="kmr-export-bar">
+    <button type="button" id="kmrBtnTsv" class="kmr-btn kmr-btn-gold">Kopiuj TSV</button>
+    <button type="button" id="kmrBtnCsv" class="kmr-btn">Eksport .CSV (eRozrys / Daro)</button>
+    <button type="button" id="kmrBtnPrint" class="kmr-btn">Drukuj / PDF</button>
+    <button type="button" id="kmrBtnLink" class="kmr-btn">Kopiuj link #proj</button>
+    <a id="kmrBtnWa" class="kmr-btn kmr-btn-wa" href="https://wa.me/48500310600" target="_blank" rel="noopener noreferrer">WhatsApp (500 310 600)</a>
+    <a id="kmrBtnMail" class="kmr-btn" href="mailto:info@kaszmir-meble.pl?bcc=montaz.glogow@gmail.com">E-mail (z BCC)</a>
+  </div>
+</header>
+
+<section class="kmr-import-bar">
+  <input id="kmrImportInput" class="kmr-import-input" type="text" placeholder="Wklej link #proj=..., kod KM1|... lub całą wiadomość z WhatsApp" />
+  <button type="button" id="kmrBtnImport" class="kmr-btn-dark">Importuj #proj / KM1</button>
+  <div id="kmrToast" class="kmr-toast" role="status" aria-live="polite"></div>
+</section>
+
+<div id="kmrDrcBar" class="kmr-drc-bar" aria-live="polite"></div>
+
+<div class="kmr-grid">
+  <div class="kmr-sticky-col">
+    <section class="kmr-card">
+      <div class="kmr-view-bar">
+        <div id="kmrViewTabs" class="kmr-view-tabs"></div>
+        <button type="button" id="kmrBtnLupa" class="kmr-btn-dark">Lupa Arkusza</button>
+      </div>
+      <div class="kmr-canvas-shell"><canvas id="kmrMainCanvas" class="kmr-canvas"></canvas></div>
+      <div id="kmrSheetBar" class="kmr-sheet-selector" hidden>
+        <label for="kmrSheetSelect">Arkusz CNC (2800×2070 mm, obrzyn 15 mm, rzaz 4 mm):</label>
+        <select id="kmrSheetSelect" class="kmr-select" style="max-width:430px;"></select>
+        <span id="kmrSheetMeta" class="kmr-num"></span>
+      </div>
+    </section>
+    <section id="kmrKpiGrid" class="kmr-kpi-grid"></section>
+  </div>
+
+  <div class="kmr-controls-col">
+    <section id="kmrKitchenPanel" class="kmr-card">
+      <div class="kmr-tabs">
+        <button type="button" class="kmr-tab-btn is-active" data-ktab="1">1. Układ</button>
+        <button type="button" class="kmr-tab-btn" data-ktab="2">2. Szafki</button>
+        <button type="button" class="kmr-tab-btn" data-ktab="3">3. Dekory</button>
+        <button type="button" class="kmr-tab-btn" data-ktab="4">4. Kosztorys</button>
+      </div>
+      <div id="kmrKPane1" class="kmr-pane">
+        <div class="kmr-row-3">
+          <div class="kmr-field"><label for="kmrKLayout">Układ</label><select id="kmrKLayout" class="kmr-select"><option value="I">Prosta (I)</option><option value="L" selected>Narożna (L)</option><option value="U">Układ U</option></select></div>
+          <div class="kmr-field"><label for="kmrKHeight">Sufit (mm)</label><input id="kmrKHeight" class="kmr-input kmr-num" type="number" min="2400" max="2800" step="10" value="2650" /></div>
+          <div class="kmr-field"><label for="kmrKGap">Szczelina</label><select id="kmrKGap" class="kmr-select"><option value="2">2 mm</option><option value="3" selected>3 mm</option></select></div>
+        </div>
+        <div class="kmr-row-3">
+          <div class="kmr-field"><label for="kmrKWallA">Ściana A (mm)</label><input id="kmrKWallA" class="kmr-input kmr-num" type="number" min="1500" max="6000" step="10" value="3200" /></div>
+          <div class="kmr-field" id="kmrKWallBWrap"><label for="kmrKWallB">Ściana B (mm)</label><input id="kmrKWallB" class="kmr-input kmr-num" type="number" min="1400" max="4500" step="10" value="2200" /></div>
+          <div class="kmr-field" id="kmrKWallCWrap"><label for="kmrKWallC">Ściana C (mm)</label><input id="kmrKWallC" class="kmr-input kmr-num" type="number" min="1400" max="4000" step="10" value="1800" /></div>
+        </div>
+        <div class="kmr-row-3">
+          <div class="kmr-field"><label for="kmrKPlinth">Cokół (mm)</label><input id="kmrKPlinth" class="kmr-input kmr-num" type="number" min="0" max="150" step="5" value="100" /></div>
+          <div class="kmr-field"><label for="kmrKBaseH">Korpus dół</label><input id="kmrKBaseH" class="kmr-input kmr-num" type="number" min="680" max="800" step="10" value="720" /></div>
+          <div class="kmr-field"><label for="kmrKSplashH">Międzyblat</label><input id="kmrKSplashH" class="kmr-input kmr-num" type="number" min="500" max="680" step="10" value="580" /></div>
+        </div>
+        <div class="kmr-row-3">
+          <div class="kmr-field"><label for="kmrKBlendTop">Blenda sufit</label><input id="kmrKBlendTop" class="kmr-input kmr-num" type="number" min="0" max="80" step="5" value="30" /></div>
+          <div class="kmr-field"><label for="kmrKBlendLR">Blendy L/P</label><input id="kmrKBlendLR" class="kmr-input kmr-num" type="number" min="0" max="80" step="5" value="30" /></div>
+          <div class="kmr-field"><label for="kmrKIslandW">Wyspa (mm)</label><input id="kmrKIslandW" class="kmr-input kmr-num" type="number" min="1400" max="2600" step="50" value="1800" /></div>
+        </div>
+        <label class="kmr-check"><input id="kmrKDoubleRow" type="checkbox" checked /><span>Zabudowa dwurzędowa pod sufit (Monolit do 280 cm)</span></label>
+        <label class="kmr-check"><input id="kmrKIsland" type="checkbox" /><span>Wyspa kuchenna (blat 4100×900 mm, plecy dekoracyjne 18 mm)</span></label>
+      </div>
+
+      <div id="kmrKPane2" class="kmr-pane" hidden>
+        <div class="kmr-sec-title">Ściana / strefa</div>
+        <div id="kmrKWallPills" class="kmr-pill-row"></div>
+        <div id="kmrKBalance" class="kmr-balance is-ok kmr-num"></div>
+        <div id="kmrKCabChips" class="kmr-chips"></div>
+        <div class="kmr-act-row">
+          <button type="button" id="kmrKAddCab" class="kmr-act is-primary">+ Dodaj</button>
+          <button type="button" id="kmrKMoveL" class="kmr-act">←</button>
+          <button type="button" id="kmrKMoveR" class="kmr-act">→</button>
+          <button type="button" id="kmrKDelCab" class="kmr-act is-danger">Usuń</button>
+        </div>
+        <div class="kmr-subbox">
+          <div class="kmr-field">
+            <label for="kmrKCabType">Typ szafki (11 wariantów)</label>
+            <select id="kmrKCabType" class="kmr-select">
+              <option value="base_drawers">Szuflady 3× GTV Axis Pro (base_drawers)</option>
+              <option value="base_doors">Szafka z drzwiami (base_doors)</option>
+              <option value="base_sink">Szafka zlewowa — PUR 4×, bez HDF (base_sink)</option>
+              <option value="base_hob">Pod indukcję — 1× niska H84 + 2× H167 (base_hob)</option>
+              <option value="base_dw">Zmywarka 60/45 — BEZ korpusu (base_dw)</option>
+              <option value="base_cargo">Cargo dolne 15–30 cm (base_cargo)</option>
+              <option value="base_corner">Narożna + blenda 50 mm (base_corner)</option>
+              <option value="agd_tower">Słupek piekarnik + mikrofala (agd_tower)</option>
+              <option value="fridge_tower">Słupek lodówka (fridge_tower)</option>
+              <option value="pantry_tower">Słupek spiżarnia (pantry_tower)</option>
+              <option value="island_drawers">Wyspa szuflady (island_drawers)</option>
+            </select>
+          </div>
+          <div class="kmr-row-2">
+            <div class="kmr-field"><label for="kmrKCabW">Szerokość (mm)</label><input id="kmrKCabW" class="kmr-input kmr-num" type="number" min="150" max="1200" step="10" value="600" /></div>
+            <div class="kmr-field" id="kmrKDrwHWrap">
+              <label for="kmrKDrwH">Wys. tyłu GTV 16 mm (katalog)</label>
+              <select id="kmrKDrwH" class="kmr-select">
+                <option value="84">84 mm (A — niska)</option>
+                <option value="116">116 mm (B — średnia)</option>
+                <option value="167" selected>167 mm (C — wysoka)</option>
+                <option value="199">199 mm (D — garnkowa)</option>
+              </select>
+            </div>
+          </div>
+          <div class="kmr-field" id="kmrKUpperWrap">
+            <label for="kmrKCabUpper">Zabudowa górna</label>
+            <select id="kmrKCabUpper" class="kmr-select">
+              <option value="upper_double">Dwurzędowa pod sufit (upper_double)</option>
+              <option value="upper_single">Pojedyncza (upper_single)</option>
+              <option value="upper_hood">Okapowa (upper_hood)</option>
+              <option value="upper_glass">Witryna szkło + LED (upper_glass)</option>
+              <option value="upper_lift">Klapy podnoszone (upper_lift)</option>
+              <option value="upper_window">Okno — bez szafek (upper_window)</option>
+              <option value="upper_none">Brak (upper_none)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="kmrKPane3" class="kmr-pane" hidden>
+        <div class="kmr-field"><label for="kmrKDecBody">Korpusy 18 mm</label><select id="kmrKDecBody" class="kmr-select"></select></div>
+        <div class="kmr-field"><label for="kmrKDecLower">Fronty dolne 18 mm</label><select id="kmrKDecLower" class="kmr-select"></select></div>
+        <div class="kmr-field"><label for="kmrKDecUpper">Fronty górne 18 mm</label><select id="kmrKDecUpper" class="kmr-select"></select></div>
+        <div class="kmr-field"><label for="kmrKDecTop">Blat laminowany 38 mm</label><select id="kmrKDecTop" class="kmr-select"></select></div>
+        <div class="kmr-row-2">
+          <div class="kmr-field"><label for="kmrKHardware">Okucia</label><select id="kmrKHardware" class="kmr-select"><option value="gtv_pro" selected>GTV Axis Pro + Silento Pro</option><option value="blum">Blum (opcja +18%)</option></select></div>
+          <div class="kmr-field"><label for="kmrKLed">COB LED</label><select id="kmrKLed" class="kmr-select"><option value="off">Brak</option><option value="3000k" selected>COB LED 3000K</option><option value="4000k">COB LED 4000K</option></select></div>
+        </div>
+        <label class="kmr-check"><input id="kmrKGrainLock" type="checkbox" checked /><span>Blokada słoja CNC dla dekorów drewnopodobnych</span></label>
+      </div>
+
+      <div id="kmrKPane4" class="kmr-pane" hidden>
+        <div class="kmr-sec-title">Stawki warsztatowe (Daro / Hurtownia)</div>
+        <div class="kmr-row-2">
+          <div class="kmr-field"><label for="kmrR18">Arkusz 18 mm (zł)</label><input id="kmrR18" class="kmr-input kmr-num" type="number" value="310" /></div>
+          <div class="kmr-field"><label for="kmrR16">Arkusz 16 mm (zł)</label><input id="kmrR16" class="kmr-input kmr-num" type="number" value="250" /></div>
+          <div class="kmr-field"><label for="kmrRHdf">HDF 3 mm (zł/ark.)</label><input id="kmrRHdf" class="kmr-input kmr-num" type="number" value="95" /></div>
+          <div class="kmr-field"><label for="kmrRTop">Blat 38 mm (zł/mb)</label><input id="kmrRTop" class="kmr-input kmr-num" type="number" value="240" /></div>
+          <div class="kmr-field"><label for="kmrRPur">PUR (zł/mb)</label><input id="kmrRPur" class="kmr-input kmr-num" type="number" value="9.5" step="0.5" /></div>
+          <div class="kmr-field"><label for="kmrRDrw">Szuflada kpl. (zł)</label><input id="kmrRDrw" class="kmr-input kmr-num" type="number" value="185" /></div>
+          <div class="kmr-field"><label for="kmrRHinge">Zawias (zł)</label><input id="kmrRHinge" class="kmr-input kmr-num" type="number" value="18" /></div>
+          <div class="kmr-field"><label for="kmrRLabor">Montaż/roboc. (zł/mb)</label><input id="kmrRLabor" class="kmr-input kmr-num" type="number" value="1450" /></div>
+        </div>
+        <label class="kmr-check"><input id="kmrKBundle" type="checkbox" /><span>Pakiet Kuchnia + Szafa (−6%)</span></label>
+        <label class="kmr-check"><input id="kmrKOver50" type="checkbox" /><span>Trasa powyżej 50 km (Nowa Sól, Zielona Góra, Wrocław • +450 zł)</span></label>
+        <div id="kmrCostNote" class="kmr-subbox kmr-num" style="font-size:11.5px;"></div>
+      </div>
+    </section>
+
+    <section id="kmrWardrobePanel" class="kmr-card" hidden>
+      <div class="kmr-sec-title">5 Presetów Szaf Monolit (do 280 cm)</div>
+      <div class="kmr-presets">
+        <button type="button" class="kmr-preset-btn" data-wpreset="tv65">TV 65" 350×250×55</button>
+        <button type="button" class="kmr-preset-btn" data-wpreset="hall">Siedzisko 200×250×45</button>
+        <button type="button" class="kmr-preset-btn" data-wpreset="niche">Wnęka 240×275</button>
+        <button type="button" class="kmr-preset-btn" data-wpreset="walkin">Garderoba 300×280</button>
+        <button type="button" class="kmr-preset-btn" data-wpreset="util">Gospodarcza 160×270</button>
+      </div>
+      <div class="kmr-row-3">
+        <div class="kmr-field"><label for="kmrWW">Szer. (mm)</label><input id="kmrWW" class="kmr-input kmr-num" type="number" min="800" max="5000" step="10" value="2400" /></div>
+        <div class="kmr-field"><label for="kmrWH">Wys. (mm)</label><input id="kmrWH" class="kmr-input kmr-num" type="number" min="2000" max="2800" step="10" value="2750" /></div>
+        <div class="kmr-field"><label for="kmrWD">Gł. (mm)</label><input id="kmrWD" class="kmr-input kmr-num" type="number" min="400" max="700" step="10" value="600" /></div>
+      </div>
+      <div class="kmr-row-3">
+        <div class="kmr-field"><label for="kmrWPlinth">Cokół (0–150)</label><input id="kmrWPlinth" class="kmr-input kmr-num" type="number" min="0" max="150" step="5" value="100" /></div>
+        <div class="kmr-field"><label for="kmrWTopH">Podział górny (mm)</label><input id="kmrWTopH" class="kmr-input kmr-num" type="number" min="0" max="750" step="10" value="0" /></div>
+        <div class="kmr-field"><label for="kmrWBlend">Blendy L/P/G</label><input id="kmrWBlend" class="kmr-input kmr-num" type="number" min="0" max="60" step="5" value="20" /></div>
+      </div>
+      <div class="kmr-row-2">
+        <div class="kmr-field"><label for="kmrWBack">Plecy szafy</label><select id="kmrWBack" class="kmr-select"><option value="hdf3" selected>HDF 3 mm (listwa H pow. 2040)</option><option value="p18">Płyta 18 mm (pełna)</option></select></div>
+        <div class="kmr-field"><label for="kmrWHw">Okucia</label><select id="kmrWHw" class="kmr-select"><option value="gtv_pro" selected>GTV Silento Pro + Axis Pro</option><option value="blum">Blum (opcja +18%)</option></select></div>
+      </div>
+      <div class="kmr-row-2">
+        <div class="kmr-field"><label for="kmrWDecFront">Fronty 18 mm</label><select id="kmrWDecFront" class="kmr-select"></select></div>
+        <div class="kmr-field"><label for="kmrWDecBody">Korpusy 18 mm</label><select id="kmrWDecBody" class="kmr-select"></select></div>
+      </div>
+      <div class="kmr-sec-title">Kolumny szafy (edycja pojedynczych kolumn)</div>
+      <div id="kmrWColChips" class="kmr-chips"></div>
+      <div class="kmr-act-row">
+        <button type="button" id="kmrWAddCol" class="kmr-act is-primary">+ Kolumna</button>
+        <button type="button" id="kmrWDelCol" class="kmr-act is-danger">Usuń kolumnę</button>
+      </div>
+      <div class="kmr-subbox">
+        <div class="kmr-row-2">
+          <div class="kmr-field"><label for="kmrWColW">Szer. kolumny (mm)</label><input id="kmrWColW" class="kmr-input kmr-num" type="number" min="350" max="1400" step="10" value="600" /></div>
+          <div class="kmr-field"><label for="kmrWColRole">Strefa / Wnętrze</label><select id="kmrWColRole" class="kmr-select"><option value="shelves">Półki (5 szt.)</option><option value="hang_drw">Drążek + 3 szuflady GTV</option><option value="tv65">Strefa TV 65" (plecy 18 mm VESA + RTV)</option><option value="bench">Siedzisko przedpokój (460 mm)</option></select></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<section class="kmr-card" style="margin-top:14px;">
+  <div class="kmr-sec-title">Rozpiska Formatek CNC (2800×2070 mm • Obrzyn 15 mm • Rzaz 4 mm • GTV 16 mm: 84/116/167/199)</div>
+  <div id="kmrPartFilters" class="kmr-pill-row"></div>
+  <div class="kmr-table-wrap">
+    <table class="kmr-table kmr-num">
+      <thead><tr><th>#</th><th>Moduł</th><th>Element</th><th>Grupa</th><th>Dekor</th><th>Gr.</th><th>Dł. (mm)</th><th>Szer. (mm)</th><th>Szt.</th><th>Słój</th><th>Okleina PUR</th><th>PUR (mb)</th></tr></thead>
+      <tbody id="kmrPartsBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<div class="kmr-grid" style="margin-top:14px;">
+  <section class="kmr-card">
+    <div class="kmr-sec-title">Zestawienie obrzeża PUR i arkuszy wg dekorów (Daro / Hurtownia)</div>
+    <div class="kmr-table-wrap">
+      <table class="kmr-table kmr-num">
+        <thead><tr><th>Dekor</th><th>Gr.</th><th>Arkusze 2800×2070</th><th>Wykorzystanie</th><th>Obrzeże PUR (mb)</th></tr></thead>
+        <tbody id="kmrPurBody"></tbody>
+      </table>
+    </div>
+  </section>
+  <section class="kmr-card">
+    <div class="kmr-sec-title">Karta BOM — Zestawienie Okuć, Systemów i Akcesoriów</div>
+    <div class="kmr-table-wrap">
+      <table class="kmr-table kmr-num">
+        <thead><tr><th>Kategoria</th><th>Pozycja / Specyfikacja</th><th>Ilość</th><th>Jedn.</th></tr></thead>
+        <tbody id="kmrBomBody"></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<div id="kmrLupaModal" class="kmr-modal" role="dialog" aria-modal="true" aria-labelledby="kmrLupaTitle" hidden>
+  <div class="kmr-modal-box">
+    <div class="kmr-modal-head">
+      <div><div class="kmr-sec-title" style="margin-bottom:2px;">Lupa Arkusza CNC • 2800 × 2070 mm (pole 2770 × 2040 mm)</div><strong id="kmrLupaTitle" class="kmr-num">Arkusz #1</strong></div>
+      <div style="display:flex;gap:8px;align-items:center;"><select id="kmrLupaSelect" class="kmr-select" style="width:auto;min-width:250px;"></select><button type="button" id="kmrLupaClose" class="kmr-btn-dark">Zamknij</button></div>
+    </div>
+    <canvas id="kmrLupaCanvas" class="kmr-lupa-canvas"></canvas>
+    <div id="kmrLupaLegend" style="margin-top:10px;font-size:12px;" class="kmr-num"></div>
+  </div>
+</div>
+
+<script id="km-rozrys-script-v53">
+(function (win, doc) {
+  "use strict";
+  var root = doc.getElementById("km-rozrys-pro-v53");
+  if (!root) { return; }
+
+  function lt(a, b) { return Math.sign(b - a) === 1; }
+  function le(a, b) { return Math.sign(a - b) !== 1; }
+  function gt(a, b) { return Math.sign(a - b) === 1; }
+  function ge(a, b) { return Math.sign(b - a) !== 1; }
+  function parseIntSafe(raw, fallback) { var n = parseInt(raw, 10); return isNaN(n) ? fallback : n; }
+  function parseFloatSafe(raw, fallback) { var n = parseFloat(raw); return isNaN(n) ? fallback : n; }
+
+  var DECORS = [
+    { id: "5981 BS", name: "Kronospan 5981 BS Kaszmir Mat", hex: "#d5cbbd", wood: false },
+    { id: "5982 BS", name: "Kronospan 5982 BS Muszla", hex: "#ddd3c5", wood: false },
+    { id: "U702 ST9", name: "Egger U702 ST9 Kaszmir", hex: "#d2c8ba", wood: false },
+    { id: "8685 BS", name: "Kronospan 8685 BS Biały Mat", hex: "#f4f3ef", wood: false },
+    { id: "W1100 ST9", name: "Egger W1100 ST9 Biały Alpejski", hex: "#f5f5f2", wood: false },
+    { id: "K003 PW", name: "Kronospan K003 PW Dąb Craft Złoty", hex: "#a47a49", wood: true },
+    { id: "K105 PW", name: "Kronospan K105 PW Dąb Surowy", hex: "#c8b08c", wood: true },
+    { id: "K365 PW", name: "Kronospan K365 PW Dąb Evoke", hex: "#b89b74", wood: true },
+    { id: "H1385 ST40", name: "Egger H1385 ST40 Dąb Casella", hex: "#b3926b", wood: true },
+    { id: "H1180 ST37", name: "Egger H1180 ST37 Dąb Halifax", hex: "#b68c5e", wood: true },
+    { id: "H3730 ST10", name: "Egger H3730 ST10 Hikora Naturalna", hex: "#b99164", wood: true },
+    { id: "K521 SU", name: "Kronospan K521 SU Szałwia Mat", hex: "#8e9a8c", wood: false },
+    { id: "K520 SU", name: "Kronospan K520 SU Ciemny Szmaragd", hex: "#2f4f44", wood: false },
+    { id: "U606 ST9", name: "Egger U606 ST9 Zieleń Leśna", hex: "#4f6253", wood: false },
+    { id: "0164 PE", name: "Kronospan 0164 PE Antracyt Mat", hex: "#3d4044", wood: false },
+    { id: "U164 PE", name: "Swiss Krono U164 PE Antracytowy Mat", hex: "#383b3e", wood: false },
+    { id: "U963 ST9", name: "Egger U963 ST9 Szary Diamentowy", hex: "#4a4d50", wood: false },
+    { id: "0190 PE", name: "Kronospan 0190 PE Czarny Mat", hex: "#222325", wood: false },
+    { id: "0190 AF", name: "Kronospan 0190 AF Czarny Anti-FP", hex: "#1c1d1f", wood: false }
+  ];
+
+  var TOP_DECORS = [
+    { id: "K003 FP", name: "Kronospan K003 FP Dąb Craft Złoty (38 mm)", hex: "#9f7545" },
+    { id: "K365 FP", name: "Kronospan K365 FP Dąb Evoke (38 mm)", hex: "#b5936a" },
+    { id: "K023 SU", name: "Kronospan K023 SU Venato Marmur (38 mm)", hex: "#f1efe9" },
+    { id: "K217 GM", name: "Kronospan K217 GM Andromeda Biała (38 mm)", hex: "#f4f4f2" },
+    { id: "K218 GM", name: "Kronospan K218 GM Andromeda Czarna (38 mm)", hex: "#212326" },
+    { id: "D30090 TO", name: "Swiss Krono D30090 TO Beton Szary (38 mm)", hex: "#9a9b9d" }
+  ];
+
+  function normalizeDecorId(code) {
+    var raw = String(code || "").trim();
+    var map = {
+      "kashmir_5981": "5981 BS", "5981BS": "5981 BS",
+      "oak_craft_k003": "K003 PW", "K003PW": "K003 PW",
+      "oak_raw_k105": "K105 PW", "K105PW": "K105 PW",
+      "oak_casella_h1385": "H1385 ST40", "oak_evoke_k365": "K365 PW",
+      "white_8685": "8685 BS", "8685 SM": "8685 BS", "8685SM": "8685 BS", "8685BS": "8685 BS",
+      "sage_u164": "K521 SU", "sage_k521": "K521 SU",
+      "anthracite_0190": "0190 AF", "0190 AG": "0190 AF", "0190AG": "0190 AF",
+      "H3730": "H3730 ST10", "K217": "K217 GM", "calacatta_white": "K023 SU",
+      "anthracite_top": "K218 GM"
+    };
+    return map[raw] || raw;
+  }
+
+  function normalizeTopId(code) {
+    var raw = String(code || "").trim();
+    var map = {
+      "oak_craft_k003": "K003 FP", "K003FP": "K003 FP",
+      "calacatta_white": "K023 SU", "K023SU": "K023 SU",
+      "oak_raw_k105": "K365 FP", "K217": "K217 GM", "anthracite_top": "K218 GM"
+    };
+    return map[raw] || raw;
+  }
+
+  function getGtvBackHeightMm(nominal) {
+    var h = parseIntSafe(nominal, 167);
+    if (h === 84 || h === 86) { return 84; }
+    if (h === 116 || h === 120) { return 116; }
+    if (h === 167 || h === 168) { return 167; }
+    if (h === 199 || h === 200) { return 199; }
+    return 167;
+  }
+
+  function encodeB64Url(obj) {
+    var bytes = new TextEncoder().encode(JSON.stringify(obj)), bin = "";
+    for (var i = 0; lt(i, bytes.length); i += 1) { bin += String.fromCharCode(bytes[i]); }
+    return win.btoa(bin).replace(/\+/g, "-").replace(new RegExp("/", "g"), "_").replace(/=+$/g, "");
+  }
+
+  function decodeB64Url(str) {
+    var b64 = String(str || "").replace(/-/g, "+").replace(/_/g, "/");
+    while (b64.length % 4 !== 0) { b64 += "="; }
+    var bin = win.atob(b64), bytes = new Uint8Array(bin.length);
+    for (var i = 0; lt(i, bin.length); i += 1) { bytes[i] = bin.charCodeAt(i); }
+    return JSON.parse(new TextDecoder().decode(bytes));
+  }
+
+  win.KM_BRIDGE = {
+    version: "3.3",
+    isLt: lt, isLte: le, isGt: gt, isGte: ge,
+    normalizeDecorId: normalizeDecorId, normalizeTopId: normalizeTopId,
+    encodeProjHash: encodeB64Url, decodeProjHash: decodeB64Url,
+    getGtvBackHeightMm: getGtvBackHeightMm
+  };
+
+  var CAB_NAMES = {
+    base_drawers: "Szuflady 3× Axis Pro", base_doors: "Szafka z drzwiami",
+    base_sink: "Szafka zlewowa", base_hob: "Pod indukcję (H84+2×H167)",
+    base_dw: "Zmywarka", base_cargo: "Cargo dolne", base_corner: "Narożna + blenda",
+    agd_tower: "Słupek AGD", fridge_tower: "Słupek Lodówka", pantry_tower: "Słupek Spiżarnia",
+    island_drawers: "Wyspa Szuflady"
+  };
+
+  var WALL_NAMES = { A: "Ściana A", B: "Ściana B", C: "Ściana C", ISLAND: "Wyspa" };
+  var SHEET_W = 2800, SHEET_H = 2070, TRIM = 15, USE_W = 2770, USE_H = 2040, KERF = 4;
+
+  var seq = 1;
+  function nextId() { seq += 1; return "id" + seq; }
+  function mkCab(type, w, upper, drwH, accent) {
+    return { id: nextId(), type: type, w: w, upper: upper || "upper_double", drwH: getGtvBackHeightMm(drwH || 167), accent: accent || "default" };
+  }
+  function mkCol(w, role) { return { id: nextId(), w: w, role: role || "shelves" }; }
+  function findDecor(id) {
+    var nid = normalizeDecorId(id);
+    for (var i = 0; lt(i, DECORS.length); i += 1) { if (DECORS[i].id === nid) { return DECORS[i]; } }
+    return DECORS[0];
+  }
+  function findTopDecor(id) {
+    var nid = normalizeTopId(id);
+    for (var i = 0; lt(i, TOP_DECORS.length); i += 1) { if (TOP_DECORS[i].id === nid) { return TOP_DECORS[i]; } }
+    return TOP_DECORS[0];
+  }
+
+  var state = {
+    mode: "kitchen", ktab: "1", view: "front", partFilter: "ALL", activeSheetIdx: 0,
+    rates: { sheet18: 310, sheet16: 250, hdf3: 95, top38: 240, purMb: 9.5, drawerSet: 185, hinge: 18, laborMb: 1450 },
+    kitchen: {
+      layout: "L", wallA: 3200, wallB: 2200, wallC: 1800, h: 2650, plinth: 100, baseH: 720, splashH: 580,
+      blendTop: 30, blendLR: 30, gap: 3, doubleRow: true, island: false, islandW: 1800,
+      decorBody: "8685 BS", decorLower: "5981 BS", decorUpper: "5981 BS", decorTop: "K003 FP",
+      hardware: "gtv_pro", ledMode: "3000k", grainLock: true, bundle: false, over50: false,
+      activeWall: "A", selectedCabId: "",
+      walls: {
+        A: [mkCab("agd_tower", 600, "upper_double", 167), mkCab("base_drawers", 600, "upper_double", 167), mkCab("base_hob", 800, "upper_hood", 167), mkCab("base_dw", 600, "upper_double", 167), mkCab("base_sink", 540, "upper_double", 167)],
+        B: [mkCab("base_corner", 900, "upper_double", 167), mkCab("base_drawers", 600, "upper_glass", 167)],
+        C: [mkCab("base_doors", 600, "upper_none", 167), mkCab("base_cargo", 300, "upper_none", 167)],
+        ISLAND: [mkCab("island_drawers", 600, "upper_none", 167), mkCab("island_drawers", 600, "upper_none", 167), mkCab("island_drawers", 600, "upper_none", 167)]
+      }
+    },
+    wardrobe: {
+      w: 2400, h: 2750, d: 600, plinth: 100, topH: 0, blend: 20, backType: "hdf3", hardware: "gtv_pro",
+      decorFront: "5981 BS", decorBody: "8685 BS", selectedColId: "",
+      cols: [mkCol(600, "shelves"), mkCol(600, "hang_drw"), mkCol(600, "hang_drw"), mkCol(600, "shelves")]
+    }
+  };
+  state.kitchen.selectedCabId = state.kitchen.walls.A[0].id;
+  state.wardrobe.selectedColId = state.wardrobe.cols[0].id;
+  var lastCalc = null;
+
+  function isTower(t) { return t === "agd_tower" || t === "fridge_tower" || t === "pantry_tower"; }
+  function getActiveWalls() {
+    var list = ["A"];
+    if (state.kitchen.layout === "L" || state.kitchen.layout === "U") { list.push("B"); }
+    if (state.kitchen.layout === "U") { list.push("C"); }
+    if (state.kitchen.island) { list.push("ISLAND"); }
+    return list;
+  }
+  function sumWall(wk) { var arr = state.kitchen.walls[wk] || [], s = 0; for (var i = 0; lt(i, arr.length); i += 1) { s += arr[i].w; } return s; }
+  function wallTarget(wk) { if (wk === "A") { return state.kitchen.wallA; } if (wk === "B") { return state.kitchen.wallB; } if (wk === "C") { return state.kitchen.wallC; } return state.kitchen.islandW; }
+  function getWallBal(wk) {
+    var cabs = sumWall(wk), tgt = wallTarget(wk), corner = (wk === "B" || wk === "C") ? 650 : 0;
+    var bl = wk === "A" ? (state.kitchen.layout === "I" ? state.kitchen.blendLR * 2 : (state.kitchen.layout === "L" ? state.kitchen.blendLR : 0)) : (wk === "ISLAND" ? 0 : state.kitchen.blendLR);
+    var used = cabs + corner + bl, diff = tgt - used;
+    return { cabs: cabs, corner: corner, bl: bl, used: used, tgt: tgt, diff: diff, status: lt(diff, 0) ? "err" : (gt(diff, 60) ? "warn" : "ok") };
+  }
+  function ensureKitchenSel() {
+    var act = getActiveWalls();
+    if (act.indexOf(state.kitchen.activeWall) === -1) { state.kitchen.activeWall = "A"; }
+    var arr = state.kitchen.walls[state.kitchen.activeWall];
+    if (!arr || arr.length === 0) { state.kitchen.walls[state.kitchen.activeWall] = [mkCab("base_drawers", 600, "upper_double", 167)]; arr = state.kitchen.walls[state.kitchen.activeWall]; }
+    var ok = false;
+    for (var i = 0; lt(i, arr.length); i += 1) { if (arr[i].id === state.kitchen.selectedCabId) { ok = true; break; } }
+    if (!ok) { state.kitchen.selectedCabId = arr[0].id; }
+  }
+  function getSelCab() {
+    ensureKitchenSel();
+    var arr = state.kitchen.walls[state.kitchen.activeWall];
+    for (var i = 0; lt(i, arr.length); i += 1) { if (arr[i].id === state.kitchen.selectedCabId) { return { wk: state.kitchen.activeWall, arr: arr, idx: i, cab: arr[i] }; } }
+    return { wk: state.kitchen.activeWall, arr: arr, idx: 0, cab: arr[0] };
+  }
+  function getSelCol() {
+    var cols = state.wardrobe.cols;
+    for (var i = 0; lt(i, cols.length); i += 1) { if (cols[i].id === state.wardrobe.selectedColId) { return { idx: i, col: cols[i] }; } }
+    state.wardrobe.selectedColId = cols[0].id;
+    return { idx: 0, col: cols[0] };
+  }
+
+  function addGtvDrawerParts(addP, drc, mName, dec16, lw, cabDepthMm, guideLen, nominalH, qty, labelExtra) {
+    var dBotW = Math.max(150, lw - 75);
+    var dBackW = Math.max(140, lw - 87);
+    var dBotD = Math.max(220, guideLen - 24);
+    var dBackH = getGtvBackHeightMm(nominalH);
+    addP(mName, "Dno szuflady GTV 16 mm (Lw-75) " + labelExtra, "Szuflady 16 mm", dec16, 16, dBotD, dBotW, qty, "NIE", "Brak", 0, 0, 0, 0, 0);
+    addP(mName, "Tył szuflady GTV 16 mm (Lw-87, H" + dBackH + ") " + labelExtra, "Szuflady 16 mm", dec16, 16, dBackW, dBackH, qty, "NIE", "PUR 1L (góra)", dBackW, 1, 0, 0, 0);
+    if (gt(guideLen, cabDepthMm - 20)) {
+      drc.push({ lvl: "err", txt: "DRC GTV " + mName + ": prowadnica NL=" + guideLen + " mm za długa względem głębokości korpusu " + cabDepthMm + " mm." });
+    }
+    if (gt(lw, 964)) {
+      drc.push({ lvl: "warn", txt: "DRC GTV " + mName + ": światło " + lw + " mm przekracza zalecane 964 mm (korpus 1000 mm)." });
+    }
+  }
+
+  function computeKitchen() {
+    var k = state.kitchen, parts = [], drc = [];
+    var decBody = findDecor(k.decorBody), decLow = findDecor(k.decorLower), decUp = findDecor(k.decorUpper), decTop = findTopDecor(k.decorTop);
+    var dec16 = { id: "chip16_drw", name: "Płyta 16 mm Szuflady", hex: "#54585e", wood: false };
+    var decHdf = { id: "hdf3_white", name: "HDF 3 mm Plecy", hex: "#f2f0eb", wood: false };
+    var drawers = 0, hinges = 0, feet = 0, rectifiers = 0, cutouts = 0, ledMb = 0, topMb600 = 0, topMb900 = 0;
+
+    function addP(mod, elem, grp, dec, th, len, wid, qty, grain, purTxt, purMmPerPc, e1, e2, e3, e4) {
+      parts.push({
+        idx: parts.length + 1, mod: mod, elem: elem, grp: grp, decorId: dec.id, decorName: dec.name, decorHex: dec.hex,
+        thick: th, len: Math.round(len), wid: Math.round(wid), qty: qty, grain: grain, purTxt: purTxt,
+        purMb: Math.round((purMmPerPc * qty) / 10) / 100,
+        eL1: e1 || 0, eL2: e2 || 0, eW1: e3 || 0, eW2: e4 || 0
+      });
+    }
+
+    if (gt(k.h, 2800)) { drc.push({ lvl: "err", txt: "Wysokość przekracza 2800 mm." }); }
+    else { drc.push({ lvl: "ok", txt: "Monolit " + k.h + " mm w granicach arkusza 2800 mm." }); }
+
+    var upperY0 = k.plinth + k.baseH + 38 + k.splashH;
+    var upAvail = Math.max(460, k.h - upperY0 - k.blendTop);
+    var r1H = k.doubleRow ? Math.min(760, Math.round(upAvail * 0.62)) : Math.min(840, upAvail);
+    var r2H = k.doubleRow ? Math.max(220, upAvail - r1H) : 0;
+    var gUp = (k.grainLock && decUp.wood) ? "TAK" : "NIE";
+
+    var actW = getActiveWalls();
+    for (var wi = 0; lt(wi, actW.length); wi += 1) {
+      var wk = actW[wi], bal = getWallBal(wk);
+      if (bal.status === "err") { drc.push({ lvl: "err", txt: WALL_NAMES[wk] + ": przepełnienie " + Math.abs(bal.diff) + " mm." }); }
+      else if (bal.status === "warn") { drc.push({ lvl: "warn", txt: WALL_NAMES[wk] + ": wolny luz " + bal.diff + " mm." }); }
+      else { drc.push({ lvl: "ok", txt: WALL_NAMES[wk] + ": bilans idealny (" + bal.used + "/" + bal.tgt + " mm)." }); }
+
+      var arr = k.walls[wk], runTop = 0;
+      for (var i = 0; lt(i, arr.length); i += 1) {
+        var c = arr[i], mName = wk + "#" + (i + 1) + " " + (CAB_NAMES[c.type] || c.type);
+        var lw = Math.max(114, c.w - 36), isIsl = (wk === "ISLAND" || c.type === "island_drawers"), cabD = 540;
+        var cabDecLow = (c.accent && c.accent !== "default") ? findDecor(c.accent) : decLow;
+        var cabDecUp = (c.accent && c.accent !== "default") ? findDecor(c.accent) : decUp;
+        var gCabLow = (k.grainLock && cabDecLow.wood) ? "TAK" : "NIE";
+        var gCabUp = (k.grainLock && cabDecUp.wood) ? "TAK" : "NIE";
+
+        if (c.type === "base_dw") {
+          runTop += c.w;
+          var dwW = c.w - k.gap * 2, dwH = k.baseH - 4;
+          addP(mName, "Front zmywarki (BEZ korpusu i HDF)", "Fronty 18 mm", cabDecLow, 18, dwH, dwW, 1, gCabLow, "PUR 4×", (dwH + dwW) * 2, 1, 1, 1, 1);
+          if (gt(k.plinth, 4)) { addP(mName, "Odcinek cokołu zmywarki", "Blendy i Cokoły", cabDecLow, 18, c.w, k.plinth - 4, 1, "NIE", "PUR 1L", c.w, 1, 0, 0, 0); }
+        } else if (isTower(c.type)) {
+          var tH = k.h - k.plinth - k.blendTop; feet += 4;
+          addP(mName, "Bok słupka", "Korpusy 18 mm", decBody, 18, tH, 580, 2, "NIE", "PUR 1L", tH, 1, 0, 0, 0);
+          addP(mName, "Wieniec dolny/górny", "Korpusy 18 mm", decBody, 18, lw, 580, 2, "NIE", "PUR 1L", lw, 1, 0, 0, 0);
+          addP(mName, "Półka konstrukcyjna", "Korpusy 18 mm", decBody, 18, lw, 530, c.type === "pantry_tower" ? 5 : 3, "NIE", "PUR 1L", lw, 1, 0, 0, 0);
+          addP(mName, "Plecy HDF 3 mm (bez strefy AGD)", "Plecy HDF 3 mm", decHdf, 3, Math.round(tH * 0.55), c.w - 6, 1, "NIE", "Brak", 0, 0, 0, 0, 0);
+          var fW = c.w - k.gap * 2, fLowH = k.baseH - 4, fHighH = c.type === "agd_tower" ? Math.max(300, tH - k.baseH - 980) : Math.max(400, tH - fLowH - k.gap);
+          addP(mName, "Front dolny słupka", "Fronty 18 mm", cabDecLow, 18, fLowH, fW, 1, gCabLow, "PUR 4×", (fLowH + fW) * 2, 1, 1, 1, 1);
+          addP(mName, "Front górny słupka", "Fronty 18 mm", cabDecUp, 18, fHighH, fW, 1, gCabUp, "PUR 4×", (fHighH + fW) * 2, 1, 1, 1, 1);
+          if (gt(k.blendTop, 0)) { addP(mName, "Blenda podsufitowa", "Blendy i Cokoły", cabDecUp, 18, c.w, k.blendTop, 1, gUp, "PUR 4×", (c.w + k.blendTop) * 2, 1, 1, 1, 1); }
+          hinges += gt(fHighH, 1500) ? 6 : 4;
+          if (gt(fHighH, 2350)) { rectifiers += 2; }
+        } else {
+          runTop += c.w; feet += 4;
+          addP(mName, "Bok korpusu dolnego", "Korpusy 18 mm", decBody, 18, k.baseH, cabD, 2, "NIE", "PUR 1L", k.baseH, 1, 0, 0, 0);
+          if (c.type === "base_sink") {
+            cutouts += 1;
+            addP(mName, "Wieniec dolny (strefa mokra)", "Korpusy 18 mm", decBody, 18, lw, cabD, 1, "NIE", "PUR 4×", (lw + cabD) * 2, 1, 1, 1, 1);
+            addP(mName, "Trawers górny 100 mm", "Korpusy 18 mm", decBody, 18, lw, 100, 2, "NIE", "PUR 1L", lw, 1, 0, 0, 0);
+          } else {
+            addP(mName, "Wieniec dolny", "Korpusy 18 mm", decBody, 18, lw, cabD, 1, "NIE", "PUR 1L", lw, 1, 0, 0, 0);
+            addP(mName, "Trawers górny 100 mm", "Korpusy 18 mm", decBody, 18, lw, 100, 2, "NIE", "PUR 1L", lw, 1, 0, 0, 0);
+            if (c.type === "base_doors" || c.type === "base_corner") { addP(mName, "Półka ruchoma", "Korpusy 18 mm", decBody, 18, lw - 2, cabD - 40, 1, "NIE", "PUR 1L", lw - 2, 1, 0, 0, 0); }
+            if (c.type === "base_corner") { addP(mName, "Blenda narożna 50 mm", "Blendy i Cokoły", cabDecLow, 18, k.baseH, 50, 1, gCabLow, "PUR 4×", (k.baseH + 50) * 2, 1, 1, 1, 1); }
+            if (isIsl) { addP(mName, "Plecy dekoracyjne wyspy 18 mm", "Fronty 18 mm", cabDecLow, 18, k.baseH, c.w, 1, gCabLow, "PUR 4×", (k.baseH + c.w) * 2, 1, 1, 1, 1); }
+            else { addP(mName, "Plecy HDF 3 mm", "Plecy HDF 3 mm", decHdf, 3, k.baseH - 6, c.w - 6, 1, "NIE", "Brak", 0, 0, 0, 0, 0); }
+          }
+
+          if (c.type === "base_hob") {
+            cutouts += 1; drawers += 3;
+            var hobFW = c.w - k.gap * 2;
+            addP(mName, "Front szuflady pod indukcją (niska)", "Fronty 18 mm", cabDecLow, 18, 140, hobFW, 1, gCabLow, "PUR 4×", (140 + hobFW) * 2, 1, 1, 1, 1);
+            addP(mName, "Front szuflady dolnej (garnki)", "Fronty 18 mm", cabDecLow, 18, 284, hobFW, 2, gCabLow, "PUR 4×", (284 + hobFW) * 2, 1, 1, 1, 1);
+            addGtvDrawerParts(addP, drc, mName, dec16, lw, cabD, 500, 84, 1, "[Indukcja góra]");
+            addGtvDrawerParts(addP, drc, mName, dec16, lw, cabD, 500, 167, 2, "[Indukcja garnki]");
+          } else if (c.type === "base_drawers" || c.type === "island_drawers") {
+            if (gt(c.w, 1000)) { drc.push({ lvl: "err", txt: mName + ": szerokość szuflady powyżej 1000 mm (limit GTV Axis Pro 40 kg)." }); }
+            drawers += 3;
+            addGtvDrawerParts(addP, drc, mName, dec16, lw, cabD, 500, c.drwH || 167, 3, "");
+            var drwFH = Math.floor((k.baseH - k.gap * 4) / 3), drwFW = c.w - k.gap * 2;
+            addP(mName, "Front szuflady 18 mm", "Fronty 18 mm", cabDecLow, 18, drwFH, drwFW, 3, gCabLow, "PUR 4×", (drwFH + drwFW) * 2, 1, 1, 1, 1);
+          } else {
+            var twoL = gt(c.w, 650), cntL = twoL ? 2 : 1, wL = twoL ? Math.floor((c.w - k.gap * 3) / 2) : (c.w - k.gap * 2);
+            addP(mName, twoL ? "Front dolny (2 skrzydła)" : "Front dolny", "Fronty 18 mm", cabDecLow, 18, k.baseH - 4, wL, cntL, gCabLow, "PUR 4×", (k.baseH - 4 + wL) * 2, 1, 1, 1, 1);
+            hinges += cntL * 2;
+          }
+
+          if (!isIsl && c.upper !== "upper_none" && c.upper !== "upper_window") {
+            ledMb += c.w / 1000;
+            var uH1 = c.upper === "upper_hood" ? Math.max(380, r1H - 120) : r1H;
+            addP(mName + " (Góra)", "Bok górny R1", "Korpusy 18 mm", decBody, 18, uH1, 340, 2, "NIE", "PUR 1L", uH1, 1, 0, 0, 0);
+            addP(mName + " (Góra)", "Wieniec górny/dolny R1", "Korpusy 18 mm", decBody, 18, lw, 340, 2, "NIE", "PUR 1L", lw, 1, 0, 0, 0);
+            addP(mName + " (Góra)", "Półka górna R1", "Korpusy 18 mm", decBody, 18, lw - 2, 310, 1, "NIE", "PUR 1L", lw - 2, 1, 0, 0, 0);
+            addP(mName + " (Góra)", "Plecy HDF 3 mm R1", "Plecy HDF 3 mm", decHdf, 3, uH1 - 6, c.w - 6, 1, "NIE", "Brak", 0, 0, 0, 0, 0);
+            if (c.upper === "upper_lift") {
+              var lh = Math.floor((uH1 - k.gap * 2) / 2);
+              addP(mName + " (Góra)", "Front klapa podnoszona", "Fronty 18 mm", cabDecUp, 18, lh, c.w - k.gap * 2, 2, gCabUp, "PUR 4×", (lh + c.w - k.gap * 2) * 2, 1, 1, 1, 1);
+            } else {
+              var uTwo = gt(c.w, 650), uCnt = uTwo ? 2 : 1, uW = uTwo ? Math.floor((c.w - k.gap * 3) / 2) : (c.w - k.gap * 2);
+              addP(mName + " (Góra)", c.upper === "upper_glass" ? "Ramka witryny szkło+LED" : "Front górny R1", "Fronty 18 mm", cabDecUp, 18, uH1 - 4, uW, uCnt, gCabUp, "PUR 4×", (uH1 - 4 + uW) * 2, 1, 1, 1, 1);
+              hinges += uCnt * 2;
+            }
+            if (k.doubleRow && c.upper === "upper_double" && gt(r2H, 140)) {
+              addP(mName + " (Góra R2)", "Bok Monolit R2 (580 mm)", "Korpusy 18 mm", decBody, 18, r2H, 580, 2, "NIE", "PUR 1L", r2H, 1, 0, 0, 0);
+              addP(mName + " (Góra R2)", "Wieniec Monolit R2", "Korpusy 18 mm", decBody, 18, lw, 580, 2, "NIE", "PUR 1L", lw, 1, 0, 0, 0);
+              addP(mName + " (Góra R2)", "Plecy HDF 3 mm R2", "Plecy HDF 3 mm", decHdf, 3, r2H - 6, c.w - 6, 1, "NIE", "Brak", 0, 0, 0, 0, 0);
+              var u2Two = gt(c.w, 650), u2Cnt = u2Two ? 2 : 1, u2W = u2Two ? Math.floor((c.w - k.gap * 3) / 2) : (c.w - k.gap * 2);
+              addP(mName + " (Góra R2)", "Front Monolit R2", "Fronty 18 mm", cabDecUp, 18, r2H - 4, u2W, u2Cnt, gCabUp, "PUR 4×", (r2H - 4 + u2W) * 2, 1, 1, 1, 1);
+              if (gt(k.blendTop, 0)) { addP(mName + " (Góra R2)", "Blenda podsufitowa", "Blendy i Cokoły", cabDecUp, 18, c.w, k.blendTop, 1, gUp, "PUR 4×", (c.w + k.blendTop) * 2, 1, 1, 1, 1); }
+              hinges += u2Cnt * 2;
+            }
+          }
+        }
+      }
+
+      if (gt(runTop, 0)) {
+        var seg = runTop + ((wk === "B" || wk === "C") ? 650 : 0);
+        if (gt(seg, 4100)) { drc.push({ lvl: "warn", txt: WALL_NAMES[wk] + ": blat " + seg + " mm przekracza 4100 mm (łączenie na śruby rzymskie)." }); }
+        if (wk === "ISLAND") { topMb900 += seg / 1000; addP("BLAT WYSPA", "Blat laminowany 38 mm (wyspa 900)", "Blaty 38 mm", decTop, 38, seg, 900, 1, "TAK", "PUR 4×", (seg + 900) * 2, 1, 1, 1, 1); }
+        else { topMb600 += seg / 1000; addP("BLAT " + WALL_NAMES[wk], "Blat laminowany 38 mm (600)", "Blaty 38 mm", decTop, 38, seg, 600, 1, "TAK", "PUR 1L", seg, 1, 0, 0, 0); }
+      }
+    }
+
+    if (gt(k.blendLR, 0)) {
+      var gBLR = (k.grainLock && decLow.wood) ? "TAK" : "NIE";
+      addP("BLENDY L/P", "Blenda przyścienna boczna", "Blendy i Cokoły", decLow, 18, k.h - k.plinth, k.blendLR, 2, gBLR, "PUR 2L", (k.h - k.plinth) * 2, 1, 1, 0, 0);
+    }
+
+    var bars600 = gt(topMb600, 0) ? Math.ceil(topMb600 / 4.1) : 0, bars900 = gt(topMb900, 0) ? Math.ceil(topMb900 / 4.1) : 0;
+    var bom = [
+      { cat: "Szuflady", name: (k.hardware === "blum" ? "Blum Tandembox / Merivobox" : "GTV Axis Pro Super-Slim 40 kg (boki 14 mm)"), qty: drawers, unit: "kpl." },
+      { cat: "Zawiasy", name: (k.hardware === "blum" ? "Blum Blumotion" : "GTV Silento Pro cichy domyk"), qty: hinges, unit: "szt." },
+      { cat: "Nóżki", name: "Nóżki cokołowe H" + k.plinth + " + klips", qty: feet, unit: "szt." },
+      { cat: "Prostowniki", name: "Prostownik frontów wysokich powyżej 2350 mm", qty: rectifiers, unit: "szt." },
+      { cat: "Blat 38 mm", name: "Sztanga 4100×600 mm (" + decTop.name + ") • Wycięcia: " + cutouts, qty: bars600, unit: "szt." }
+    ];
+    if (gt(bars900, 0)) { bom.push({ cat: "Blat Wyspa", name: "Sztanga 4100×900 mm (" + decTop.name + ")", qty: bars900, unit: "szt." }); }
+    if (k.ledMode !== "off") { bom.push({ cat: "COB LED", name: "Profil COB LED " + k.ledMode.toUpperCase() + " + zasilacz 24V", qty: Math.ceil(ledMb), unit: "mb" }); }
+    return { parts: parts, drc: drc, bom: bom, topMb: Math.round((topMb600 + topMb900) * 10) / 10, barsTotal: bars600 + bars900, drawers: drawers, hinges: hinges, rectifiers: rectifiers };
+  }
+
+  function computeWardrobe() {
+    var w = state.wardrobe, parts = [], drc = [];
+    var decF = findDecor(w.decorFront), decB = findDecor(w.decorBody);
+    var dec16 = { id: "chip16_drw", name: "Płyta 16 mm Szuflady", hex: "#54585e", wood: false };
+    var decHdf = { id: "hdf3_white", name: "HDF 3 mm Plecy", hex: "#f2f0eb", wood: false };
+    var drawers = 0, hinges = 0, rectifiers = 0, sumColsW = 0;
+
+    function addP(mod, elem, grp, dec, th, len, wid, qty, grain, purTxt, purMmPerPc, e1, e2, e3, e4) {
+      parts.push({
+        idx: parts.length + 1, mod: mod, elem: elem, grp: grp, decorId: dec.id, decorName: dec.name, decorHex: dec.hex,
+        thick: th, len: Math.round(len), wid: Math.round(wid), qty: qty, grain: grain, purTxt: purTxt,
+        purMb: Math.round((purMmPerPc * qty) / 10) / 100,
+        eL1: e1 || 0, eL2: e2 || 0, eW1: e3 || 0, eW2: e4 || 0
+      });
+    }
+
+    if (gt(w.h, 2800)) { drc.push({ lvl: "err", txt: "Wysokość szafy przekracza 2800 mm." }); }
+    else { drc.push({ lvl: "ok", txt: "Szafa Monolit " + w.h + " mm w granicach arkusza 2800 mm." }); }
+
+    var bodyH = w.h - w.plinth - w.blend, bodyD = w.d - 20;
+    var mainFH = gt(w.topH, 0) ? (bodyH - w.topH - 3) : (bodyH - 4);
+    var hPerDoor = gt(mainFH, 2300) ? 5 : (gt(mainFH, 1800) ? 4 : 3);
+    var gF = decF.wood ? "TAK" : "NIE";
+    var guideLen = Math.min(500, Math.max(350, Math.floor((bodyD - 50) / 50) * 50));
+
+    addP("KORPUS", "Boki i przegrody pionowe", "Korpusy 18 mm", decB, 18, bodyH, bodyD, w.cols.length + 1, "NIE", "PUR 1L", bodyH, 1, 0, 0, 0);
+    for (var i = 0; lt(i, w.cols.length); i += 1) {
+      var col = w.cols[i]; sumColsW += col.w;
+      var cLbl = "Kolumna #" + (i + 1), lw = Math.max(200, col.w - 36);
+      if (gt(lw, 800)) { drc.push({ lvl: "warn", txt: cLbl + ": rozpiętość półek " + lw + " mm (powyżej 800 mm — ryzyko ugięcia)." }); }
+      addP(cLbl, "Wieńce dolny/górny", "Korpusy 18 mm", decB, 18, lw, bodyD, 2, "NIE", "PUR 1L", lw, 1, 0, 0, 0);
+      if (col.role === "tv65") {
+        addP(cLbl, "Plecy 18 mm pod uchwyt VESA TV 65\"", "Korpusy 18 mm", decF, 18, 1200, lw, 1, gF, "PUR 4×", (1200 + lw) * 2, 1, 1, 1, 1);
+        addP(cLbl, "Otwarta półka dekoracyjna nad TV", "Korpusy 18 mm", decF, 18, lw, 300, 1, gF, "PUR 1L", lw, 1, 0, 0, 0);
+        addP(cLbl, "Komoda RTV — fronty szuflad", "Fronty 18 mm", decF, 18, 220, col.w - 6, 2, gF, "PUR 4×", (220 + col.w - 6) * 2, 1, 1, 1, 1);
+        addGtvDrawerParts(addP, drc, cLbl, dec16, lw, bodyD, guideLen, 167, 2, "[RTV TV65]");
+        drawers += 2;
+      } else if (col.role === "bench") {
+        addP(cLbl, "Siedzisko przedpokoju (wys. 460 mm)", "Fronty 18 mm", decF, 18, lw + 36, bodyD, 1, gF, "PUR 4×", (lw + 36 + bodyD) * 2, 1, 1, 1, 1);
+        addP(cLbl, "Szafka dolna pod siedziskiem", "Fronty 18 mm", decF, 18, 340, col.w - 6, 1, gF, "PUR 4×", (340 + col.w - 6) * 2, 1, 1, 1, 1);
+        hinges += 2;
+      } else {
+        if (col.role === "hang_drw") {
+          drawers += 3;
+          addGtvDrawerParts(addP, drc, cLbl, dec16, lw, bodyD, guideLen, 167, 3, "");
+          addP(cLbl, "Półka nad drążkiem", "Korpusy 18 mm", decB, 18, lw - 2, bodyD - 30, 2, "NIE", "PUR 1L", lw - 2, 1, 0, 0, 0);
+        } else {
+          addP(cLbl, "Półki wewnętrzne", "Korpusy 18 mm", decB, 18, lw - 2, bodyD - 30, 5, "NIE", "PUR 1L", lw - 2, 1, 0, 0, 0);
+        }
+        var twoL = gt(col.w, 650), lCnt = twoL ? 2 : 1, lW = twoL ? Math.floor((col.w - 9) / 2) : (col.w - 6);
+        if (gt(lW, 650)) { drc.push({ lvl: "err", txt: cLbl + ": skrzydło " + lW + " mm przekracza twardy limit 650 mm!" }); }
+        addP(cLbl, twoL ? "Front skrzydłowy (2 szt.)" : "Front skrzydłowy", "Fronty 18 mm", decF, 18, mainFH, lW, lCnt, gF, "PUR 4×", (mainFH + lW) * 2, 1, 1, 1, 1);
+        hinges += hPerDoor * lCnt;
+        if (gt(mainFH, 2350)) { rectifiers += lCnt * 2; }
+        if (gt(w.topH, 0)) {
+          addP(cLbl, "Front podziału górnego (Monolit)", "Fronty 18 mm", decF, 18, w.topH - 3, lW, lCnt, gF, "PUR 4×", (w.topH - 3 + lW) * 2, 1, 1, 1, 1);
+          hinges += 2 * lCnt;
+        }
+      }
+    }
+    if (w.backType === "hdf3") {
+      var hNet = bodyH - 6;
+      var splitW = gt(w.w, 2040);
+      var splitH = gt(hNet, 2770);
+      var cntW = splitW ? Math.ceil(w.w / 2040) : 1;
+      var cntH = splitH ? Math.ceil(hNet / 2040) : 1;
+      var pieceW = Math.ceil(w.w / cntW);
+      var pieceH = Math.ceil(hNet / cntH);
+      addP("PLECY", "Plecy HDF 3 mm" + (gt(cntW * cntH, 1) ? " (dzielone listwą H)" : ""), "Plecy HDF 3 mm", decHdf, 3, pieceH, pieceW, cntW * cntH, "NIE", "Brak", 0, 0, 0, 0, 0);
+    } else {
+      addP("PLECY", "Plecy pełne 18 mm", "Korpusy 18 mm", decB, 18, bodyH - 36, Math.floor(w.w / w.cols.length), w.cols.length, "NIE", "Brak", 0, 0, 0, 0, 0);
+    }
+    if (gt(w.plinth, 4)) { addP("COKÓŁ", "Cokół przedni + tylny", "Blendy i Cokoły", decF, 18, Math.min(2750, w.w), w.plinth - 4, 2, "NIE", "PUR 1L", Math.min(2750, w.w), 1, 0, 0, 0); }
+    if (gt(w.blend, 0)) { addP("BLENDY", "Blendy L/P i podsufitowa", "Blendy i Cokoły", decF, 18, Math.min(2750, w.h), w.blend, 3, gF, "PUR 1L", Math.min(2750, w.h), 1, 0, 0, 0); }
+
+    if (Math.abs(sumColsW - w.w) !== 0) { drc.push({ lvl: "warn", txt: "Suma kolumn (" + sumColsW + " mm) różni się od szerokości szafy (" + w.w + " mm)." }); }
+    else { drc.push({ lvl: "ok", txt: "Bilans kolumn szafy idealny (" + sumColsW + " mm)." }); }
+
+    var bom = [
+      { cat: "Zawiasy", name: (w.hardware === "blum" ? "Blum Blumotion" : "GTV Silento Pro") + " (" + hPerDoor + " szt./skrzydło)", qty: hinges, unit: "szt." },
+      { cat: "Szuflady", name: "GTV Axis Pro Super-Slim 40 kg (boki 14 mm)", qty: drawers, unit: "kpl." },
+      { cat: "Prostowniki", name: "Prostownik frontów wysokich powyżej 2350 mm", qty: rectifiers, unit: "szt." },
+      { cat: "Plecy", name: w.backType === "hdf3" && gt(w.w, 2040) ? "Listwa łącząca H do HDF 3 mm" : "Zestaw montażowy pleców", qty: 1, unit: "kpl." }
+    ];
+    return { parts: parts, drc: drc, bom: bom, topMb: 0, barsTotal: 0, drawers: drawers, hinges: hinges, rectifiers: rectifiers };
+  }
+
+  function runNesting(parts, drc) {
+    var groups = {}, order = [];
+    for (var i = 0; lt(i, parts.length); i += 1) {
+      var p = parts[i]; if (p.thick === 38) { continue; }
+      if (gt(Math.max(p.len, p.wid), USE_W) || gt(Math.min(p.len, p.wid), USE_H)) {
+        drc.push({ lvl: "err", txt: "Formatka #" + p.idx + " (" + p.len + "×" + p.wid + " mm) nie mieści się na arkuszu roboczym 2770×2040 mm." });
+      }
+      var key = p.thick + "__" + p.decorId;
+      if (!groups[key]) { groups[key] = { thick: p.thick, decorId: p.decorId, decorName: p.decorName, decorHex: p.decorHex, items: [] }; order.push(key); }
+      for (var q = 0; lt(q, p.qty); q += 1) { groups[key].items.push({ idx: p.idx, elem: p.elem, w: p.len, h: p.wid, grain: p.grain === "TAK", purTxt: p.purTxt }); }
+    }
+    var sheets = [];
+    for (var g = 0; lt(g, order.length); g += 1) {
+      var grp = groups[order[g]];
+      grp.items.sort(function (a, b) { return (b.w * b.h) - (a.w * a.h); });
+      var gSheets = [];
+      for (var it = 0; lt(it, grp.items.length); it += 1) {
+        var r = grp.items[it], placed = false;
+        for (var s = 0; lt(s, gSheets.length); s += 1) { if (placeOnSheet(gSheets[s], r)) { placed = true; break; } }
+        if (!placed) {
+          var ns = { id: sheets.length + 1, thick: grp.thick, decorId: grp.decorId, decorName: grp.decorName, decorHex: grp.decorHex, shelves: [], rects: [], usedArea: 0 };
+          placeOnSheet(ns, r); gSheets.push(ns); sheets.push(ns);
+        }
+      }
+    }
+    var totA = USE_W * USE_H;
+    for (var si = 0; lt(si, sheets.length); si += 1) {
+      sheets[si].id = si + 1;
+      sheets[si].utilPct = Math.min(99, Math.round((sheets[si].usedArea / totA) * 100));
+      sheets[si].wastePct = 100 - sheets[si].utilPct;
+    }
+    return sheets;
+  }
+
+  function placeOnSheet(sh, rect) {
+    var dirs = [{ w: rect.w, h: rect.h }];
+    if (!rect.grain && rect.w !== rect.h) { dirs.push({ w: rect.h, h: rect.w }); }
+    for (var d = 0; lt(d, dirs.length); d += 1) {
+      var rw = Math.min(USE_W, dirs[d].w), rh = Math.min(USE_H, dirs[d].h);
+      for (var i = 0; lt(i, sh.shelves.length); i += 1) {
+        var sf = sh.shelves[i];
+        if (le(rh, sf.h) && le(sf.x + rw, USE_W)) {
+          sh.rects.push({ x: sf.x, y: sf.y, w: rw, h: rh, idx: rect.idx, elem: rect.elem, grain: rect.grain, purTxt: rect.purTxt });
+          sf.x += rw + KERF; sh.usedArea += rw * rh; return true;
+        }
+      }
+      var nextY = 0;
+      for (var j = 0; lt(j, sh.shelves.length); j += 1) { nextY = Math.max(nextY, sh.shelves[j].y + sh.shelves[j].h + KERF); }
+      if (le(nextY + rh, USE_H) && le(rw, USE_W)) {
+        sh.shelves.push({ y: nextY, h: rh, x: rw + KERF });
+        sh.rects.push({ x: 0, y: nextY, w: rw, h: rh, idx: rect.idx, elem: rect.elem, grain: rect.grain, purTxt: rect.purTxt });
+        sh.usedArea += rw * rh; return true;
+      }
+    }
+    return false;
+  }
+
+  function calculateAll() {
+    var proj = state.mode === "kitchen" ? computeKitchen() : computeWardrobe();
+    var sheets = runNesting(proj.parts, proj.drc);
+    var s18 = 0, s16 = 0, sHdf = 0, totalPur = 0, decAgg = {}, decKeys = [];
+    for (var i = 0; lt(i, proj.parts.length); i += 1) {
+      var p = proj.parts[i]; totalPur += p.purMb;
+      var dk = p.thick + "__" + p.decorId;
+      if (!decAgg[dk]) { decAgg[dk] = { name: p.decorName, thick: p.thick, sheets: 0, utilSum: 0, purMb: 0 }; decKeys.push(dk); }
+      decAgg[dk].purMb += p.purMb;
+    }
+    for (var s = 0; lt(s, sheets.length); s += 1) {
+      var sh = sheets[s];
+      if (sh.thick === 18) { s18 += 1; } else if (sh.thick === 16) { s16 += 1; } else if (sh.thick === 3) { sHdf += 1; }
+      var sk = sh.thick + "__" + sh.decorId;
+      if (decAgg[sk]) { decAgg[sk].sheets += 1; decAgg[sk].utilSum += sh.utilPct; }
+    }
+    var r = state.rates; totalPur = Math.round(totalPur * 10) / 10;
+    var mbRef = state.mode === "kitchen" ? Math.max(2.2, proj.topMb) : (state.wardrobe.w / 1000);
+    var mat = s18 * r.sheet18 + s16 * r.sheet16 + sHdf * r.hdf3 + proj.topMb * r.top38 + totalPur * r.purMb;
+    var hw = proj.drawers * r.drawerSet + proj.hinges * r.hinge + proj.rectifiers * 95;
+    var lab = mbRef * r.laborMb, base = mat + hw + lab + 1100;
+    if (state.mode === "kitchen") {
+      if (state.kitchen.hardware === "blum") { base = base * 1.18; }
+      if (state.kitchen.bundle) { base = base * 0.94; }
+      if (state.kitchen.over50) { base += 450; }
+    } else if (state.wardrobe.hardware === "blum") { base = base * 1.18; }
+    var low = Math.round((base * 0.95) / 50) * 50, high = Math.round((base * 1.10) / 50) * 50;
+    return {
+      proj: proj, sheets: sheets, s18: s18, s16: s16, sHdf: sHdf, totalPur: totalPur,
+      decAgg: decAgg, decKeys: decKeys, mat: Math.round(mat), hw: Math.round(hw), lab: Math.round(lab),
+      rangeText: low.toLocaleString("pl-PL") + " \u2013 " + high.toLocaleString("pl-PL") + " zł"
+    };
+  }
+
+  function drawSheet(cv, sh) {
+    var dpr = Math.min(win.devicePixelRatio || 1, 2), wC = Math.max(280, cv.clientWidth || 320), hC = Math.max(280, cv.clientHeight || 390);
+    cv.width = wC * dpr; cv.height = hC * dpr;
+    var ctx = cv.getContext("2d"); ctx.scale(dpr, dpr); ctx.fillStyle = "#faf8f4"; ctx.fillRect(0, 0, wC, hC);
+    if (!sh) { return; }
+    var pad = 26, sc = Math.min((wC - pad * 2) / SHEET_W, (hC - pad * 2 - 22) / SHEET_H);
+    var ox = (wC - SHEET_W * sc) / 2, oy = (hC - SHEET_H * sc) / 2 + 8;
+    ctx.fillStyle = "#e6dfd3"; ctx.strokeStyle = "#171716"; ctx.lineWidth = 1.5;
+    ctx.fillRect(ox, oy, SHEET_W * sc, SHEET_H * sc); ctx.strokeRect(ox, oy, SHEET_W * sc, SHEET_H * sc);
+    ctx.strokeStyle = "#8e6d32"; ctx.setLineDash([4, 3]);
+    ctx.strokeRect(ox + TRIM * sc, oy + TRIM * sc, USE_W * sc, USE_H * sc); ctx.setLineDash([]);
+    for (var i = 0; lt(i, sh.rects.length); i += 1) {
+      var r = sh.rects[i], rx = ox + (TRIM + r.x) * sc, ry = oy + (TRIM + r.y) * sc, rw = r.w * sc, rh = r.h * sc;
+      ctx.fillStyle = sh.decorHex || "#d5cbbd"; ctx.fillRect(rx, ry, rw, rh);
+      ctx.strokeStyle = "#171716"; ctx.lineWidth = 1; ctx.strokeRect(rx, ry, rw, rh);
+      if (r.purTxt && r.purTxt !== "Brak") {
+        ctx.strokeStyle = "#c8a96e"; ctx.lineWidth = 2.6;
+        if (r.purTxt.indexOf("4×") !== -1) { ctx.strokeRect(rx + 1.5, ry + 1.5, Math.max(1, rw - 3), Math.max(1, rh - 3)); }
+        else { ctx.beginPath(); ctx.moveTo(rx + 1, ry + 1.5); ctx.lineTo(rx + rw - 1, ry + 1.5); ctx.stroke(); }
+      }
+      if (gt(rw, 36) && gt(rh, 18)) {
+        ctx.fillStyle = "#171716"; ctx.font = "700 10px sans-serif";
+        ctx.fillText("#" + r.idx + " " + r.w + "×" + r.h + (r.grain ? " ↔" : ""), rx + 4, ry + 13);
+      }
+    }
+    ctx.fillStyle = "#171716"; ctx.font = "700 11.5px sans-serif";
+    ctx.fillText("Arkusz #" + sh.id + " • " + sh.decorName + " (" + sh.thick + " mm) • Uzysk: " + sh.utilPct + "% • Odpad: " + sh.wastePct + "%", ox, oy - 8);
+  }
+
+  function drawMainCanvas() {
+    var cv = doc.getElementById("kmrMainCanvas"); if (!cv || !lastCalc) { return; }
+    if (state.view === "sheet") { drawSheet(cv, lastCalc.sheets[state.activeSheetIdx] || lastCalc.sheets[0]); return; }
+    var dpr = Math.min(win.devicePixelRatio || 1, 2), wC = Math.max(280, cv.clientWidth || 320), hC = Math.max(280, cv.clientHeight || 390);
+    cv.width = wC * dpr; cv.height = hC * dpr;
+    var ctx = cv.getContext("2d"); ctx.scale(dpr, dpr); ctx.fillStyle = "#faf8f4"; ctx.fillRect(0, 0, wC, hC);
+    if (state.mode === "kitchen") {
+      var k = state.kitchen, arr = k.walls[k.activeWall] || [], totW = Math.max(1200, sumWall(k.activeWall)), pad = 30;
+      var sc = Math.min((wC - pad * 2) / totW, (hC - pad * 2) / k.h), ox = (wC - totW * sc) / 2, oy = hC - pad;
+      var decL = findDecor(k.decorLower), decU = findDecor(k.decorUpper), decT = findTopDecor(k.decorTop), cx = ox;
+      for (var i = 0; lt(i, arr.length); i += 1) {
+        var c = arr[i], cw = c.w * sc, sel = c.id === k.selectedCabId;
+        var cDecL = (c.accent && c.accent !== "default") ? findDecor(c.accent) : decL;
+        var cDecU = (c.accent && c.accent !== "default") ? findDecor(c.accent) : decU;
+        if (isTower(c.type)) {
+          var th = (k.h - k.plinth) * sc;
+          ctx.fillStyle = state.view === "inside" ? "#f4f1ea" : cDecL.hex;
+          ctx.fillRect(cx, oy - k.plinth * sc - th, cw - 2, th);
+          ctx.strokeStyle = sel ? "#c8a96e" : "#171716"; ctx.lineWidth = sel ? 3 : 1;
+          ctx.strokeRect(cx, oy - k.plinth * sc - th, cw - 2, th);
+        } else {
+          var bh = k.baseH * sc, ph = k.plinth * sc;
+          ctx.fillStyle = "#2b2926"; ctx.fillRect(cx, oy - ph, cw - 1, ph);
+          ctx.fillStyle = c.type === "base_dw" ? "#e8eef2" : (state.view === "inside" ? "#f4f1ea" : cDecL.hex);
+          ctx.fillRect(cx, oy - ph - bh, cw - 2, bh);
+          ctx.strokeStyle = sel ? "#c8a96e" : "#171716"; ctx.lineWidth = sel ? 3 : 1;
+          ctx.strokeRect(cx, oy - ph - bh, cw - 2, bh);
+          ctx.fillStyle = decT.hex; ctx.fillRect(cx, oy - ph - bh - 38 * sc, cw, 38 * sc);
+          if (k.activeWall !== "ISLAND" && c.upper !== "upper_none" && c.upper !== "upper_window") {
+            var uY0 = oy - (k.plinth + k.baseH + 38 + k.splashH) * sc;
+            var uH = Math.max(460, k.h - (k.plinth + k.baseH + 38 + k.splashH) - k.blendTop) * sc;
+            ctx.fillStyle = c.upper === "upper_glass" ? "#41464d" : (state.view === "inside" ? "#f4f1ea" : cDecU.hex);
+            ctx.fillRect(cx, uY0 - uH, cw - 2, uH);
+            ctx.strokeStyle = sel ? "#c8a96e" : "#171716"; ctx.lineWidth = sel ? 2.5 : 1;
+            ctx.strokeRect(cx, uY0 - uH, cw - 2, uH);
+            if (k.ledMode !== "off") { ctx.fillStyle = k.ledMode === "3000k" ? "#ffbe55" : "#bfe2ff"; ctx.fillRect(cx + 2, uY0 + 1, cw - 6, 3); }
+          }
+        }
+        ctx.fillStyle = "#171716"; ctx.font = "700 10px sans-serif";
+        ctx.fillText("#" + (i + 1) + " " + c.w, cx + 4, oy - k.plinth * sc - 8);
+        cx += cw;
+      }
+      ctx.fillStyle = "#5a544c"; ctx.font = "700 11.5px sans-serif";
+      ctx.fillText("KUCHNIA PRO • " + WALL_NAMES[k.activeWall] + " • Wys. " + k.h + " mm", ox, 19);
+    } else {
+      var wr = state.wardrobe, padW = 30, scW = Math.min((wC - padW * 2) / wr.w, (hC - padW * 2) / wr.h);
+      var oxW = (wC - wr.w * scW) / 2, oyW = hC - padW, decF = findDecor(wr.decorFront);
+      ctx.fillStyle = "#2b2926"; ctx.fillRect(oxW, oyW - wr.plinth * scW, wr.w * scW, wr.plinth * scW);
+      var cxW = oxW, bH = (wr.h - wr.plinth - wr.blend) * scW;
+      for (var ci = 0; lt(ci, wr.cols.length); ci += 1) {
+        var col = wr.cols[ci], cwW = col.w * scW, isSel = col.id === wr.selectedColId;
+        ctx.fillStyle = col.role === "tv65" ? "#26282b" : (state.view === "inside" ? "#f4f1ea" : decF.hex);
+        ctx.fillRect(cxW, oyW - wr.plinth * scW - bH, cwW - 2, bH);
+        ctx.strokeStyle = isSel ? "#c8a96e" : "#171716"; ctx.lineWidth = isSel ? 3 : 1.2;
+        ctx.strokeRect(cxW, oyW - wr.plinth * scW - bH, cwW - 2, bH);
+        ctx.fillStyle = col.role === "tv65" ? "#f6f3ee" : "#171716"; ctx.font = "700 10px sans-serif";
+        ctx.fillText("K" + (ci + 1) + " " + col.w, cxW + 4, oyW - wr.plinth * scW - 10);
+        cxW += cwW;
+      }
+      ctx.fillStyle = "#5a544c"; ctx.font = "700 11.5px sans-serif";
+      ctx.fillText("SZAFA MONOLIT • " + wr.w + " × " + wr.h + " × " + wr.d + " mm", oxW, 19);
+    }
+  }
+
+  function mapType(t) {
+    if (t === "base_drawers_3" || t === "base_drawers_2" || t === "base_drawers") { return "base_drawers"; }
+    if (t === "base_dishwasher" || t === "base_dw") { return "base_dw"; }
+    if (t === "tall_oven" || t === "tower_oven" || t === "agd_tower") { return "agd_tower"; }
+    if (t === "tall_fridge" || t === "tower_fridge" || t === "fridge_tower") { return "fridge_tower"; }
+    if (t === "tall_cargo" || t === "tower_pantry" || t === "pantry_tower") { return "pantry_tower"; }
+    if (CAB_NAMES[t]) { return t; }
+    return "base_doors";
+  }
+  function mapUpper(u) {
+    if (u === "double") { return "upper_double"; }
+    if (u === "single" || u === "open_shelf") { return "upper_single"; }
+    if (u === "hood") { return "upper_hood"; }
+    if (u === "none") { return "upper_window"; }
+    return u || "upper_double";
+  }
+
+  function applyImported(raw) {
+    if (!raw || typeof raw !== "object") { return false; }
+    if (raw.kind === "kitchen" || raw.kind === "kitchen_pro" || raw.kind === "kitchen_modular" || raw.typ === "kuchnia") {
+      state.mode = "kitchen";
+      var k = state.kitchen;
+      if (raw.layout) { k.layout = raw.layout; }
+      if (raw.wA) { k.wallA = lt(raw.wA, 1000) ? raw.wA * 10 : raw.wA; }
+      if (raw.wB) { k.wallB = lt(raw.wB, 1000) ? raw.wB * 10 : raw.wB; }
+      if (raw.wC) { k.wallC = lt(raw.wC, 1000) ? raw.wC * 10 : raw.wC; }
+      if (raw.h) { k.h = lt(raw.h, 500) ? raw.h * 10 : raw.h; }
+      if (typeof raw.doubleRow === "boolean") { k.doubleRow = raw.doubleRow; }
+      if (typeof raw.island === "boolean") { k.island = raw.island; }
+      if (raw.decorLower) { k.decorLower = normalizeDecorId(raw.decorLower); }
+      if (raw.decorUpper) { k.decorUpper = normalizeDecorId(raw.decorUpper); }
+      if (raw.decorTop) { k.decorTop = normalizeTopId(raw.decorTop); }
+      if (raw.hardware) { k.hardware = raw.hardware; }
+      if (raw.ledMode) { k.ledMode = raw.ledMode; }
+      if (raw.walls) {
+        var wks = ["A", "B", "C", "ISLAND"];
+        for (var wi = 0; lt(wi, wks.length); wi += 1) {
+          var wk = wks[wi], sw = raw.walls[wk]; if (!sw) { continue; }
+          var arr = Array.isArray(sw) ? sw : (sw.cabs || []);
+          if (sw.len) {
+            if (wk === "A") { k.wallA = sw.len; }
+            if (wk === "B") { k.wallB = sw.len; }
+            if (wk === "C") { k.wallC = sw.len; }
+            if (wk === "ISLAND") { k.islandW = sw.len; }
+          }
+          if (gt(arr.length, 0)) {
+            k.walls[wk] = [];
+            for (var ci = 0; lt(ci, arr.length); ci += 1) {
+              k.walls[wk].push(mkCab(mapType(arr[ci].type), arr[ci].w || 600, mapUpper(arr[ci].upper), 167, arr[ci].accent || "default"));
+            }
+          }
+        }
+      }
+      k.activeWall = "A"; ensureKitchenSel(); return true;
+    }
+    state.mode = "wardrobe";
+    var wr = state.wardrobe;
+    if (raw.w) { wr.w = lt(raw.w, 600) ? raw.w * 10 : raw.w; }
+    if (raw.h) { wr.h = lt(raw.h, 500) ? raw.h * 10 : raw.h; }
+    if (raw.d) { wr.d = lt(raw.d, 100) ? raw.d * 10 : raw.d; }
+    if (typeof raw.topH === "number") { wr.topH = raw.topH; }
+    if (raw.backType) { wr.backType = raw.backType; }
+    if (raw.hardware) { wr.hardware = raw.hardware; }
+    if (raw.decorFront) { wr.decorFront = normalizeDecorId(raw.decorFront); }
+    if (raw.decorBody) { wr.decorBody = normalizeDecorId(raw.decorBody); }
+    if (Array.isArray(raw.cols) && gt(raw.cols.length, 0)) {
+      wr.cols = [];
+      for (var c = 0; lt(c, raw.cols.length); c += 1) { wr.cols.push(mkCol(raw.cols[c].w || 600, raw.cols[c].role || "shelves")); }
+    }
+    wr.selectedColId = wr.cols[0].id;
+    return true;
+  }
+
+  function parseKm1Token(txt) {
+    var m = txt.match(/KM1\|[^\s\n]+/);
+    if (!m) { return null; }
+    var parts = m[0].split("|"), kv = {};
+    for (var i = 1; lt(i, parts.length); i += 1) {
+      var idx = parts[i].indexOf("=");
+      if (gt(idx, 0)) { kv[parts[i].slice(0, idx)] = parts[i].slice(idx + 1); }
+    }
+    if (kv.typ === "szafa") {
+      var wMm = parseIntSafe(kv.szer, 240) * 10, hMm = parseIntSafe(kv.wys, 265) * 10, dMm = parseIntSafe(kv.gl, 60) * 10;
+      var cnt = Math.max(2, Math.ceil((wMm - 100) / 650)), cw = Math.round(wMm / cnt), cols = [];
+      for (var c = 0; lt(c, cnt); c += 1) { cols.push({ w: cw, role: c === 1 ? "hang_drw" : "shelves" }); }
+      return { kind: "wardrobe", w: wMm, h: hMm, d: dMm, decorFront: kv.front || "5981 BS", hardware: kv.ok === "blum" ? "blum" : "gtv_pro", cols: cols };
+    }
+    return {
+      kind: "kitchen_pro", layout: kv.uklad || "L",
+      wA: parseIntSafe(kv.wA, 300) * 10, wB: parseIntSafe(kv.wB, 200) * 10, wC: parseIntSafe(kv.wC, 0) * 10,
+      h: parseIntSafe(kv.h, 265) * 10, decorLower: kv.fD || "5981 BS", decorUpper: kv.fD || "5981 BS",
+      decorTop: kv.blat || "K003 FP", hardware: kv.ok === "blum" ? "blum" : "gtv_pro"
+    };
+  }
+
+  function importFromText(txt) {
+    if (!txt) { return false; }
+    var m = txt.match(/proj=([A-Za-z0-9\-_]+)/);
+    if (m) { try { return applyImported(decodeB64Url(m[1])); } catch (e) {} }
+    var km1 = parseKm1Token(txt);
+    if (km1) { return applyImported(km1); }
+    try { return applyImported(decodeB64Url(txt.trim().split(/\s+/)[0])); } catch (e2) { return false; }
+  }
+
+  function buildProjUrl() {
+    var obj = state.mode === "kitchen"
+      ? { v: 53, kind: "kitchen_pro", layout: state.kitchen.layout, h: state.kitchen.h, doubleRow: state.kitchen.doubleRow, island: state.kitchen.island, decorLower: state.kitchen.decorLower, decorUpper: state.kitchen.decorUpper, decorTop: state.kitchen.decorTop, hardware: state.kitchen.hardware, walls: { A: { len: state.kitchen.wallA, cabs: state.kitchen.walls.A }, B: { len: state.kitchen.wallB, cabs: state.kitchen.walls.B }, C: { len: state.kitchen.wallC, cabs: state.kitchen.walls.C }, ISLAND: { len: state.kitchen.islandW, cabs: state.kitchen.walls.ISLAND } } }
+      : { v: 53, kind: "wardrobe", w: state.wardrobe.w, h: state.wardrobe.h, d: state.wardrobe.d, topH: state.wardrobe.topH, backType: state.wardrobe.backType, decorFront: state.wardrobe.decorFront, decorBody: state.wardrobe.decorBody, hardware: state.wardrobe.hardware, cols: state.wardrobe.cols };
+    return "https://www.kaszmir-meble.pl/rozrys-pro?pro=1#proj=" + encodeB64Url(obj);
+  }
+
+  function showToast(msg) { var el = doc.getElementById("kmrToast"); if (el) { el.textContent = msg; } }
+  function fallbackCopy(text, okMsg) {
+    var ta = doc.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    doc.body.appendChild(ta); ta.focus(); ta.select();
+    try { doc.execCommand("copy"); showToast(okMsg); } catch (e) { showToast("Skopiuj ręcznie z pola."); }
+    doc.body.removeChild(ta);
+  }
+  function copyTextSafe(text, okMsg) {
+    if (win.navigator && win.navigator.clipboard && win.navigator.clipboard.writeText) {
+      win.navigator.clipboard.writeText(text).then(function () { showToast(okMsg); }, function () { fallbackCopy(text, okMsg); });
+    } else { fallbackCopy(text, okMsg); }
+  }
+
+  function buildPartsText(sep) {
+    var rows = [["#", "Moduł", "Element", "Grupa", "Dekor", "Gr.", "Dł.", "Szer.", "Szt.", "Słój", "Okleina PUR", "PUR (mb)"].join(sep)];
+    var list = lastCalc.proj.parts;
+    for (var i = 0; lt(i, list.length); i += 1) {
+      var p = list[i];
+      rows.push([p.idx, p.mod, p.elem, p.grp, p.decorName, p.thick, p.len, p.wid, p.qty, p.grain, p.purTxt, p.purMb].join(sep));
+    }
+    return rows.join("\n");
+  }
+
+  function buildERozrysCsv() {
+    function esc(v) {
+      var s = String(v === undefined || v === null ? "" : v).replace(/;/g, ",").replace(/\r?\n/g, " ");
+      if (s && (s.charAt(0) === "=" || s.charAt(0) === "+" || s.charAt(0) === "-" || s.charAt(0) === "@")) { s = "'" + s; }
+      return s;
+    }
+    var rows = ["Nazwa_plyty;Grubosc_mm;Nazwa_formatki;Dlugosc;Szerokosc;Ilosc;Uslojenie;Okleina_przod;Okleina_tyl;Okleina_lewo;Okleina_prawo;Grubosc_obrzeza_PUR_mm;PUR_mb"];
+    var list = lastCalc.proj.parts;
+    for (var i = 0; lt(i, list.length); i += 1) {
+      var p = list[i];
+      rows.push([esc(p.decorName), p.thick, esc(p.mod + " - " + p.elem), p.len, p.wid, p.qty, p.grain === "TAK" ? "wzdłuż długości" : "bez znaczenia", p.eL1, p.eL2, p.eW1, p.eW2, p.purTxt === "Brak" ? "0.0" : "1.0", p.purMb.toFixed(2)].join(";"));
+    }
+    return "\uFEFF" + rows.join("\r\n");
+  }
+
+  function exportCsvERozrys() {
+    var blob = new Blob([buildERozrysCsv()], { type: "text/csv;charset=utf-8;" });
+    var url = win.URL.createObjectURL(blob), a = doc.createElement("a");
+    a.href = url; a.download = "kaszmir-meble-erozrys-v53-" + state.mode + ".csv";
+    doc.body.appendChild(a); a.click(); doc.body.removeChild(a);
+    win.URL.revokeObjectURL(url);
+    showToast("Pobrano plik .CSV dla eRozrys / Daro (pojedynczy UTF-8 BOM).");
+  }
+
+  function fillSelect(id, list, val) {
+    var sel = doc.getElementById(id); if (!sel) { return; }
+    sel.textContent = "";
+    for (var i = 0; lt(i, list.length); i += 1) {
+      var o = doc.createElement("option"); o.value = list[i].id; o.textContent = list[i].name;
+      if (list[i].id === val) { o.selected = true; }
+      sel.appendChild(o);
+    }
+  }
+
+  function renderAll() {
+    lastCalc = calculateAll();
+    doc.getElementById("kmrModeKitchen").classList.toggle("is-active", state.mode === "kitchen");
+    doc.getElementById("kmrModeWardrobe").classList.toggle("is-active", state.mode === "wardrobe");
+    doc.getElementById("kmrKitchenPanel").hidden = state.mode !== "kitchen";
+    doc.getElementById("kmrWardrobePanel").hidden = state.mode !== "wardrobe";
+
+    var k = state.kitchen;
+    doc.getElementById("kmrKLayout").value = k.layout;
+    doc.getElementById("kmrKHeight").value = String(k.h);
+    doc.getElementById("kmrKGap").value = String(k.gap);
+    doc.getElementById("kmrKWallA").value = String(k.wallA);
+    doc.getElementById("kmrKWallB").value = String(k.wallB);
+    doc.getElementById("kmrKWallC").value = String(k.wallC);
+    doc.getElementById("kmrKWallBWrap").hidden = k.layout === "I";
+    doc.getElementById("kmrKWallCWrap").hidden = k.layout !== "U";
+    doc.getElementById("kmrKPlinth").value = String(k.plinth);
+    doc.getElementById("kmrKBaseH").value = String(k.baseH);
+    doc.getElementById("kmrKSplashH").value = String(k.splashH);
+    doc.getElementById("kmrKBlendTop").value = String(k.blendTop);
+    doc.getElementById("kmrKBlendLR").value = String(k.blendLR);
+    doc.getElementById("kmrKIslandW").value = String(k.islandW);
+    doc.getElementById("kmrKDoubleRow").checked = k.doubleRow;
+    doc.getElementById("kmrKIsland").checked = k.island;
+    doc.getElementById("kmrKHardware").value = k.hardware;
+    doc.getElementById("kmrKLed").value = k.ledMode;
+    doc.getElementById("kmrKGrainLock").checked = k.grainLock;
+    doc.getElementById("kmrKBundle").checked = k.bundle;
+    doc.getElementById("kmrKOver50").checked = k.over50;
+
+    var ctx = getSelCab(), wp = doc.getElementById("kmrKWallPills"); wp.textContent = "";
+    var actW = getActiveWalls();
+    for (var wi = 0; lt(wi, actW.length); wi += 1) {
+      var wk = actW[wi], b = doc.createElement("button");
+      b.type = "button"; b.className = "kmr-pill-btn" + (wk === k.activeWall ? " is-active" : "");
+      b.textContent = WALL_NAMES[wk] + " (" + wallTarget(wk) + ")";
+      (function (key) { b.addEventListener("click", function () { state.kitchen.activeWall = key; ensureKitchenSel(); renderAll(); }); })(wk);
+      wp.appendChild(b);
+    }
+    var bal = getWallBal(ctx.wk), balEl = doc.getElementById("kmrKBalance");
+    balEl.className = "kmr-balance is-" + bal.status + " kmr-num";
+    balEl.textContent = "Bilans: Szafki " + bal.cabs + " + Narożnik " + bal.corner + " + Blendy " + bal.bl + " = " + bal.used + " / " + bal.tgt + " mm";
+
+    var chBox = doc.getElementById("kmrKCabChips"); chBox.textContent = "";
+    for (var ci = 0; lt(ci, ctx.arr.length); ci += 1) {
+      var cb = ctx.arr[ci], ch = doc.createElement("button");
+      ch.type = "button"; ch.className = "kmr-chip" + (cb.id === ctx.cab.id ? " is-active" : "");
+      ch.textContent = "#" + (ci + 1) + " " + (CAB_NAMES[cb.type] || cb.type) + " " + cb.w;
+      (function (id) { ch.addEventListener("click", function () { state.kitchen.selectedCabId = id; renderAll(); }); })(cb.id);
+      chBox.appendChild(ch);
+    }
+    doc.getElementById("kmrKCabType").value = ctx.cab.type;
+    doc.getElementById("kmrKCabW").value = String(ctx.cab.w);
+    doc.getElementById("kmrKDrwH").value = String(getGtvBackHeightMm(ctx.cab.drwH));
+    doc.getElementById("kmrKCabUpper").value = ctx.cab.upper || "upper_double";
+    doc.getElementById("kmrKDrwHWrap").hidden = !(ctx.cab.type === "base_drawers" || ctx.cab.type === "island_drawers");
+    doc.getElementById("kmrKUpperWrap").hidden = isTower(ctx.cab.type) || ctx.wk === "ISLAND";
+    doc.getElementById("kmrKMoveL").disabled = ctx.idx === 0;
+    doc.getElementById("kmrKMoveR").disabled = ctx.idx === ctx.arr.length - 1;
+    doc.getElementById("kmrKDelCab").disabled = le(ctx.arr.length, 1);
+
+    doc.getElementById("kmrCostNote").textContent = "Materiały: " + lastCalc.mat.toLocaleString("pl-PL") + " zł • Okucia: " + lastCalc.hw.toLocaleString("pl-PL") + " zł • Montaż: " + lastCalc.lab.toLocaleString("pl-PL") + " zł | Wycena 0 zł • Hilti 200 zł zwrot przy umowie.";
+
+    var wr = state.wardrobe;
+    doc.getElementById("kmrWW").value = String(wr.w); doc.getElementById("kmrWH").value = String(wr.h); doc.getElementById("kmrWD").value = String(wr.d);
+    doc.getElementById("kmrWPlinth").value = String(wr.plinth); doc.getElementById("kmrWTopH").value = String(wr.topH); doc.getElementById("kmrWBlend").value = String(wr.blend);
+    doc.getElementById("kmrWBack").value = wr.backType; doc.getElementById("kmrWHw").value = wr.hardware;
+
+    var colCtx = getSelCol(), wCh = doc.getElementById("kmrWColChips"); wCh.textContent = "";
+    for (var wci = 0; lt(wci, wr.cols.length); wci += 1) {
+      var wc = wr.cols[wci], wb = doc.createElement("button");
+      wb.type = "button"; wb.className = "kmr-chip" + (wc.id === colCtx.col.id ? " is-active" : "");
+      wb.textContent = "K" + (wci + 1) + " • " + wc.w + " mm";
+      (function (id) { wb.addEventListener("click", function () { state.wardrobe.selectedColId = id; renderAll(); }); })(wc.id);
+      wCh.appendChild(wb);
+    }
+    doc.getElementById("kmrWColW").value = String(colCtx.col.w);
+    doc.getElementById("kmrWColRole").value = colCtx.col.role;
+    doc.getElementById("kmrWDelCol").disabled = le(wr.cols.length, 1);
+
+    var drcBox = doc.getElementById("kmrDrcBar"); drcBox.textContent = "";
+    for (var d = 0; lt(d, lastCalc.proj.drc.length); d += 1) {
+      var sp = doc.createElement("span"); sp.className = "kmr-drc-pill is-" + lastCalc.proj.drc[d].lvl;
+      sp.textContent = lastCalc.proj.drc[d].txt; drcBox.appendChild(sp);
+    }
+
+    var vTabs = doc.getElementById("kmrViewTabs"); vTabs.textContent = "";
+    var vList = [{ id: "front", lbl: "Rysunek 2D Front" }, { id: "inside", lbl: "Wnętrze / Układ + LED" }, { id: "sheet", lbl: "Arkusz CNC 2800×2070" }];
+    for (var vi = 0; lt(vi, vList.length); vi += 1) {
+      var vb = doc.createElement("button"); vb.type = "button"; vb.className = "kmr-view-btn" + (state.view === vList[vi].id ? " is-active" : "");
+      vb.textContent = vList[vi].lbl;
+      (function (vid) { vb.addEventListener("click", function () { state.view = vid; renderAll(); }); })(vList[vi].id);
+      vTabs.appendChild(vb);
+    }
+
+    doc.getElementById("kmrSheetBar").hidden = state.view !== "sheet";
+    var shSel = doc.getElementById("kmrSheetSelect"), luSel = doc.getElementById("kmrLupaSelect");
+    shSel.textContent = ""; luSel.textContent = "";
+    if (ge(state.activeSheetIdx, lastCalc.sheets.length)) { state.activeSheetIdx = 0; }
+    for (var si = 0; lt(si, lastCalc.sheets.length); si += 1) {
+      var sh = lastCalc.sheets[si], lbl = "Arkusz #" + sh.id + ": " + sh.decorName + " (" + sh.thick + " mm) — " + sh.utilPct + "%";
+      var o1 = doc.createElement("option"); o1.value = String(si); o1.textContent = lbl; if (si === state.activeSheetIdx) { o1.selected = true; } shSel.appendChild(o1);
+      var o2 = doc.createElement("option"); o2.value = String(si); o2.textContent = lbl; if (si === state.activeSheetIdx) { o2.selected = true; } luSel.appendChild(o2);
+    }
+    var curS = lastCalc.sheets[state.activeSheetIdx];
+    doc.getElementById("kmrSheetMeta").textContent = curS ? ("Uzysk: " + curS.utilPct + "% • Odpad: " + curS.wastePct + "%") : "";
+
+    var kpiBox = doc.getElementById("kmrKpiGrid"); kpiBox.textContent = "";
+    var kpis = [
+      { lbl: "Arkusze 18 mm", val: lastCalc.s18 + " szt.", sub: "2800×2070 (pole 2770×2040)" },
+      { lbl: "16 mm / HDF 3 mm", val: lastCalc.s16 + " + " + lastCalc.sHdf + " ark.", sub: "Szuflady GTV 16 mm + HDF" },
+      { lbl: "Obrzeże PUR", val: lastCalc.totalPur + " mb", sub: "Klejenie wodoodporne PUR" },
+      { lbl: "Blaty 38 mm", val: lastCalc.proj.topMb + " mb", sub: "Sztangi 4100 mm: " + lastCalc.proj.barsTotal + " szt." },
+      { lbl: "Okucia główne", val: lastCalc.proj.drawers + " szufl. / " + lastCalc.proj.hinges + " zaw.", sub: "Prostowniki: " + lastCalc.proj.rectifiers + " szt." },
+      { lbl: "Widełki (−5% / +10%)", val: lastCalc.rangeText, sub: "Wycena 0 zł • Hilti 200 zł zwrot", dark: true }
+    ];
+    for (var ki = 0; lt(ki, kpis.length); ki += 1) {
+      var kd = doc.createElement("div"); kd.className = "kmr-kpi" + (kpis[ki].dark ? " is-dark" : "");
+      var kl = doc.createElement("div"); kl.className = "kmr-kpi-lbl"; kl.textContent = kpis[ki].lbl;
+      var kv = doc.createElement("div"); kv.className = "kmr-kpi-val"; kv.textContent = kpis[ki].val;
+      var ks = doc.createElement("div"); ks.className = "kmr-kpi-sub"; ks.textContent = kpis[ki].sub;
+      kd.appendChild(kl); kd.appendChild(kv); kd.appendChild(ks); kpiBox.appendChild(kd);
+    }
+
+    var fList = ["ALL", "Korpusy 18 mm", "Fronty 18 mm", "Szuflady 16 mm", "Plecy HDF 3 mm", "Blendy i Cokoły", "Blaty 38 mm"];
+    var fBox = doc.getElementById("kmrPartFilters"); fBox.textContent = "";
+    for (var fi = 0; lt(fi, fList.length); fi += 1) {
+      var fn = fList[fi], fb = doc.createElement("button");
+      fb.type = "button"; fb.className = "kmr-pill-btn" + (state.partFilter === fn ? " is-active" : "");
+      fb.textContent = fn === "ALL" ? ("Wszystkie (" + lastCalc.proj.parts.length + ")") : fn;
+      (function (name) { fb.addEventListener("click", function () { state.partFilter = name; renderAll(); }); })(fn);
+      fBox.appendChild(fb);
+    }
+
+    var pBody = doc.getElementById("kmrPartsBody"); pBody.textContent = "";
+    for (var pi = 0; lt(pi, lastCalc.proj.parts.length); pi += 1) {
+      var pt = lastCalc.proj.parts[pi];
+      if (state.partFilter !== "ALL" && pt.grp !== state.partFilter) { continue; }
+      var tr = doc.createElement("tr");
+      var vals = [pt.idx, pt.mod, pt.elem, pt.grp, pt.decorName, pt.thick + " mm", pt.len, pt.wid, pt.qty, pt.grain, pt.purTxt, pt.purMb];
+      for (var vi2 = 0; lt(vi2, vals.length); vi2 += 1) {
+        var td = doc.createElement("td");
+        if (vi2 === 10 && pt.purTxt !== "Brak") { var tg = doc.createElement("span"); tg.className = "kmr-tag-pur"; tg.textContent = String(vals[vi2]); td.appendChild(tg); }
+        else { td.textContent = String(vals[vi2]); }
+        tr.appendChild(td);
+      }
+      pBody.appendChild(tr);
+    }
+
+    var purBody = doc.getElementById("kmrPurBody"); purBody.textContent = "";
+    for (var di = 0; lt(di, lastCalc.decKeys.length); di += 1) {
+      var ag = lastCalc.decAgg[lastCalc.decKeys[di]], trP = doc.createElement("tr");
+      var avg = gt(ag.sheets, 0) ? (Math.round(ag.utilSum / ag.sheets) + "%") : "Sztanga 4100";
+      var rowP = [ag.name, ag.thick + " mm", gt(ag.sheets, 0) ? (ag.sheets + " szt.") : (lastCalc.proj.barsTotal + " szt."), avg, (Math.round(ag.purMb * 10) / 10) + " mb"];
+      for (var rp = 0; lt(rp, rowP.length); rp += 1) { var tdP = doc.createElement("td"); tdP.textContent = rowP[rp]; trP.appendChild(tdP); }
+      purBody.appendChild(trP);
+    }
+
+    var bBody = doc.getElementById("kmrBomBody"); bBody.textContent = "";
+    for (var bi = 0; lt(bi, lastCalc.proj.bom.length); bi += 1) {
+      var bm = lastCalc.proj.bom[bi], trB = doc.createElement("tr");
+      var rowB = [bm.cat, bm.name, String(bm.qty), bm.unit];
+      for (var rb = 0; lt(rb, rowB.length); rb += 1) { var tdB = doc.createElement("td"); tdB.textContent = rowB[rb]; trB.appendChild(tdB); }
+      bBody.appendChild(trB);
+    }
+
+    var pLink = buildProjUrl();
+    var waMsg = "Kaszmir Meble ROZRYS PRO v5.3 • Arkusze 18 mm: " + lastCalc.s18 + " • PUR: " + lastCalc.totalPur + " mb • Widełki: " + lastCalc.rangeText + "\n" + pLink;
+    doc.getElementById("kmrBtnWa").href = "https://wa.me/48500310600?text=" + encodeURIComponent(waMsg);
+    doc.getElementById("kmrBtnMail").href = "mailto:info@kaszmir-meble.pl?bcc=montaz.glogow@gmail.com&subject=" + encodeURIComponent("Karta ROZRYS PRO v5.3 — Kaszmir Meble") + "&body=" + encodeURIComponent(waMsg);
+    drawMainCanvas();
+  }
+
+  function renderLupa() {
+    var sh = lastCalc.sheets[state.activeSheetIdx] || lastCalc.sheets[0];
+    doc.getElementById("kmrLupaTitle").textContent = sh ? ("Arkusz #" + sh.id + " • " + sh.decorName + " (" + sh.thick + " mm) • Uzysk " + sh.utilPct + "%") : "Brak";
+    drawSheet(doc.getElementById("kmrLupaCanvas"), sh);
+    var leg = doc.getElementById("kmrLupaLegend");
+    if (sh) {
+      var arr = [];
+      for (var i = 0; lt(i, sh.rects.length); i += 1) { arr.push("#" + sh.rects[i].idx + " " + sh.rects[i].elem + " (" + sh.rects[i].w + "×" + sh.rects[i].h + ")"); }
+      leg.textContent = "Formatki (" + sh.rects.length + "): " + arr.join(" | ");
+    } else { leg.textContent = ""; }
+  }
+
+  function initSelects() {
+    fillSelect("kmrKDecBody", DECORS, state.kitchen.decorBody);
+    fillSelect("kmrKDecLower", DECORS, state.kitchen.decorLower);
+    fillSelect("kmrKDecUpper", DECORS, state.kitchen.decorUpper);
+    fillSelect("kmrKDecTop", TOP_DECORS, state.kitchen.decorTop);
+    fillSelect("kmrWDecFront", DECORS, state.wardrobe.decorFront);
+    fillSelect("kmrWDecBody", DECORS, state.wardrobe.decorBody);
+  }
+
+  function bindEvents() {
+    doc.getElementById("kmrModeKitchen").addEventListener("click", function () { state.mode = "kitchen"; renderAll(); });
+    doc.getElementById("kmrModeWardrobe").addEventListener("click", function () { state.mode = "wardrobe"; renderAll(); });
+    var ktabs = root.querySelectorAll("[data-ktab]");
+    for (var t = 0; lt(t, ktabs.length); t += 1) {
+      ktabs[t].addEventListener("click", function () {
+        state.ktab = this.getAttribute("data-ktab");
+        for (var a = 0; lt(a, ktabs.length); a += 1) { ktabs[a].classList.toggle("is-active", ktabs[a].getAttribute("data-ktab") === state.ktab); }
+        for (var p = 1; le(p, 4); p += 1) { doc.getElementById("kmrKPane" + p).hidden = String(p) !== state.ktab; }
+      });
+    }
+    doc.getElementById("kmrBtnTsv").addEventListener("click", function () { copyTextSafe(buildPartsText("\t"), "Skopiowano tabelę TSV do hurtowni."); });
+    doc.getElementById("kmrBtnCsv").addEventListener("click", exportCsvERozrys);
+    doc.getElementById("kmrBtnPrint").addEventListener("click", function () { win.print(); });
+    doc.getElementById("kmrBtnLink").addEventListener("click", function () { copyTextSafe(buildProjUrl(), "Skopiowano link #proj=... do schowka."); });
+    doc.getElementById("kmrBtnImport").addEventListener("click", function () {
+      if (importFromText(doc.getElementById("kmrImportInput").value)) { initSelects(); renderAll(); showToast("Zaimportowano projekt z tokenu #proj / KM1."); }
+      else { showToast("Nie znaleziono poprawnego tokenu proj= ani KM1| w tekście."); }
+    });
+    doc.getElementById("kmrBtnDemoL").addEventListener("click", function () {
+      applyImported({ kind: "kitchen_pro", layout: "L", h: 2650, doubleRow: true, island: false, decorLower: "5981 BS", decorUpper: "5981 BS", decorTop: "K003 FP", walls: { A: { len: 3200, cabs: [{ type: "agd_tower", w: 600 }, { type: "base_drawers", w: 600 }, { type: "base_hob", w: 800, upper: "upper_hood" }, { type: "base_dw", w: 600 }, { type: "base_sink", w: 540 }] }, B: { len: 2200, cabs: [{ type: "base_corner", w: 900 }, { type: "base_drawers", w: 600, upper: "upper_glass" }] } } });
+      initSelects(); renderAll(); showToast("Wczytano przykładową kuchnię L Monolit (blaty dla obu ścian A i B).");
+    });
+
+    var wps = root.querySelectorAll("[data-wpreset]");
+    for (var wp = 0; lt(wp, wps.length); wp += 1) {
+      wps[wp].addEventListener("click", function () {
+        var id = this.getAttribute("data-wpreset"), wr = state.wardrobe;
+        if (id === "tv65") { wr.w = 3500; wr.h = 2500; wr.d = 550; wr.topH = 0; wr.decorFront = "5981 BS"; wr.decorBody = "K105 PW"; wr.cols = [mkCol(600, "shelves"), mkCol(1150, "tv65"), mkCol(1150, "tv65"), mkCol(600, "shelves")]; }
+        else if (id === "hall") { wr.w = 2000; wr.h = 2500; wr.d = 450; wr.topH = 0; wr.cols = [mkCol(500, "shelves"), mkCol(1000, "bench"), mkCol(500, "hang_drw")]; }
+        else if (id === "niche") { wr.w = 2400; wr.h = 2750; wr.d = 600; wr.topH = 0; wr.cols = [mkCol(600, "shelves"), mkCol(600, "hang_drw"), mkCol(600, "hang_drw"), mkCol(600, "shelves")]; }
+        else if (id === "walkin") { wr.w = 3000; wr.h = 2800; wr.d = 620; wr.topH = 0; wr.cols = [mkCol(600, "shelves"), mkCol(600, "hang_drw"), mkCol(600, "hang_drw"), mkCol(600, "hang_drw"), mkCol(600, "shelves")]; }
+        else { wr.w = 1600; wr.h = 2700; wr.d = 550; wr.topH = 0; wr.cols = [mkCol(550, "shelves"), mkCol(550, "shelves"), mkCol(500, "shelves")]; }
+        wr.selectedColId = wr.cols[0].id; initSelects(); renderAll();
+      });
+    }
+
+    doc.getElementById("kmrKLayout").addEventListener("change", function () { state.kitchen.layout = this.value; renderAll(); });
+    doc.getElementById("kmrKHeight").addEventListener("input", function () { state.kitchen.h = parseIntSafe(this.value, 2650); renderAll(); });
+    doc.getElementById("kmrKGap").addEventListener("change", function () { state.kitchen.gap = parseIntSafe(this.value, 3); renderAll(); });
+    doc.getElementById("kmrKWallA").addEventListener("input", function () { state.kitchen.wallA = parseIntSafe(this.value, 3200); renderAll(); });
+    doc.getElementById("kmrKWallB").addEventListener("input", function () { state.kitchen.wallB = parseIntSafe(this.value, 2200); renderAll(); });
+    doc.getElementById("kmrKWallC").addEventListener("input", function () { state.kitchen.wallC = parseIntSafe(this.value, 1800); renderAll(); });
+    doc.getElementById("kmrKPlinth").addEventListener("input", function () { state.kitchen.plinth = parseIntSafe(this.value, 100); renderAll(); });
+    doc.getElementById("kmrKBaseH").addEventListener("input", function () { state.kitchen.baseH = parseIntSafe(this.value, 720); renderAll(); });
+    doc.getElementById("kmrKSplashH").addEventListener("input", function () { state.kitchen.splashH = parseIntSafe(this.value, 580); renderAll(); });
+    doc.getElementById("kmrKBlendTop").addEventListener("input", function () { state.kitchen.blendTop = parseIntSafe(this.value, 30); renderAll(); });
+    doc.getElementById("kmrKBlendLR").addEventListener("input", function () { state.kitchen.blendLR = parseIntSafe(this.value, 30); renderAll(); });
+    doc.getElementById("kmrKIslandW").addEventListener("input", function () { state.kitchen.islandW = parseIntSafe(this.value, 1800); renderAll(); });
+    doc.getElementById("kmrKDoubleRow").addEventListener("change", function () { state.kitchen.doubleRow = this.checked; renderAll(); });
+    doc.getElementById("kmrKIsland").addEventListener("change", function () { state.kitchen.island = this.checked; renderAll(); });
+    doc.getElementById("kmrKAddCab").addEventListener("click", function () { var ctx = getSelCab(); var nc = mkCab(ctx.wk === "ISLAND" ? "island_drawers" : "base_drawers", 600, ctx.wk === "ISLAND" ? "upper_none" : "upper_double", 167); ctx.arr.splice(ctx.idx + 1, 0, nc); state.kitchen.selectedCabId = nc.id; renderAll(); });
+    doc.getElementById("kmrKMoveL").addEventListener("click", function () { var ctx = getSelCab(); if (ctx.idx === 0) { return; } var tmp = ctx.arr[ctx.idx - 1]; ctx.arr[ctx.idx - 1] = ctx.arr[ctx.idx]; ctx.arr[ctx.idx] = tmp; renderAll(); });
+    doc.getElementById("kmrKMoveR").addEventListener("click", function () { var ctx = getSelCab(); if (ctx.idx === ctx.arr.length - 1) { return; } var tmp = ctx.arr[ctx.idx + 1]; ctx.arr[ctx.idx + 1] = ctx.arr[ctx.idx]; ctx.arr[ctx.idx] = tmp; renderAll(); });
+    doc.getElementById("kmrKDelCab").addEventListener("click", function () { var ctx = getSelCab(); if (le(ctx.arr.length, 1)) { return; } ctx.arr.splice(ctx.idx, 1); state.kitchen.selectedCabId = ctx.arr[Math.min(ctx.idx, ctx.arr.length - 1)].id; renderAll(); });
+    doc.getElementById("kmrKCabType").addEventListener("change", function () { getSelCab().cab.type = this.value; renderAll(); });
+    doc.getElementById("kmrKCabW").addEventListener("input", function () { getSelCab().cab.w = parseIntSafe(this.value, 600); renderAll(); });
+    doc.getElementById("kmrKDrwH").addEventListener("change", function () { getSelCab().cab.drwH = getGtvBackHeightMm(this.value); renderAll(); });
+    doc.getElementById("kmrKCabUpper").addEventListener("change", function () { getSelCab().cab.upper = this.value; renderAll(); });
+    doc.getElementById("kmrKDecBody").addEventListener("change", function () { state.kitchen.decorBody = this.value; renderAll(); });
+    doc.getElementById("kmrKDecLower").addEventListener("change", function () { state.kitchen.decorLower = this.value; renderAll(); });
+    doc.getElementById("kmrKDecUpper").addEventListener("change", function () { state.kitchen.decorUpper = this.value; renderAll(); });
+    doc.getElementById("kmrKDecTop").addEventListener("change", function () { state.kitchen.decorTop = this.value; renderAll(); });
+    doc.getElementById("kmrKHardware").addEventListener("change", function () { state.kitchen.hardware = this.value; renderAll(); });
+    doc.getElementById("kmrKLed").addEventListener("change", function () { state.kitchen.ledMode = this.value; renderAll(); });
+    doc.getElementById("kmrKGrainLock").addEventListener("change", function () { state.kitchen.grainLock = this.checked; renderAll(); });
+    doc.getElementById("kmrKBundle").addEventListener("change", function () { state.kitchen.bundle = this.checked; renderAll(); });
+    doc.getElementById("kmrKOver50").addEventListener("change", function () { state.kitchen.over50 = this.checked; renderAll(); });
+    doc.getElementById("kmrR18").addEventListener("input", function () { state.rates.sheet18 = parseFloatSafe(this.value, 310); renderAll(); });
+    doc.getElementById("kmrR16").addEventListener("input", function () { state.rates.sheet16 = parseFloatSafe(this.value, 250); renderAll(); });
+    doc.getElementById("kmrRHdf").addEventListener("input", function () { state.rates.hdf3 = parseFloatSafe(this.value, 95); renderAll(); });
+    doc.getElementById("kmrRTop").addEventListener("input", function () { state.rates.top38 = parseFloatSafe(this.value, 240); renderAll(); });
+    doc.getElementById("kmrRPur").addEventListener("input", function () { state.rates.purMb = parseFloatSafe(this.value, 9.5); renderAll(); });
+    doc.getElementById("kmrRDrw").addEventListener("input", function () { state.rates.drawerSet = parseFloatSafe(this.value, 185); renderAll(); });
+    doc.getElementById("kmrRHinge").addEventListener("input", function () { state.rates.hinge = parseFloatSafe(this.value, 18); renderAll(); });
+    doc.getElementById("kmrRLabor").addEventListener("input", function () { state.rates.laborMb = parseFloatSafe(this.value, 1450); renderAll(); });
+    doc.getElementById("kmrWW").addEventListener("input", function () { state.wardrobe.w = parseIntSafe(this.value, 2400); renderAll(); });
+    doc.getElementById("kmrWH").addEventListener("input", function () { state.wardrobe.h = parseIntSafe(this.value, 2750); renderAll(); });
+    doc.getElementById("kmrWD").addEventListener("input", function () { state.wardrobe.d = parseIntSafe(this.value, 600); renderAll(); });
+    doc.getElementById("kmrWPlinth").addEventListener("input", function () { state.wardrobe.plinth = parseIntSafe(this.value, 100); renderAll(); });
+    doc.getElementById("kmrWTopH").addEventListener("input", function () { state.wardrobe.topH = parseIntSafe(this.value, 0); renderAll(); });
+    doc.getElementById("kmrWBlend").addEventListener("input", function () { state.wardrobe.blend = parseIntSafe(this.value, 20); renderAll(); });
+    doc.getElementById("kmrWBack").addEventListener("change", function () { state.wardrobe.backType = this.value; renderAll(); });
+    doc.getElementById("kmrWHw").addEventListener("change", function () { state.wardrobe.hardware = this.value; renderAll(); });
+    doc.getElementById("kmrWDecFront").addEventListener("change", function () { state.wardrobe.decorFront = this.value; renderAll(); });
+    doc.getElementById("kmrWDecBody").addEventListener("change", function () { state.wardrobe.decorBody = this.value; renderAll(); });
+    doc.getElementById("kmrWAddCol").addEventListener("click", function () { var nc = mkCol(600, "shelves"); state.wardrobe.cols.push(nc); state.wardrobe.selectedColId = nc.id; renderAll(); });
+    doc.getElementById("kmrWDelCol").addEventListener("click", function () { if (le(state.wardrobe.cols.length, 1)) { return; } var ctx = getSelCol(); state.wardrobe.cols.splice(ctx.idx, 1); state.wardrobe.selectedColId = state.wardrobe.cols[0].id; renderAll(); });
+    doc.getElementById("kmrWColW").addEventListener("input", function () { getSelCol().col.w = parseIntSafe(this.value, 600); renderAll(); });
+    doc.getElementById("kmrWColRole").addEventListener("change", function () { getSelCol().col.role = this.value; renderAll(); });
+    doc.getElementById("kmrSheetSelect").addEventListener("change", function () { state.activeSheetIdx = parseIntSafe(this.value, 0); renderAll(); });
+    doc.getElementById("kmrBtnLupa").addEventListener("click", function () { doc.getElementById("kmrLupaModal").hidden = false; renderLupa(); });
+    doc.getElementById("kmrLupaClose").addEventListener("click", function () { doc.getElementById("kmrLupaModal").hidden = true; });
+    doc.getElementById("kmrLupaModal").addEventListener("click", function (ev) { if (ev.target === this) { this.hidden = true; } });
+    doc.getElementById("kmrLupaSelect").addEventListener("change", function () { state.activeSheetIdx = parseIntSafe(this.value, 0); renderLupa(); });
+    win.addEventListener("keydown", function (ev) { if (ev.key === "Escape") { doc.getElementById("kmrLupaModal").hidden = true; } });
+    win.addEventListener("resize", drawMainCanvas);
+  }
+
+  initSelects();
+  bindEvents();
+  if (win.location.hash && win.location.hash.indexOf("proj=") !== -1) {
+    if (importFromText(win.location.hash)) { initSelects(); showToast("Automatycznie wczytano projekt z linku #proj=..."); }
+  }
+  renderAll();
+})(window, document);
+</script>
+</div>
+<!-- KONIEC KASZMIR MEBLE — ROZRYS PRO v5.3 FINAL -->

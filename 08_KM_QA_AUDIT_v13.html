@@ -1,0 +1,90 @@
+<!-- START: KASZMIR MEBLE — SKRYPT KONTROLNY QA v1.3 (WEBADOR-SAFE, ZERO < / > / => / //) -->
+<script id="km-qa-audit-v13">
+(function (win, doc) {
+  "use strict";
+
+  function isLt(a, b) { return Math.sign(b - a) === 1; }
+
+  function countJsonLd() {
+    var nodes = doc.querySelectorAll('script[type="application/ld+json"]');
+    var faqCount = 0, orgCount = 0, i = 0;
+
+    function collect(item) {
+      var k = 0, list;
+      if (!item || typeof item !== "object") { return; }
+      if (Array.isArray(item)) {
+        while (isLt(k, item.length)) { collect(item[k]); k += 1; }
+        return;
+      }
+      if (Array.isArray(item["@graph"])) { collect(item["@graph"]); }
+      list = item["@type"];
+      if (!Array.isArray(list)) { list = list ? [list] : []; }
+      k = 0;
+      while (isLt(k, list.length)) {
+        if (list[k] === "FAQPage") { faqCount += 1; }
+        if (list[k] === "HomeAndConstructionBusiness" || list[k] === "FurnitureStore") { orgCount += 1; }
+        k += 1;
+      }
+    }
+
+    while (isLt(i, nodes.length)) {
+      try { collect(JSON.parse(nodes[i].textContent || "")); } catch (err) { /* skip invalid */ }
+      i += 1;
+    }
+    return { faq: faqCount, org: orgCount, scripts: nodes.length };
+  }
+
+  function findBanned(text) {
+    var low = String(text || "").toLowerCase();
+    var terms = ["140\u00b0c", "pancerna mechanika", "13 mm", "spiek", "konglomerat", "pawlacze", "drzwi przesuwne na szynach", "wled", "esp32"];
+    var hits = [], i = 0;
+    while (isLt(i, terms.length)) {
+      if (low.indexOf(terms[i]) !== -1) { hits.push(terms[i]); }
+      i += 1;
+    }
+    return hits;
+  }
+
+  function countSmallTargets() {
+    var els = doc.querySelectorAll("a, button"), i = 0, count = 0;
+    while (isLt(i, els.length)) {
+      var r = els[i].getBoundingClientRect();
+      if (isLt(0, r.width) && isLt(0, r.height) && (isLt(r.height, 36) || isLt(r.width, 36))) {
+        count += 1;
+      }
+      i += 1;
+    }
+    return count;
+  }
+
+  function countMissingAlt() {
+    var imgs = doc.querySelectorAll("img"), i = 0, miss = 0;
+    while (isLt(i, imgs.length)) {
+      if (!imgs[i].getAttribute("alt") || !imgs[i].getAttribute("alt").trim()) { miss += 1; }
+      i += 1;
+    }
+    return miss;
+  }
+
+  function runAudit() {
+    var h1Count = doc.querySelectorAll("h1").length;
+    var bodyText = (doc.body && doc.body.innerText) ? doc.body.innerText : "";
+    var hasMojibake = bodyText.indexOf("\u00c3") !== -1 || bodyText.indexOf("\u00c5") !== -1 || bodyText.indexOf("\u00c4\u2026") !== -1;
+    var overflowX = isLt(win.innerWidth, doc.documentElement.scrollWidth);
+    return {
+      url: win.location.pathname,
+      h1Count: h1Count,
+      hasMojibake: hasMojibake,
+      overflowX: overflowX,
+      jsonLd: countJsonLd(),
+      bannedHits: findBanned(bodyText),
+      smallTargetsUnder36px: countSmallTargets(),
+      missingAltImages: countMissingAlt(),
+      bridgeReady: Boolean(win.KM_BRIDGE && typeof win.KM_BRIDGE.isLte === "function")
+    };
+  }
+
+  win.KM_QA_AUDIT = { run: runAudit };
+})(window, document);
+</script>
+<!-- KONIEC: KASZMIR MEBLE — SKRYPT KONTROLNY QA v1.3 -->

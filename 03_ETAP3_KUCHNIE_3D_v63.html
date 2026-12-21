@@ -1,0 +1,1412 @@
+<!-- START: KASZMIR MEBLE — KONFIGURATOR KUCHNI 3D FINAL v6.3 (/kuchnie-na-wymiar, KM_BRIDGE v3.3, DRC WYSPY U, MENU MOBILE, WEBADOR-SAFE) -->
+<div id="km-kuchnia-3d-app" class="kmk-root">
+<style>
+header[data-testid="Header"],.wa-header,.jw-header,.jw-header-container,.jw-menu-wrap,.jw-mobile-menu,.jw-mobile-contact,.jw-mobile-bar,.jw-footer-social,.jw-social-follow{display:none!important}
+html,body{overflow-x:clip!important;scroll-behavior:smooth}
+.kmk-root,.kmk-root *,.kmk-root *::before,.kmk-root *::after{box-sizing:border-box;min-width:0}
+.kmk-root{--kmk-bg:#f6f3ee;--kmk-surface:#ffffff;--kmk-kaszmir:#d5cbbd;--kmk-kaszmir-soft:#ebe5dc;--kmk-dark:#171716;--kmk-dark-2:#24211e;--kmk-ink:#1a1917;--kmk-muted:#5a544c;--kmk-line:#ddd5c9;--kmk-gold:#c8a96e;--kmk-gold-dark:#785923;--kmk-wa:#047857;--kmk-wa-hover:#065f46;--kmk-danger:#9f2d2d;width:100%;background:var(--kmk-bg);color:var(--kmk-ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;line-height:1.5;overflow-x:clip;color-scheme:light only;padding-bottom:84px;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+@media (min-width:900px){.kmk-root{padding-bottom:32px}}
+.kmk-root :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--kmk-gold);outline-offset:2px}
+.kmk-hidden{display:none!important}
+.kmk-wrap{width:100%;max-width:1260px;margin:0 auto;padding:0 14px}
+.kmk-nav{position:sticky;top:0;z-index:900;background:rgba(23,21,19,.97);border-bottom:1px solid rgba(200,169,110,.35);color:#f6f3ee}
+.kmk-nav-in{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:62px}
+.kmk-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#f6f3ee;min-height:44px;min-width:0}
+.kmk-mono{width:36px;height:36px;border-radius:9px;background:#11100e;border:1px solid var(--kmk-gold);color:var(--kmk-gold);display:inline-flex;align-items:center;justify-content:center;font-weight:900;font-size:17px;flex-shrink:0}
+.kmk-btxt{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.kmk-bname{font-size:14px;font-weight:800;letter-spacing:.06em;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kmk-bsub{font-size:11px;color:var(--kmk-gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kmk-links{display:none;align-items:center;gap:16px}
+@media(min-width:960px){.kmk-links{display:flex}}
+.kmk-links a{color:#ebe5dc;text-decoration:none;font-size:13.5px;font-weight:600;padding:8px 0;white-space:nowrap}
+.kmk-links a:hover,.kmk-links a.is-current{color:var(--kmk-gold)}
+.kmk-nav-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.kmk-tel{display:none;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;background:var(--kmk-wa);color:#fff;text-decoration:none;font-size:13px;font-weight:700;white-space:nowrap}
+@media(min-width:720px){.kmk-tel{display:inline-flex}}
+.kmk-menu-btn{appearance:none;border:1px solid rgba(200,169,110,.55);background:rgba(255,255,255,.06);color:#f6f3ee;border-radius:10px;min-height:44px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit}
+@media(min-width:960px){.kmk-menu-btn{display:none}}
+.kmk-drawer{background:var(--kmk-dark-2);border-bottom:1px solid rgba(200,169,110,.35);padding:12px 16px 16px;display:grid;gap:8px}
+.kmk-drawer a{display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:10px;background:rgba(255,255,255,.05);color:#f6f3ee;text-decoration:none;font-weight:600;font-size:14px}
+.kmk-drawer a:hover{background:rgba(200,169,110,.16);color:var(--kmk-gold)}
+.kmk-header{background:var(--kmk-dark);color:#f6f3ee;border-radius:14px;padding:18px 20px;margin:16px 0;border:1px solid rgba(200,169,110,0.38)}
+.kmk-kicker{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--kmk-gold);margin-bottom:6px}
+.kmk-monogram{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:6px;border:1px solid var(--kmk-gold);color:var(--kmk-gold);font-weight:800;font-size:13px;background:rgba(200,169,110,0.12)}
+.kmk-h1{margin:0 0 8px;font-size:clamp(21px,3.8vw,32px);line-height:1.18;font-weight:800;color:#f6f3ee;letter-spacing:-0.015em}
+.kmk-h2{margin:0 0 10px;font-size:17px;font-weight:800;color:var(--kmk-dark)}
+.kmk-lead{margin:0 0 12px;font-size:13.5px;color:#d8d1c7;max-width:82ch}
+.kmk-pills{display:flex;flex-wrap:wrap;gap:7px}
+.kmk-pill{padding:4px 11px;border-radius:999px;background:rgba(213,203,189,0.12);border:1px solid rgba(200,169,110,0.42);font-size:11.5px;font-weight:700;color:#f3ede4}
+.kmk-layout{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+@media (min-width:980px){.kmk-layout{grid-template-columns:minmax(0,1.32fr) minmax(370px,0.94fr)}}
+.kmk-stage-card,.kmk-panel-card{background:var(--kmk-surface);border:1px solid var(--kmk-line);border-radius:16px;padding:14px;box-shadow:0 8px 24px rgba(23,23,22,0.05)}
+@media (min-width:980px){.kmk-stage-card{position:sticky;top:74px;padding:16px}.kmk-panel-card{padding:16px 18px}}
+.kmk-canvas-wrap{position:relative;width:100%;height:330px;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#32302d 0%,#171716 100%);border:1px solid #2b2926;touch-action:pan-y;cursor:grab}
+.kmk-canvas-wrap.is-rotate{touch-action:none}
+.kmk-canvas-wrap:active{cursor:grabbing}
+.kmk-canvas-wrap.is-scroll-unlocked{touch-action:pan-y}
+@media (min-width:640px){.kmk-canvas-wrap{height:430px}}
+@media (min-width:980px){.kmk-canvas-wrap{height:510px}}
+.kmk-canvas-target{width:100%;height:100%;display:block}
+.kmk-loader{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(23,23,22,0.92);color:#f6f3ee;font-size:13px;font-weight:600;z-index:10;text-align:center;padding:16px;transition:opacity 0.3s ease}
+.kmk-loader.is-hidden{opacity:0;pointer-events:none}
+.kmk-canvas-badges{position:absolute;top:10px;left:10px;right:10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;pointer-events:none;z-index:5}
+.kmk-hud-chip{background:rgba(23,23,22,0.82);color:#f6f3ee;border:1px solid rgba(200,169,110,0.44);padding:5px 11px;border-radius:999px;font-size:11px;font-weight:700;font-variant-numeric:tabular-nums;backdrop-filter:blur(6px)}
+.kmk-hud-selected{position:absolute;bottom:10px;left:10px;right:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;background:rgba(23,23,22,0.86);color:#f6f3ee;border:1px solid var(--kmk-gold);border-radius:10px;padding:7px 12px;font-size:11.5px;font-weight:700;z-index:5;pointer-events:none;backdrop-filter:blur(6px)}
+.kmk-hud-selected-hint{color:var(--kmk-gold);font-weight:600;font-size:11px}
+.kmk-toolbar{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.kmk-tool-btn{appearance:none;border:1px solid var(--kmk-line);background:var(--kmk-bg);color:var(--kmk-ink);border-radius:10px;min-height:44px;padding:7px 12px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmk-tool-btn.is-active{background:var(--kmk-dark);color:#f6f3ee;border-color:var(--kmk-dark)}
+.kmk-tool-btn:disabled{opacity:0.45;cursor:not-allowed}
+.kmk-drc-bar{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.kmk-drc-pill{padding:5px 10px;border-radius:8px;font-size:11.5px;font-weight:700;background:#edf7f2;border:1px solid #9bd1b9;color:#0f5132}
+.kmk-drc-pill.is-warn{background:#f8f2e4;border-color:#d5be8a;color:#5c4314}
+.kmk-drc-pill.is-err{background:#fdf0f0;border-color:#e2b1b1;color:#8a2424}
+.kmk-specs-mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.kmk-spec-item{background:var(--kmk-bg);border:1px solid var(--kmk-line);border-radius:10px;padding:8px 11px;font-size:11.5px}
+.kmk-spec-item strong{display:block;font-size:13px;color:var(--kmk-ink);font-variant-numeric:tabular-nums}
+.kmk-spec-item span{color:var(--kmk-muted)}
+.kmk-disclaimer{margin-top:10px;padding:11px 12px;border-radius:12px;background:var(--kmk-bg);border:1px solid var(--kmk-line);font-size:12px;color:var(--kmk-muted)}
+.kmk-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:14px}
+@media (min-width:480px){.kmk-steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kmk-step-btn{appearance:none;border:1px solid var(--kmk-line);background:var(--kmk-kaszmir-soft);color:var(--kmk-ink);border-radius:10px;min-height:44px;padding:8px 6px;font-size:12px;font-weight:700;cursor:pointer;text-align:center;font-family:inherit}
+.kmk-step-btn.is-active{background:var(--kmk-dark);color:#f6f3ee;border-color:var(--kmk-dark)}
+.kmk-pane[hidden]{display:none}
+.kmk-group-title{margin:0 0 8px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:var(--kmk-gold-dark)}
+.kmk-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-bottom:14px}
+.kmk-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:14px}
+.kmk-choice-btn{appearance:none;border:1px solid var(--kmk-line);background:var(--kmk-bg);color:var(--kmk-ink);border-radius:10px;min-height:44px;padding:8px;font-size:12px;font-weight:700;cursor:pointer;text-align:center;font-family:inherit}
+.kmk-choice-btn.is-active{background:var(--kmk-dark);color:#f6f3ee;border-color:var(--kmk-gold)}
+.kmk-preset-btn{appearance:none;border:1px solid var(--kmk-line);background:var(--kmk-bg);color:var(--kmk-ink);border-radius:10px;min-height:48px;padding:9px 10px;font-size:11.5px;font-weight:700;cursor:pointer;text-align:left;font-family:inherit}
+.kmk-preset-sub{display:block;font-size:10.5px;font-weight:600;color:var(--kmk-muted);margin-top:2px}
+.kmk-wall-pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.kmk-wall-pill{appearance:none;border:1px solid var(--kmk-line);background:var(--kmk-bg);color:var(--kmk-ink);border-radius:999px;min-height:40px;padding:6px 12px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmk-wall-pill.is-active{background:var(--kmk-dark);color:var(--kmk-gold);border-color:var(--kmk-dark)}
+.kmk-cab-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;padding:9px;border-radius:12px;background:var(--kmk-bg);border:1px solid var(--kmk-line)}
+.kmk-cab-chip{appearance:none;border:1px solid #cfc5b5;background:#ffffff;color:var(--kmk-ink);border-radius:9px;min-height:40px;padding:7px 10px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmk-cab-chip.is-active{background:var(--kmk-dark);color:#ffffff;border-color:var(--kmk-gold);box-shadow:0 0 0 1px var(--kmk-gold)}
+.kmk-cab-actions{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.kmk-act-btn{appearance:none;border:1px solid #cfc5b5;background:var(--kmk-kaszmir-soft);color:var(--kmk-ink);border-radius:9px;min-height:44px;padding:6px 11px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmk-act-btn:disabled{opacity:0.42;cursor:not-allowed}
+.kmk-act-btn.is-primary{background:var(--kmk-dark);color:#f6f3ee;border-color:var(--kmk-dark)}
+.kmk-act-btn.is-danger{color:var(--kmk-danger);background:#fff5f5;border-color:#e5b8b8}
+.kmk-width-presets{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+.kmk-w-btn{appearance:none;border:1px solid var(--kmk-line);background:var(--kmk-bg);color:var(--kmk-ink);border-radius:7px;min-height:38px;padding:5px 9px;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit}
+.kmk-w-btn.is-active{background:var(--kmk-dark);color:var(--kmk-gold);border-color:var(--kmk-dark)}
+.kmk-editor-card{padding:12px;border-radius:12px;background:var(--kmk-bg);border:1px solid var(--kmk-line)}
+.kmk-field{margin-bottom:12px}
+.kmk-field-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;font-size:12px;font-weight:700}
+.kmk-val{color:var(--kmk-gold-dark);font-variant-numeric:tabular-nums;font-weight:800}
+.kmk-range{width:100%;accent-color:var(--kmk-gold-dark);cursor:pointer;margin:2px 0;min-height:32px}
+.kmk-input,.kmk-select{width:100%;min-height:46px;padding:8px 11px;border-radius:10px;border:1px solid #cfc5b5;background:#ffffff;color:var(--kmk-ink);font-size:16px;font-weight:600;font-family:inherit}
+.kmk-checks{display:grid;grid-template-columns:1fr;gap:8px;margin-bottom:12px}
+.kmk-check-card{display:flex;align-items:center;gap:10px;min-height:46px;padding:10px 12px;border-radius:10px;border:1px solid var(--kmk-line);background:var(--kmk-bg);cursor:pointer;font-size:12.5px;font-weight:600}
+.kmk-check-card input{width:20px;height:20px;accent-color:var(--kmk-gold-dark);flex-shrink:0}
+.kmk-swatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-bottom:12px}
+.kmk-swatch{appearance:none;display:flex;align-items:center;gap:8px;padding:7px 9px;border-radius:10px;border:1px solid var(--kmk-line);background:var(--kmk-surface);color:var(--kmk-ink);cursor:pointer;text-align:left;font-size:11.5px;font-weight:700;min-height:48px;font-family:inherit}
+.kmk-swatch.is-active{border-color:var(--kmk-gold-dark);background:var(--kmk-kaszmir-soft);box-shadow:inset 0 0 0 1px var(--kmk-gold-dark)}
+.kmk-swatch-dot{width:22px;height:22px;border-radius:6px;border:1px solid rgba(23,23,22,0.22);flex-shrink:0}
+.kmk-swatch-meta{display:block;font-size:10px;font-weight:600;color:var(--kmk-muted)}
+.kmk-city-alert{margin:10px 0;padding:9px 12px;border-radius:10px;background:#f5efe3;border:1px solid #d5bf90;font-size:12px;color:#4a3714;font-weight:600}
+.kmk-details{margin:10px 0 12px;border:1px solid var(--kmk-line);border-radius:10px;background:var(--kmk-bg);padding:8px 11px}
+.kmk-details summary{cursor:pointer;font-size:12.5px;font-weight:700;color:var(--kmk-ink);min-height:40px;display:flex;align-items:center}
+.kmk-mod-list{margin:6px 0 0;padding-left:16px;font-size:11.5px;color:var(--kmk-muted);max-height:170px;overflow-y:auto}
+.kmk-actions{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.kmk-cta{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:10px 14px;border-radius:11px;border:1px solid transparent;font-size:13.5px;font-weight:700;text-decoration:none;cursor:pointer;text-align:center;font-family:inherit}
+.kmk-cta-wa{background:var(--kmk-wa);color:#ffffff}
+.kmk-cta-wa:hover{background:var(--kmk-wa-hover)}
+.kmk-cta-mail{background:var(--kmk-kaszmir);color:var(--kmk-ink);border-color:#b7aa96}
+.kmk-cta-copy{background:#ffffff;color:var(--kmk-ink);border-color:#c8beae}
+.kmk-cta-rozrys{background:var(--kmk-dark);color:var(--kmk-gold);border-color:var(--kmk-gold)}
+.kmk-status{margin-top:8px;font-size:12.5px;font-weight:600;color:var(--kmk-wa);min-height:18px}
+.kmk-price-box{margin-top:14px;padding:14px;border-radius:12px;background:var(--kmk-dark);color:#f6f3ee;border:1px solid rgba(200,169,110,0.45)}
+.kmk-price-label{font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--kmk-gold);font-weight:700}
+.kmk-price-val{font-size:clamp(22px,4vw,27px);font-weight:800;font-variant-numeric:tabular-nums;margin:2px 0 5px;color:#ffffff}
+.kmk-price-sub{font-size:11.5px;color:#d5cbbd;line-height:1.45}
+.kmk-footer{margin-top:28px;background:var(--kmk-dark);color:#dcd5ca;padding:24px 0;border-top:2px solid var(--kmk-gold);font-size:13px}
+.kmk-footer a{color:#fff;text-decoration:underline}
+.kmk-dock{position:fixed;left:0;right:0;bottom:0;z-index:950;background:rgba(23,21,19,.97);border-top:1px solid rgba(200,169,110,.45);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px))}
+@media(min-width:900px){.kmk-dock{display:none}}
+.kmk-dock a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;text-decoration:none;font-size:13px;font-weight:800}
+.kmk-d-call{background:#2c2825;color:#fff;border:1px solid rgba(200,169,110,.4)}
+.kmk-d-wa{background:var(--kmk-wa);color:#fff}
+.kmk-d-s{background:var(--kmk-gold);color:var(--kmk-dark)}
+</style>
+
+<header class="kmk-nav">
+  <div class="kmk-wrap kmk-nav-in">
+    <a class="kmk-brand" href="/">
+      <span class="kmk-mono" aria-hidden="true">K</span>
+      <span class="kmk-btxt"><span class="kmk-bname">KASZMIR MEBLE</span><span class="kmk-bsub">Kuchnie Monolit do 280 cm • Lubin</span></span>
+    </a>
+    <nav class="kmk-links" aria-label="Menu główne">
+      <a href="/">Start</a>
+      <a href="/kuchnie-na-wymiar" class="is-current" aria-current="page">Kuchnie 3D</a>
+      <a href="/szafy-na-wymiar">Szafy 3D</a>
+      <a href="/galeria-realizacji">Galeria</a>
+      <a href="/kontakt-i-pytania">Kontakt i FAQ</a>
+    </nav>
+    <div class="kmk-nav-actions">
+      <a class="kmk-tel" href="tel:+48500310600">500 310 600</a>
+      <button type="button" id="kmkMenuToggle" class="kmk-menu-btn" aria-expanded="false" aria-controls="kmkDrawer">Menu</button>
+    </div>
+  </div>
+  <div id="kmkDrawer" class="kmk-drawer kmk-hidden">
+    <a href="/">Strona główna</a>
+    <a href="/szafy-na-wymiar">Konfigurator Szaf Monolit 3D</a>
+    <a href="/galeria-realizacji">Galeria realizacji</a>
+    <a href="/kontakt-i-pytania">Kontakt, pomiar laserowy i FAQ</a>
+  </div>
+</header>
+
+<div class="kmk-wrap">
+  <section class="kmk-header">
+    <div class="kmk-kicker"><span class="kmk-monogram" aria-hidden="true">K</span> Kaszmir Meble • Budżet Premium • Monolit do 280 cm</div>
+    <h1 class="kmk-h1">Konfigurator Kuchni 3D na Wymiar (Edycja Szafek)</h1>
+    <p class="kmk-lead">Kliknij dowolną szafkę bezpośrednio na wizualizacji 3D lub wybierz ją z listy, aby zmienić jej typ, szerokość, układ szafek górnych albo kolejność na ścianie. Wstępna wycena kosztuje <strong>0 zł</strong> (kalkulacja w konfiguratorze ma charakter poglądowy), a pomiar laserowy <strong>Hilti PR 30-HVS</strong> z walizką 180 wzorników kosztuje <strong>200 zł</strong> (w 100% odliczane przy umowie).</p>
+    <div class="kmk-pills">
+      <span class="kmk-pill">Wodoodporne klejenie obrzeży PUR</span>
+      <span class="kmk-pill">GTV Axis Pro Super-Slim 14 mm (40 kg) w cenie</span>
+      <span class="kmk-pill">Blaty laminowane 38 mm i fronty 18 mm</span>
+      <span class="kmk-pill">Bazowe dekory do 2 tygodni</span>
+    </div>
+  </section>
+
+  <div class="kmk-layout">
+    <div class="kmk-stage-card">
+      <h2 class="kmk-h2">Interaktywny podgląd 3D kuchni</h2>
+      <div id="kmkCanvasWrap" class="kmk-canvas-wrap is-scroll-unlocked">
+        <div id="kmkLoader" class="kmk-loader"><span>Uruchamianie interaktywnej sceny 3D Kaszmir Meble...</span></div>
+        <div class="kmk-canvas-badges">
+          <span id="kmkHudDims" class="kmk-hud-chip">Układ I • 3,2 mb • Wys. 260 cm</span>
+          <span id="kmkHudLed" class="kmk-hud-chip">COB LED 3000K</span>
+        </div>
+        <div id="kmkHudSelected" class="kmk-hud-selected">
+          <span id="kmkHudSelText">Wybrana: #1 Słupek AGD • Ściana A • 60 cm</span>
+          <span class="kmk-hud-selected-hint">Kliknij szafkę 3D, aby edytować</span>
+        </div>
+        <div id="kmkThreeTarget" class="kmk-canvas-target"></div>
+      </div>
+
+      <div class="kmk-toolbar">
+        <button type="button" id="kmkBtnDrawers" class="kmk-tool-btn">Wysuń szuflady / cargo</button>
+        <button type="button" id="kmkBtnMood" class="kmk-tool-btn">Tryb: Dzień</button>
+        <button type="button" id="kmkBtnResetCam" class="kmk-tool-btn">Resetuj widok</button>
+        <button type="button" id="kmkBtnUndoTop" class="kmk-tool-btn" disabled>↶ Cofnij</button>
+        <button type="button" id="kmkBtnTouchLock" class="kmk-tool-btn">Obrót 3D: Wyłączony</button>
+      </div>
+
+      <div id="kmkDrcBar" class="kmk-drc-bar" aria-live="polite"></div>
+
+      <div class="kmk-specs-mini">
+        <div class="kmk-spec-item"><span>Łączna długość / liczba szafek</span><strong id="kmkStatMb">3,2 mb • 5 modułów</strong></div>
+        <div class="kmk-spec-item"><span>Standard techniczny</span><strong id="kmkStatHw">GTV Super-Slim 14 mm + PUR</strong></div>
+      </div>
+
+      <div class="kmk-disclaimer">Konfigurator 3D ma charakter <strong>poglądowy</strong> — pozwala swobodnie ustawić szafki, proporcje i dekory przed spotkaniem. Każdą kuchnię dopasowujemy co do milimetra po pomiarze laserowym <strong>Hilti PR 30-HVS</strong> na miejscu.</div>
+    </div>
+
+    <div class="kmk-panel-card">
+      <h2 class="kmk-h2">Konfiguracja zabudowy w 4 krokach</h2>
+      <div class="kmk-steps" role="tablist">
+        <button type="button" class="kmk-step-btn is-active" data-kmk-step="1" role="tab" aria-selected="true">1. Układ</button>
+        <button type="button" class="kmk-step-btn" data-kmk-step="2" role="tab" aria-selected="false">2. Szafki</button>
+        <button type="button" class="kmk-step-btn" data-kmk-step="3" role="tab" aria-selected="false">3. Dekory</button>
+        <button type="button" class="kmk-step-btn" data-kmk-step="4" role="tab" aria-selected="false">4. Wycena</button>
+      </div>
+
+      <section id="kmkPane1" class="kmk-pane" data-kmk-pane="1">
+        <p class="kmk-group-title">Gotowe układy startowe</p>
+        <div class="kmk-grid-2">
+          <button type="button" class="kmk-preset-btn" data-kmk-preset="monolit_i">Kaszmir Monolit (I)<span class="kmk-preset-sub">320 cm • Słupek + Szuflady + Zlew</span></button>
+          <button type="button" class="kmk-preset-btn" data-kmk-preset="corner_l">Narożna (L)<span class="kmk-preset-sub">320 × 180 cm • Pełna ergonomia</span></button>
+          <button type="button" class="kmk-preset-btn" data-kmk-preset="u_window">Układ U z oknem<span class="kmk-preset-sub">260 × 180 × 150 cm • Okno nad zlewem</span></button>
+          <button type="button" class="kmk-preset-btn" data-kmk-preset="with_island">Kuchnia z Wyspą<span class="kmk-preset-sub">320 cm + Wyspa 180 cm</span></button>
+        </div>
+        <p class="kmk-group-title">Kształt zabudowy</p>
+        <div class="kmk-grid-3">
+          <button type="button" class="kmk-choice-btn is-active" data-kmk-layout="I">Prosta (I)</button>
+          <button type="button" class="kmk-choice-btn" data-kmk-layout="L">Narożna (L)</button>
+          <button type="button" class="kmk-choice-btn" data-kmk-layout="U">Układ U</button>
+        </div>
+        <div class="kmk-field">
+          <div class="kmk-field-head"><label for="kmkHeight">Wysokość zabudowy pod sufit (maks. 280 cm)</label><span id="kmkHeightVal" class="kmk-val">260 cm</span></div>
+          <input id="kmkHeight" class="kmk-range" type="range" min="240" max="280" step="5" value="260" />
+        </div>
+        <div class="kmk-checks">
+          <label class="kmk-check-card"><input id="kmkIsland" type="checkbox" /><span>Dodaj Wyspę kuchenną (osobna strefa szafek z blatem laminowanym 38 mm)</span></label>
+        </div>
+      </section>
+
+      <section id="kmkPane2" class="kmk-pane" data-kmk-pane="2" hidden>
+        <p class="kmk-group-title">Wybierz ścianę / strefę</p>
+        <div id="kmkWallPills" class="kmk-wall-pills"></div>
+        <p class="kmk-group-title">Szafki na tej ścianie (kliknij, aby edytować)</p>
+        <div id="kmkCabChips" class="kmk-cab-chips"></div>
+        <div class="kmk-cab-actions">
+          <button type="button" id="kmkActLeft" class="kmk-act-btn">← W lewo</button>
+          <button type="button" id="kmkActRight" class="kmk-act-btn">W prawo →</button>
+          <button type="button" id="kmkActAdd" class="kmk-act-btn is-primary">+ Dodaj szafkę</button>
+          <button type="button" id="kmkActDup" class="kmk-act-btn">Duplikuj</button>
+          <button type="button" id="kmkActDel" class="kmk-act-btn is-danger">Usuń</button>
+          <button type="button" id="kmkActUndo" class="kmk-act-btn" disabled>↶ Cofnij</button>
+        </div>
+        <div class="kmk-editor-card">
+          <div class="kmk-field">
+            <div class="kmk-field-head"><label for="kmkCabType">Typ wybranej szafki</label><span id="kmkCabBadge" class="kmk-val">#1 • Ściana A</span></div>
+            <select id="kmkCabType" class="kmk-select">
+              <option value="base_drawers">Szuflady 3× GTV Axis Pro Super-Slim (układ 1+2)</option>
+              <option value="base_drawers_2">Szuflady 2× wysokie (garnki)</option>
+              <option value="base_doors">Szafka z drzwiczkami (2 skrzydła powyżej 65 cm)</option>
+              <option value="base_sink">Szafka ze zlewem i baterią</option>
+              <option value="base_hob">Szafka pod płytę indukcyjną (4-polowa)</option>
+              <option value="base_dishwasher">Zmywarka w zabudowie (45 lub 60 cm)</option>
+              <option value="base_cargo">Cargo podblatowe (wąskie 15–30 cm)</option>
+              <option value="tower_oven">Słupek AGD pod sufit (piekarnik + mikrofala)</option>
+              <option value="tower_fridge">Słupek pod lodówkę pod sufit (60/40)</option>
+              <option value="tower_pantry">Słupek spiżarniany pod sufit (wysoki)</option>
+            </select>
+          </div>
+          <div class="kmk-field">
+            <div class="kmk-field-head"><label for="kmkCabWidth">Szerokość wybranej szafki</label><span id="kmkCabWidthVal" class="kmk-val">60 cm</span></div>
+            <div id="kmkWidthPresets" class="kmk-width-presets"></div>
+            <input id="kmkCabWidth" class="kmk-range" type="range" min="15" max="120" step="5" value="60" />
+          </div>
+          <div id="kmkUpperWrap" class="kmk-field">
+            <div class="kmk-field-head"><label for="kmkCabUpper">Zabudowa górna nad tą szafką</label></div>
+            <select id="kmkCabUpper" class="kmk-select">
+              <option value="double">Dwurzędowa pod sufit (Monolit + blenda)</option>
+              <option value="single">Pojedyncza wisząca (34 cm)</option>
+              <option value="hood">Szafka z okapem (podniesiona)</option>
+              <option value="open_shelf">Otwarta wnęka / półki (w kolorze blatu)</option>
+              <option value="none">Brak szafki górnej (okno na ścianie)</option>
+            </select>
+          </div>
+          <div class="kmk-field" style="margin-bottom:0;">
+            <div class="kmk-field-head"><label for="kmkCabOverride">Akcent kolorystyczny frontu (tylko ta szafka)</label></div>
+            <select id="kmkCabOverride" class="kmk-select"></select>
+          </div>
+        </div>
+      </section>
+
+      <section id="kmkPane3" class="kmk-pane" data-kmk-pane="3" hidden>
+        <p class="kmk-group-title">Fronty dolne i słupki (18 mm)</p>
+        <div id="kmkSwatchesLower" class="kmk-swatches"></div>
+        <p class="kmk-group-title">Fronty górne / pod sufit (18 mm)</p>
+        <div id="kmkSwatchesUpper" class="kmk-swatches"></div>
+        <p class="kmk-group-title">Blat laminowany 38 mm i fartuch</p>
+        <div id="kmkSwatchesTop" class="kmk-swatches"></div>
+        <div class="kmk-grid-2">
+          <div class="kmk-field" style="margin-bottom:0;"><div class="kmk-field-head"><label for="kmkHardware">Okucia</label></div>
+            <select id="kmkHardware" class="kmk-select">
+              <option value="gtv_pro" selected>GTV Axis Pro + Silento Pro (w cenie)</option>
+              <option value="blum">Blum (opcja +18%)</option>
+            </select>
+          </div>
+          <div class="kmk-field" style="margin-bottom:0;"><div class="kmk-field-head"><label for="kmkHandles">Otwieranie</label></div>
+            <select id="kmkHandles" class="kmk-select">
+              <option value="edge_black" selected>Czarne krawędziowe</option>
+              <option value="tip_on">Bezuchwytowo / Tip-On</option>
+            </select>
+          </div>
+        </div>
+        <p class="kmk-group-title" style="margin-top:12px;">Oświetlenie liniowe COB LED (bez kropek)</p>
+        <div class="kmk-grid-3" style="margin-bottom:0;">
+          <button type="button" class="kmk-choice-btn" data-kmk-led="off">Bez LED</button>
+          <button type="button" class="kmk-choice-btn is-active" data-kmk-led="3000k">Ciepła 3000K</button>
+          <button type="button" class="kmk-choice-btn" data-kmk-led="4000k">Neutralna 4000K</button>
+        </div>
+      </section>
+
+      <section id="kmkPane4" class="kmk-pane" data-kmk-pane="4" hidden>
+        <div class="kmk-field">
+          <div class="kmk-field-head"><label for="kmkCity">Miejscowość realizacji (9 miast)</label></div>
+          <select id="kmkCity" class="kmk-select">
+            <option value="Lubin" selected>Lubin (strefa lokalna)</option>
+            <option value="Głogów">Głogów (strefa lokalna)</option>
+            <option value="Legnica">Legnica (strefa lokalna)</option>
+            <option value="Polkowice">Polkowice (strefa lokalna)</option>
+            <option value="Ścinawa">Ścinawa (strefa lokalna)</option>
+            <option value="Chocianów">Chocianów (strefa lokalna)</option>
+            <option value="Nowa Sól">Nowa Sól (powyżej 50 km — pełne kuchnie i pakiety)</option>
+            <option value="Zielona Góra">Zielona Góra (powyżej 50 km — pełne kuchnie i pakiety)</option>
+            <option value="Wrocław">Wrocław (powyżej 50 km — pełne kuchnie i pakiety)</option>
+          </select>
+        </div>
+        <div id="kmkCityAlert" class="kmk-city-alert" hidden>Dla tras powyżej 50 km od Lubina (Nowa Sól, Zielona Góra, Wrocław) realizujemy pełne zabudowy kuchenne oraz pakiety Kuchnia + Szafa.</div>
+        <div class="kmk-checks">
+          <label class="kmk-check-card"><input id="kmkBundle" type="checkbox" /><span>Pakiet Mieszkanie / Dom: Kuchnia + Szafa pod sufit (jeden pomiar, jedna partia płyt)</span></label>
+        </div>
+        <div class="kmk-field">
+          <div class="kmk-field-head"><label for="kmkNote">Uwagi do projektu</label></div>
+          <input id="kmkNote" class="kmk-input" type="text" placeholder="np. przyłącze wody po prawej, lodówka 178 cm" />
+        </div>
+        <details class="kmk-details">
+          <summary id="kmkModSummary">Zestawienie zaprojektowanych szafek (5 modułów)</summary>
+          <ul id="kmkModList" class="kmk-mod-list"></ul>
+        </details>
+        <div class="kmk-actions">
+          <a id="kmkBtnWa" class="kmk-cta kmk-cta-wa" href="https://wa.me/48500310600" target="_blank" rel="noopener noreferrer">Wyślij projekt na WhatsApp (500 310 600)</a>
+          <a id="kmkBtnMail" class="kmk-cta kmk-cta-mail" href="mailto:info@kaszmir-meble.pl?bcc=montaz.glogow@gmail.com">Wyślij zapytanie e-mailem (wycena 0 zł)</a>
+          <button type="button" id="kmkBtnCopy" class="kmk-cta kmk-cta-copy">Kopiuj podsumowanie projektu</button>
+          <button type="button" id="kmkBtnCopyRozrys" class="kmk-cta kmk-cta-rozrys">Kopiuj link roboczy #proj dla /rozrys-pro</button>
+        </div>
+        <div id="kmkStatus" class="kmk-status" role="status" aria-live="polite"></div>
+      </section>
+
+      <div class="kmk-price-box" aria-live="polite">
+        <div class="kmk-price-label">Poglądowe widełki z montażem (−5% / +10%)</div>
+        <div id="kmkPriceRange" class="kmk-price-val">14 850 – 17 200 zł</div>
+        <div class="kmk-price-sub">Wycena online ma charakter poglądowy (0 zł). Pomiar laserowy Hilti PR 30-HVS z walizką 180 wzorników: 200 zł (100% odliczane przy umowie) • Bazowe dekory do 2 tygodni.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="kmk-footer">
+  <div class="kmk-wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;">
+    <span>© Kaszmir Meble – Adrian Dziaszyk • ul. Rzeźnicza 8, 59-300 Lubin • NIP: 4970020695 • REGON: 080282861 • Pn–Pt 09:00–17:00</span>
+    <span><a href="/">Strona główna</a> • <a href="/szafy-na-wymiar">Szafy 3D</a> • <a href="/galeria-realizacji">Galeria</a> • <a href="/kontakt-i-pytania">Kontakt i FAQ</a> • <a href="/kontakt-i-pytania/polityka-prywatnosci">Polityka prywatności</a></span>
+  </div>
+</footer>
+
+<nav class="kmk-dock" aria-label="Szybki kontakt mobilny">
+  <a class="kmk-d-call" href="tel:+48500310600">Zadzwoń</a>
+  <a class="kmk-d-wa" href="https://wa.me/48500310600" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="kmk-d-s" href="/szafy-na-wymiar">Szafy 3D</a>
+</nav>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script id="km-kuchnie-script-v63">
+(function (win, doc) {
+  "use strict";
+  var root = doc.getElementById("km-kuchnia-3d-app");
+  if (!root) { return; }
+
+  function lt(a, b) { return Math.sign(b - a) === 1; }
+  function le(a, b) { return Math.sign(a - b) !== 1; }
+  function gt(a, b) { return Math.sign(a - b) === 1; }
+  function ge(a, b) { return Math.sign(b - a) !== 1; }
+
+  var FRONT_DECORS = [
+    { id: "5981 BS", name: "Kaszmir Mat", code: "Kronospan 5981 BS", hex: "#d5cbbd", rough: 0.74, type: "matte" },
+    { id: "5982 BS", name: "Muszla", code: "Kronospan 5982 BS", hex: "#ddd3c5", rough: 0.74, type: "matte" },
+    { id: "U702 ST9", name: "Kaszmir Egger", code: "Egger U702 ST9", hex: "#d2c8ba", rough: 0.75, type: "matte" },
+    { id: "8685 BS", name: "Biały Mat", code: "Kronospan 8685 BS", hex: "#f4f3ef", rough: 0.72, type: "matte" },
+    { id: "W1100 ST9", name: "Biały Alpejski", code: "Egger W1100 ST9", hex: "#f5f5f2", rough: 0.73, type: "matte" },
+    { id: "K003 PW", name: "Dąb Craft Złoty", code: "Kronospan K003 PW", hex: "#a47a49", rough: 0.62, type: "wood" },
+    { id: "K105 PW", name: "Dąb Surowy", code: "Kronospan K105 PW", hex: "#c8b08c", rough: 0.68, type: "wood" },
+    { id: "K365 PW", name: "Dąb Evoke", code: "Kronospan K365 PW", hex: "#b89b74", rough: 0.64, type: "wood" },
+    { id: "H1385 ST40", name: "Dąb Casella", code: "Egger H1385 ST40", hex: "#bfa47f", rough: 0.65, type: "wood" },
+    { id: "H1180 ST37", name: "Dąb Halifax", code: "Egger H1180 ST37", hex: "#b68c5e", rough: 0.66, type: "wood" },
+    { id: "H3730 ST10", name: "Hikora Naturalna", code: "Egger H3730 ST10", hex: "#b99164", rough: 0.64, type: "wood" },
+    { id: "K521 SU", name: "Szałwia Mat", code: "Kronospan K521 SU", hex: "#8e9a8c", rough: 0.76, type: "matte" },
+    { id: "K520 SU", name: "Ciemny Szmaragd", code: "Kronospan K520 SU", hex: "#2f4f44", rough: 0.76, type: "matte" },
+    { id: "U606 ST9", name: "Zieleń Leśna", code: "Egger U606 ST9", hex: "#4f6253", rough: 0.75, type: "matte" },
+    { id: "0164 PE", name: "Antracyt Mat", code: "Kronospan 0164 PE", hex: "#3d4044", rough: 0.76, type: "matte" },
+    { id: "U164 PE", name: "Antracytowy Mat", code: "Swiss Krono U164 PE", hex: "#383b3e", rough: 0.76, type: "matte" },
+    { id: "U963 ST9", name: "Szary Diamentowy", code: "Egger U963 ST9", hex: "#4a4d50", rough: 0.74, type: "matte" },
+    { id: "0190 PE", name: "Czarny Mat", code: "Kronospan 0190 PE", hex: "#222325", rough: 0.76, type: "matte" },
+    { id: "0190 AF", name: "Czarny Anti-FP", code: "Kronospan 0190 AF", hex: "#1f2022", rough: 0.78, type: "matte" }
+  ];
+
+  var TOP_DECORS = [
+    { id: "K003 FP", name: "Dąb Craft Złoty", code: "Blat laminowany 38 mm • K003 FP", hex: "#9f7545", rough: 0.56, type: "wood" },
+    { id: "K365 FP", name: "Dąb Evoke", code: "Blat laminowany 38 mm • K365 FP", hex: "#b5936a", rough: 0.58, type: "wood" },
+    { id: "K023 SU", name: "Kamień Calacatta / Venato", code: "Blat laminowany 38 mm • K023 SU", hex: "#f1efe9", rough: 0.34, type: "stone" },
+    { id: "K217 GM", name: "Andromeda Biała", code: "Blat laminowany 38 mm • K217 GM", hex: "#f4f4f2", rough: 0.45, type: "matte" },
+    { id: "K218 GM", name: "Andromeda Czarna", code: "Blat laminowany 38 mm • K218 GM", hex: "#212326", rough: 0.46, type: "matte" },
+    { id: "D30090 TO", name: "Beton Szary", code: "Swiss Krono 38 mm • D30090 TO", hex: "#9a9b9d", rough: 0.58, type: "matte" }
+  ];
+
+  function normalizeDecorId(code) {
+    var raw = String(code || "").trim();
+    var map = {
+      "kashmir_5981": "5981 BS", "5981BS": "5981 BS",
+      "oak_craft_k003": "K003 PW", "K003PW": "K003 PW",
+      "oak_raw_k105": "K105 PW", "K105PW": "K105 PW",
+      "oak_casella_h1385": "H1385 ST40", "oak_evoke_k365": "K365 PW",
+      "white_8685": "8685 BS", "8685 SM": "8685 BS", "8685SM": "8685 BS", "8685BS": "8685 BS",
+      "sage_u164": "K521 SU", "sage_k521": "K521 SU",
+      "anthracite_0190": "0190 AF", "0190 AG": "0190 AF", "0190AG": "0190 AF",
+      "H3730": "H3730 ST10", "K217": "K217 GM", "calacatta_white": "K023 SU",
+      "anthracite_top": "K218 GM"
+    };
+    return map[raw] || raw;
+  }
+
+  function normalizeTopId(code) {
+    var raw = String(code || "").trim();
+    var map = {
+      "oak_craft_k003": "K003 FP", "K003FP": "K003 FP",
+      "calacatta_white": "K023 SU", "K023SU": "K023 SU",
+      "oak_raw_k105": "K365 FP", "K217": "K217 GM", "anthracite_top": "K218 GM"
+    };
+    return map[raw] || raw;
+  }
+
+  function encodeProjHash(obj) {
+    var bytes = new TextEncoder().encode(JSON.stringify(obj));
+    var bin = "";
+    for (var i = 0; lt(i, bytes.length); i += 1) { bin += String.fromCharCode(bytes[i]); }
+    return win.btoa(bin).replace(/\+/g, "-").replace(new RegExp("/", "g"), "_").replace(/=+$/g, "");
+  }
+
+  function decodeProjHash(str) {
+    var b64 = String(str || "").replace(/-/g, "+").replace(/_/g, "/");
+    while (b64.length % 4 !== 0) { b64 += "="; }
+    var bin = win.atob(b64), bytes = new Uint8Array(bin.length);
+    for (var i = 0; lt(i, bin.length); i += 1) { bytes[i] = bin.charCodeAt(i); }
+    return JSON.parse(new TextDecoder().decode(bytes));
+  }
+
+  win.KM_BRIDGE = {
+    version: "3.3",
+    isLt: lt,
+    isLte: le,
+    isGt: gt,
+    isGte: ge,
+    normalizeDecorId: normalizeDecorId,
+    normalizeTopId: normalizeTopId,
+    encodeProjHash: encodeProjHash,
+    decodeProjHash: decodeProjHash,
+    frontDecors: FRONT_DECORS,
+    topDecors: TOP_DECORS
+  };
+
+  var CAB_TYPES = {
+    base_drawers: { label: "Szuflady 3× GTV Axis Pro Super-Slim", short: "Szuflady 3×", isTower: false, baseCost: 1450 },
+    base_drawers_2: { label: "Szuflady 2× wysokie", short: "Szuflady 2×", isTower: false, baseCost: 1350 },
+    base_doors: { label: "Szafka z drzwiczkami", short: "Drzwiczki", isTower: false, baseCost: 920 },
+    base_sink: { label: "Szafka ze zlewem", short: "Zlew", isTower: false, baseCost: 1250 },
+    base_hob: { label: "Szafka pod indukcję", short: "Indukcja", isTower: false, baseCost: 1480 },
+    base_dishwasher: { label: "Zmywarka w zabudowie", short: "Zmywarka", isTower: false, baseCost: 780 },
+    base_cargo: { label: "Cargo podblatowe", short: "Cargo", isTower: false, baseCost: 1180 },
+    tower_oven: { label: "Słupek AGD (piekarnik)", short: "Słupek AGD", isTower: true, baseCost: 2250 },
+    tower_fridge: { label: "Słupek pod lodówkę", short: "Lodówka", isTower: true, baseCost: 2100 },
+    tower_pantry: { label: "Słupek spiżarniany", short: "Spiżarnia", isTower: true, baseCost: 2050 }
+  };
+
+  var UPPER_LABELS = { double: "Dwurzędowa pod sufit", single: "Pojedyncza wisząca", hood: "Z okapem", open_shelf: "Otwarta wnęka", none: "Okno / brak górnej" };
+  var UPPER_TO_ROZRYS = { double: "upper_double", single: "upper_single", hood: "upper_hood", open_shelf: "upper_single", none: "upper_window" };
+  var ROZRYS_TO_UPPER = { upper_double: "double", upper_single: "single", upper_hood: "hood", upper_window: "none", upper_none: "none" };
+  var WALL_LABELS = { A: "Ściana A", B: "Ściana B", C: "Ściana C", ISLAND: "Wyspa" };
+  var WIDTH_PRESETS = [15, 30, 40, 45, 50, 60, 80, 90, 100, 120];
+  var OVER_50_CITIES = { "Nowa Sól": true, "Zielona Góra": true, "Wrocław": true };
+
+  var uidCounter = 1;
+  function nextId() { uidCounter += 1; return "cab_" + uidCounter; }
+  function mkCab(type, widthCm, upperType, frontOverride) {
+    return { id: nextId(), type: type, widthCm: widthCm, upperType: upperType || "double", frontOverride: frontOverride || "default" };
+  }
+
+  var state = {
+    step: "1", layout: "I", height: 260, island: false,
+    lowerDecor: "5981 BS", upperDecor: "5981 BS", topDecor: "K003 FP",
+    hardware: "gtv_pro", handles: "edge_black", ledMode: "3000k",
+    eveningMode: false, drawersOpen: false,
+    touchRotate: !lt(win.innerWidth, 900),
+    city: "Lubin", bundle: false, note: "",
+    selectedWall: "A", selectedCabId: "",
+    walls: { A: [], B: [], C: [], ISLAND: [] }
+  };
+
+  var overrideSel = doc.getElementById("kmkCabOverride");
+  if (overrideSel) {
+    var defOpt = doc.createElement("option");
+    defOpt.value = "default";
+    defOpt.textContent = "Domyślny dekor strefy";
+    overrideSel.appendChild(defOpt);
+    for (var fi = 0; lt(fi, FRONT_DECORS.length); fi += 1) {
+      var fo = doc.createElement("option");
+      fo.value = FRONT_DECORS[fi].id;
+      fo.textContent = FRONT_DECORS[fi].name + " (" + FRONT_DECORS[fi].code + ")";
+      overrideSel.appendChild(fo);
+    }
+  }
+
+  var menuBtn = doc.getElementById("kmkMenuToggle");
+  var drawer = doc.getElementById("kmkDrawer");
+  if (menuBtn && drawer) {
+    menuBtn.addEventListener("click", function () {
+      var hidden = drawer.classList.toggle("kmk-hidden");
+      menuBtn.setAttribute("aria-expanded", hidden ? "false" : "true");
+    });
+    win.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") { drawer.classList.add("kmk-hidden"); menuBtn.setAttribute("aria-expanded", "false"); }
+    });
+  }
+
+  var undoStack = [];
+  var MAX_UNDO = 25;
+  var scene = null, camera = null, renderer = null, controls = null;
+  var kitchenRoot = null, roomRoot = null;
+  var ambientLight = null, hemiLight = null, keyLight = null, fillLight = null;
+  var texCache = {}, threeReady = false, raycaster = null, pointerDownPos = { x: 0, y: 0 }, animId = null;
+
+  function cloneWalls(w) { return JSON.parse(JSON.stringify(w)); }
+  function pushUndo() {
+    undoStack.push({ layout: state.layout, height: state.height, island: state.island, selectedWall: state.selectedWall, selectedCabId: state.selectedCabId, walls: cloneWalls(state.walls) });
+    if (gt(undoStack.length, MAX_UNDO)) { undoStack.shift(); }
+  }
+  function performUndo() {
+    if (undoStack.length === 0) { return; }
+    var snap = undoStack.pop();
+    state.layout = snap.layout; state.height = snap.height; state.island = snap.island;
+    state.walls = snap.walls; state.selectedWall = snap.selectedWall; state.selectedCabId = snap.selectedCabId;
+    ensureValidSelection(); syncUI(true);
+  }
+  function getActiveWallKeys() {
+    var list = ["A"];
+    if (state.layout === "L" || state.layout === "U") { list.push("B"); }
+    if (state.layout === "U") { list.push("C"); }
+    if (state.island) { list.push("ISLAND"); }
+    return list;
+  }
+  function ensureValidSelection() {
+    var active = getActiveWallKeys();
+    if (active.indexOf(state.selectedWall) === -1) { state.selectedWall = "A"; }
+    var arr = state.walls[state.selectedWall];
+    if (!arr || arr.length === 0) {
+      state.walls[state.selectedWall] = [mkCab("base_drawers", 60, state.selectedWall === "ISLAND" ? "none" : "double", "default")];
+      arr = state.walls[state.selectedWall];
+    }
+    var found = false;
+    for (var i = 0; lt(i, arr.length); i += 1) { if (arr[i].id === state.selectedCabId) { found = true; break; } }
+    if (!found) { state.selectedCabId = arr[0].id; }
+  }
+  function getSelectedContext() {
+    ensureValidSelection();
+    var arr = state.walls[state.selectedWall];
+    for (var i = 0; lt(i, arr.length); i += 1) {
+      if (arr[i].id === state.selectedCabId) { return { wallKey: state.selectedWall, list: arr, index: i, cab: arr[i] }; }
+    }
+    return { wallKey: state.selectedWall, list: arr, index: 0, cab: arr[0] };
+  }
+  function getWallWidthCm(wallKey) {
+    var arr = state.walls[wallKey] || [];
+    var sum = 0;
+    for (var i = 0; lt(i, arr.length); i += 1) { sum += arr[i].widthCm; }
+    return sum;
+  }
+
+  function applyPreset(presetKey, saveHistory) {
+    if (saveHistory) { pushUndo(); }
+    state.walls.B = [mkCab("base_drawers", 80, "double"), mkCab("base_doors", 80, "double")];
+    state.walls.C = [mkCab("base_doors", 60, "none"), mkCab("base_drawers_2", 60, "none")];
+    state.walls.ISLAND = [mkCab("base_drawers", 60, "none"), mkCab("base_drawers_2", 60, "none"), mkCab("base_doors", 60, "none")];
+    if (presetKey === "monolit_i") {
+      state.layout = "I"; state.island = false; state.height = 260;
+      state.walls.A = [mkCab("tower_oven", 60, "double"), mkCab("base_drawers", 80, "double"), mkCab("base_hob", 60, "hood"), mkCab("base_dishwasher", 60, "double"), mkCab("base_sink", 60, "double")];
+    } else if (presetKey === "corner_l") {
+      state.layout = "L"; state.island = false; state.height = 260;
+      state.walls.A = [mkCab("tower_fridge", 60, "double"), mkCab("tower_oven", 60, "double"), mkCab("base_drawers", 60, "double"), mkCab("base_hob", 60, "hood"), mkCab("base_cargo", 20, "double"), mkCab("base_doors", 60, "double")];
+      state.walls.B = [mkCab("base_dishwasher", 60, "double"), mkCab("base_sink", 60, "double"), mkCab("base_drawers_2", 60, "open_shelf")];
+    } else if (presetKey === "u_window") {
+      state.layout = "U"; state.island = false; state.height = 265;
+      state.walls.A = [mkCab("base_drawers", 60, "double"), mkCab("base_dishwasher", 60, "none"), mkCab("base_sink", 80, "none"), mkCab("base_drawers_2", 60, "double")];
+      state.walls.B = [mkCab("tower_oven", 60, "double"), mkCab("base_hob", 60, "hood"), mkCab("base_drawers", 60, "double")];
+      state.walls.C = [mkCab("base_cargo", 30, "none"), mkCab("base_doors", 60, "none"), mkCab("base_drawers", 60, "none")];
+    } else if (presetKey === "with_island") {
+      state.layout = "I"; state.island = true; state.height = 265;
+      state.walls.A = [mkCab("tower_fridge", 60, "double"), mkCab("tower_oven", 60, "double"), mkCab("base_drawers", 60, "double"), mkCab("base_hob", 80, "hood"), mkCab("base_sink", 60, "double")];
+    }
+    state.selectedWall = "A";
+    state.selectedCabId = state.walls.A[0].id;
+    syncUI(true); fitCamera();
+  }
+
+  function findDecor(list, id) {
+    var nid = normalizeDecorId(id);
+    for (var i = 0; lt(i, list.length); i += 1) { if (list[i].id === id || list[i].id === nid) { return list[i]; } }
+    return list[0];
+  }
+  function findTopDecor(id) {
+    var nid = normalizeTopId(id);
+    for (var i = 0; lt(i, TOP_DECORS.length); i += 1) { if (TOP_DECORS[i].id === id || TOP_DECORS[i].id === nid) { return TOP_DECORS[i]; } }
+    return TOP_DECORS[0];
+  }
+  function round50(v) { return Math.round(v / 50) * 50; }
+  function computeStats() {
+    var active = getActiveWallKeys(), totalCm = 0, totalMods = 0;
+    for (var i = 0; lt(i, active.length); i += 1) {
+      totalCm += getWallWidthCm(active[i]);
+      totalMods += state.walls[active[i]].length;
+    }
+    return { mb: Math.round((totalCm / 100) * 10) / 10, count: totalMods };
+  }
+
+  function computeDrcAlerts() {
+    var alerts = [];
+    var active = getActiveWallKeys();
+    var wA = getWallWidthCm("A"), wB = getWallWidthCm("B"), wC = getWallWidthCm("C");
+    var wIs = getWallWidthCm("ISLAND");
+    if (state.layout === "U" && state.island) {
+      var sideGap = Math.round((wA - wIs) / 2);
+      if (lt(sideGap, 90)) {
+        alerts.push({ lvl: "err", txt: "Kolizja wyspy w układzie U: przejście do ścian B/C wynosi " + sideGap + " cm (zalecane min. 100 cm)." });
+      } else if (lt(sideGap, 100)) {
+        alerts.push({ lvl: "warn", txt: "Ciasne przejście boczne przy wyspie: " + sideGap + " cm (zalecane min. 100 cm)." });
+      }
+      if (lt(104, 100)) {
+        alerts.push({ lvl: "warn", txt: "Przejście między wyspą a ścianą A poniżej 100 cm." });
+      }
+    }
+    if (gt(wA, 410) || (state.layout !== "I" && gt(wB, 410)) || (state.layout === "U" && gt(wC, 410)) || (state.island && gt(wIs, 410))) {
+      alerts.push({ lvl: "warn", txt: "Odcinek przekracza długość sztangi blatu 410 cm — wymagane łączenie na śruby rzymskie." });
+    }
+    for (var wi = 0; lt(wi, active.length); wi += 1) {
+      var arr = state.walls[active[wi]];
+      for (var ci = 0; lt(ci, arr.length); ci += 1) {
+        var c = arr[ci];
+        if ((c.type === "base_drawers" || c.type === "base_drawers_2" || c.type === "base_hob") && gt(c.widthCm, 100)) {
+          alerts.push({ lvl: "err", txt: WALL_LABELS[active[wi]] + " #" + (ci + 1) + ": szuflada " + c.widthCm + " cm przekracza limit GTV Axis Pro (maks. 100 cm)." });
+        }
+        if (c.type === "base_dishwasher" && c.widthCm !== 45 && c.widthCm !== 60) {
+          alerts.push({ lvl: "warn", txt: WALL_LABELS[active[wi]] + " #" + (ci + 1) + ": standardowa zmywarka ma szerokość 45 lub 60 cm." });
+        }
+        if (c.type === "base_cargo" && gt(c.widthCm, 30)) {
+          alerts.push({ lvl: "warn", txt: WALL_LABELS[active[wi]] + " #" + (ci + 1) + ": typowe cargo podblatowe ma szerokość 15–30 cm." });
+        }
+      }
+    }
+    if (alerts.length === 0) {
+      alerts.push({ lvl: "ok", txt: "Kontrola stolarska DRC: układ, przejścia, blaty i podział frontów (≤ 65 cm) w normie." });
+    }
+    return alerts;
+  }
+
+  function computePriceRange() {
+    var active = getActiveWallKeys(), base = 1800;
+    for (var w = 0; lt(w, active.length); w += 1) {
+      var wk = active[w], arr = state.walls[wk];
+      for (var i = 0; lt(i, arr.length); i += 1) {
+        var cab = arr[i], meta = CAB_TYPES[cab.type] || CAB_TYPES.base_doors;
+        var widthFactor = Math.max(0.55, cab.widthCm / 60);
+        var cabCost = meta.baseCost * widthFactor;
+        if (!meta.isTower && wk !== "ISLAND") {
+          if (cab.upperType === "double") { cabCost += 980 * widthFactor; }
+          else if (cab.upperType === "single") { cabCost += 620 * widthFactor; }
+          else if (cab.upperType === "hood") { cabCost += 720 * widthFactor; }
+          else if (cab.upperType === "open_shelf") { cabCost += 420 * widthFactor; }
+        }
+        if (wk === "ISLAND") { cabCost += 460 * widthFactor; }
+        base += cabCost;
+      }
+    }
+    if (state.layout === "L") { base += 950; }
+    if (state.layout === "U") { base += 1800; }
+    if (state.ledMode !== "off") { base += 780; }
+    if (gt(state.height, 265)) { base += 450; }
+    if (state.hardware === "blum") { base = base * 1.18; }
+    if (state.bundle) { base = base * 0.96; }
+    base = Math.max(12500, base);
+    var low = round50(base * 0.95), high = round50(base * 1.10);
+    return { low: low, high: high, text: low.toLocaleString("pl-PL") + " \u2013 " + high.toLocaleString("pl-PL") + " zł" };
+  }
+
+  function buildRozrysUrl() {
+    var active = getActiveWallKeys(), wallsOut = {};
+    for (var i = 0; lt(i, active.length); i += 1) {
+      var wk = active[i], list = [];
+      for (var j = 0; lt(j, state.walls[wk].length); j += 1) {
+        var c = state.walls[wk][j];
+        list.push({ id: c.id, type: c.type, w: c.widthCm * 10, upper: UPPER_TO_ROZRYS[c.upperType] || "upper_double", accent: c.frontOverride });
+      }
+      wallsOut[wk] = { len: getWallWidthCm(wk) * 10 + (wk === "B" || wk === "C" ? 650 : 60), cabs: list };
+    }
+    var payload = {
+      v: 53, kind: "kitchen_pro", layout: state.layout, h: state.height * 10,
+      doubleRow: true, island: state.island,
+      decorLower: state.lowerDecor, decorUpper: state.upperDecor, decorTop: state.topDecor,
+      hardware: state.hardware, handles: state.handles, ledMode: state.ledMode,
+      city: state.city, bundle: state.bundle, walls: wallsOut
+    };
+    return "https://www.kaszmir-meble.pl/rozrys-pro?pro=1#proj=" + encodeProjHash(payload);
+  }
+
+  function buildKm1Token() {
+    return "KM1|typ=kuchnia|uklad=" + state.layout
+      + "|wA=" + getWallWidthCm("A") + "|wB=" + getWallWidthCm("B") + "|wC=" + getWallWidthCm("C")
+      + "|h=" + state.height + "|fD=" + state.lowerDecor + "|blat=" + state.topDecor
+      + "|ok=" + state.hardware + "|led=" + state.ledMode;
+  }
+
+  function buildSummaryMessage(rozrysUrl) {
+    var lowerD = findDecor(FRONT_DECORS, state.lowerDecor);
+    var upperD = findDecor(FRONT_DECORS, state.upperDecor);
+    var topD = findTopDecor(state.topDecor);
+    var price = computePriceRange(), stats = computeStats(), active = getActiveWallKeys();
+    var lines = [
+      "Dzień dobry, proszę o bezpłatną wstępną wycenę kuchni na wymiar (Kaszmir Meble):",
+      "- Układ: Kuchnia " + state.layout + (state.island ? " + Wyspa" : "") + " (" + stats.mb + " mb, " + stats.count + " szafek, wys. " + state.height + " cm)",
+      "- Fronty dół: " + lowerD.name + " (" + lowerD.id + ") | Góra: " + upperD.name + " (" + upperD.id + ")",
+      "- Blat laminowany 38 mm: " + topD.name + " (" + topD.id + ")",
+      "- Okucia: " + (state.hardware === "blum" ? "Blum (opcja +18%)" : "GTV Axis Pro Super-Slim 14 mm + Silento Pro") + " | Otwieranie: " + (state.handles === "tip_on" ? "Tip-On" : "Czarne krawędziowe"),
+      "- Oświetlenie: " + (state.ledMode === "off" ? "Bez COB LED" : ("COB LED " + state.ledMode.toUpperCase())),
+      "- Miejscowość: " + state.city + " | Pakiet Kuchnia + Szafa: " + (state.bundle ? "Tak" : "Nie"),
+      "- Poglądowe widełki: " + price.text,
+      "",
+      "Lista szafek:"
+    ];
+    for (var w = 0; lt(w, active.length); w += 1) {
+      var wk = active[w], arr = state.walls[wk], parts = [];
+      for (var i = 0; lt(i, arr.length); i += 1) {
+        var c = arr[i], meta = CAB_TYPES[c.type] || CAB_TYPES.base_doors;
+        parts.push((i + 1) + ". " + meta.short + " " + c.widthCm + "cm");
+      }
+      lines.push("• " + WALL_LABELS[wk] + " (" + getWallWidthCm(wk) + " cm): " + parts.join(", "));
+    }
+    if (state.note.trim()) { lines.push("- Uwagi: " + state.note.trim()); }
+    lines.push("");
+    lines.push("Kod ref.: " + buildKm1Token());
+    if (le(rozrysUrl.length, 1500)) { lines.push("Link roboczy: " + rozrysUrl); }
+    else { lines.push("Link roboczy #proj: skopiuj osobnym przyciskiem w konfiguratorze (duży projekt)."); }
+    return lines.join("\n");
+  }
+
+  function importHashOnLoad() {
+    var h = win.location.hash || "";
+    var m = h.match(/proj=([A-Za-z0-9\-_]+)/);
+    if (!m) { return false; }
+    try {
+      var raw = decodeProjHash(m[1]);
+      if (!raw || (raw.kind !== "kitchen_pro" && raw.kind !== "kitchen")) { return false; }
+      if (raw.layout === "I" || raw.layout === "L" || raw.layout === "U") { state.layout = raw.layout; }
+      if (raw.h) { state.height = Math.max(240, Math.min(280, Math.round((gt(raw.h, 500) ? raw.h / 10 : raw.h) / 5) * 5)); }
+      if (typeof raw.island === "boolean") { state.island = raw.island; }
+      if (raw.decorLower) { state.lowerDecor = normalizeDecorId(raw.decorLower); }
+      if (raw.decorUpper) { state.upperDecor = normalizeDecorId(raw.decorUpper); }
+      if (raw.decorTop) { state.topDecor = normalizeTopId(raw.decorTop); }
+      if (raw.hardware === "blum" || raw.hardware === "gtv_pro") { state.hardware = raw.hardware; }
+      if (raw.handles === "tip_on" || raw.handles === "edge_black") { state.handles = raw.handles; }
+      if (raw.ledMode) { state.ledMode = raw.ledMode; }
+      if (raw.city) { state.city = raw.city; }
+      if (raw.walls) {
+        var wks = ["A", "B", "C", "ISLAND"];
+        for (var wi = 0; lt(wi, wks.length); wi += 1) {
+          var wk = wks[wi], sw = raw.walls[wk];
+          if (!sw) { continue; }
+          var arr = Array.isArray(sw) ? sw : (sw.cabs || []);
+          if (gt(arr.length, 0)) {
+            state.walls[wk] = [];
+            for (var ci = 0; lt(ci, arr.length); ci += 1) {
+              var rc = arr[ci];
+              var wc = gt(rc.w, 120) ? Math.round(rc.w / 10) : (rc.w || 60);
+              var up = ROZRYS_TO_UPPER[rc.upper] || rc.upper || "double";
+              state.walls[wk].push(mkCab(CAB_TYPES[rc.type] ? rc.type : "base_drawers", wc, up, rc.accent || "default"));
+            }
+          }
+        }
+      }
+      state.selectedWall = "A";
+      ensureValidSelection();
+      return true;
+    } catch (e) { return false; }
+  }
+
+  function createProceduralTexture(decor) {
+    if (texCache[decor.id]) { return texCache[decor.id]; }
+    var cv = doc.createElement("canvas"); cv.width = 256; cv.height = 256;
+    var ctx = cv.getContext("2d"); ctx.fillStyle = decor.hex; ctx.fillRect(0, 0, 256, 256);
+    if (decor.type === "wood") {
+      for (var i = 0; lt(i, 44); i += 1) {
+        var y = i * 6 + ((i * 7) % 5);
+        ctx.strokeStyle = i % 3 === 0 ? "rgba(64,42,18,0.16)" : "rgba(255,240,215,0.08)";
+        ctx.lineWidth = i % 4 === 0 ? 2.2 : 1.1;
+        ctx.beginPath(); ctx.moveTo(0, y); ctx.bezierCurveTo(85, y + ((i % 3) - 1) * 4, 170, y - ((i % 2) * 3), 256, y + 1); ctx.stroke();
+      }
+    } else if (decor.type === "stone") {
+      ctx.strokeStyle = "rgba(130,126,120,0.18)";
+      for (var v = 0; lt(v, 9); v += 1) {
+        ctx.lineWidth = v % 2 === 0 ? 1.6 : 0.8;
+        ctx.beginPath(); ctx.moveTo(0, v * 28); ctx.bezierCurveTo(70, v * 26 + 22, 165, v * 29 - 18, 256, v * 27 + 10); ctx.stroke();
+      }
+    } else {
+      ctx.fillStyle = "rgba(255,255,255,0.025)";
+      for (var g = 0; lt(g, 140); g += 1) { ctx.fillRect((g * 37) % 256, (g * 71) % 256, 2, 2); }
+    }
+    var tex = new win.THREE.CanvasTexture(cv);
+    tex.wrapS = win.THREE.RepeatWrapping; tex.wrapT = win.THREE.RepeatWrapping; tex.repeat.set(1.5, 1.5);
+    texCache[decor.id] = tex;
+    return tex;
+  }
+
+  function disposeGroup(group) {
+    if (!group) { return; }
+    while (gt(group.children.length, 0)) {
+      var child = group.children[0];
+      group.remove(child);
+      if (child.traverse) {
+        child.traverse(function (node) {
+          if (node.geometry && node.geometry.dispose) { node.geometry.dispose(); }
+          if (node.material) {
+            var ms = Array.isArray(node.material) ? node.material : [node.material];
+            for (var m = 0; lt(m, ms.length); m += 1) { if (ms[m] && ms[m].dispose) { ms[m].dispose(); } }
+          }
+        });
+      }
+    }
+  }
+
+  function disposeTextures() {
+    var keys = Object.keys(texCache);
+    for (var i = 0; lt(i, keys.length); i += 1) {
+      if (texCache[keys[i]] && texCache[keys[i]].dispose) { texCache[keys[i]].dispose(); }
+    }
+    texCache = {};
+  }
+
+  function makeStandardMat(decor) {
+    return new win.THREE.MeshStandardMaterial({ color: 0xffffff, map: createProceduralTexture(decor), roughness: decor.rough, metalness: decor.type === "stone" ? 0.08 : 0.04 });
+  }
+
+  function addBox(parent, w, h, d, x, y, z, mat, cast, tag) {
+    var geo = new win.THREE.BoxGeometry(Math.max(0.004, w), Math.max(0.004, h), Math.max(0.004, d));
+    var mesh = new win.THREE.Mesh(geo, mat);
+    mesh.position.set(x, y, z);
+    mesh.castShadow = Boolean(cast); mesh.receiveShadow = true;
+    if (tag) { mesh.userData.wallKey = tag.wallKey; mesh.userData.cabId = tag.cabId; }
+    parent.add(mesh);
+    return mesh;
+  }
+
+  function addSelectionOutline(parent, w, h, d, yCenter, zCenter) {
+    var boxGeo = new win.THREE.BoxGeometry(w + 0.014, h + 0.014, d + 0.014);
+    var edgesGeo = new win.THREE.EdgesGeometry(boxGeo);
+    boxGeo.dispose();
+    var wire = new win.THREE.LineSegments(edgesGeo, new win.THREE.LineBasicMaterial({ color: 0xc8a96e }));
+    wire.position.set(0, yCenter, zCenter);
+    parent.add(wire);
+  }
+
+  function buildCabinetMesh(wallKey, cab, hTotal, mats, isIsland) {
+    var cabGroup = new win.THREE.Group(), tag = { wallKey: wallKey, cabId: cab.id };
+    cabGroup.userData.wallKey = wallKey; cabGroup.userData.cabId = cab.id;
+    var w = cab.widthCm / 100, plinthH = 0.10, lowerH = 0.72, topThick = 0.038;
+    var lowerD = isIsland ? 0.80 : 0.56, frontT = 0.018, gap = 0.003, backsplashH = 0.58;
+    var upperY0 = plinthH + lowerH + topThick + backsplashH, blendH = 0.03;
+    var upperTotalH = Math.max(0.55, hTotal - upperY0 - blendH);
+    var openOff = state.drawersOpen ? 0.22 : 0;
+    var frontMat = mats.lowerFront, upperFrontMat = mats.upperFront;
+    if (cab.frontOverride && cab.frontOverride !== "default") {
+      frontMat = makeStandardMat(findDecor(FRONT_DECORS, cab.frontOverride));
+      upperFrontMat = frontMat;
+    }
+    var meta = CAB_TYPES[cab.type] || CAB_TYPES.base_doors;
+    var isSelected = (state.selectedWall === wallKey && state.selectedCabId === cab.id);
+
+    if (meta.isTower && !isIsland) {
+      addBox(cabGroup, w - 0.003, plinthH, lowerD - 0.05, 0, plinthH / 2, -0.025, mats.plinth, true, tag);
+      addBox(cabGroup, w - 0.003, hTotal - plinthH - blendH, lowerD, 0, plinthH + (hTotal - plinthH - blendH) / 2, 0, mats.carcass, true, tag);
+      addBox(cabGroup, w, blendH, lowerD + frontT, 0, hTotal - blendH / 2, frontT / 2, upperFrontMat, true, tag);
+      if (cab.type === "tower_oven") {
+        var botH = 0.72;
+        addBox(cabGroup, w - gap, botH - gap, frontT, 0, plinthH + botH / 2, lowerD / 2 + frontT / 2, frontMat, true, tag);
+        var ovenY = plinthH + botH + 0.30;
+        addBox(cabGroup, w - 0.012, 0.59, frontT + 0.006, 0, ovenY, lowerD / 2 + frontT / 2, mats.ovenGlass, true, tag);
+        addBox(cabGroup, w - 0.12, 0.016, 0.024, 0, ovenY + 0.22, lowerD / 2 + frontT + 0.014, mats.goldMetal, true, tag);
+        var microY = ovenY + 0.30 + 0.19;
+        addBox(cabGroup, w - 0.012, 0.37, frontT + 0.004, 0, microY, lowerD / 2 + frontT / 2, mats.ovenGlass, true, tag);
+        var topY0 = microY + 0.195, topH = Math.max(0.20, hTotal - blendH - topY0);
+        addBox(cabGroup, w - gap, topH - gap, frontT, 0, topY0 + topH / 2, lowerD / 2 + frontT / 2, upperFrontMat, true, tag);
+      } else if (cab.type === "tower_fridge") {
+        var frBot = 0.78, frMid = 1.12, frTop = Math.max(0.24, hTotal - plinthH - blendH - frBot - frMid);
+        addBox(cabGroup, w - gap, frBot - gap, frontT, 0, plinthH + frBot / 2, lowerD / 2 + frontT / 2, frontMat, true, tag);
+        addBox(cabGroup, w - gap, frMid - gap, frontT, 0, plinthH + frBot + frMid / 2, lowerD / 2 + frontT / 2, frontMat, true, tag);
+        addBox(cabGroup, w - gap, frTop - gap, frontT, 0, plinthH + frBot + frMid + frTop / 2, lowerD / 2 + frontT / 2, upperFrontMat, true, tag);
+      } else {
+        var pLow = 0.72, pHigh = hTotal - plinthH - blendH - pLow;
+        addBox(cabGroup, w - gap, pLow - gap, frontT, 0, plinthH + pLow / 2, lowerD / 2 + frontT / 2, frontMat, true, tag);
+        addBox(cabGroup, w - gap, pHigh - gap, frontT, 0, plinthH + pLow + pHigh / 2, lowerD / 2 + frontT / 2, upperFrontMat, true, tag);
+      }
+      if (isSelected) { addSelectionOutline(cabGroup, w, hTotal, lowerD + frontT + 0.02, hTotal / 2, frontT / 2); }
+      return cabGroup;
+    }
+
+    addBox(cabGroup, w - 0.003, plinthH, lowerD - 0.06, 0, plinthH / 2, isIsland ? 0 : -0.025, mats.plinth, true, tag);
+    addBox(cabGroup, w - 0.003, lowerH, lowerD, 0, plinthH + lowerH / 2, 0, mats.carcass, true, tag);
+    addBox(cabGroup, w + 0.002, topThick, lowerD + (isIsland ? 0.08 : 0.04), 0, plinthH + lowerH + topThick / 2, isIsland ? 0 : 0.015, mats.top, true, tag);
+    if (!isIsland) {
+      addBox(cabGroup, w + 0.002, backsplashH, 0.018, 0, plinthH + lowerH + topThick + backsplashH / 2, -lowerD / 2 + 0.009, mats.top, false, tag);
+    } else {
+      addBox(cabGroup, w - gap, lowerH - gap, frontT, 0, plinthH + lowerH / 2, -lowerD / 2 - frontT / 2, frontMat, true, tag);
+    }
+
+    if (cab.type === "base_drawers" || cab.type === "base_hob") {
+      var hs3 = [0.16, 0.27, 0.28], y3 = plinthH;
+      for (var d3 = 0; lt(d3, 3); d3 += 1) {
+        var pull3 = (d3 === 0 || d3 === 1) ? openOff : 0;
+        addBox(cabGroup, w - gap, hs3[d3] - gap, frontT, 0, y3 + hs3[d3] / 2, lowerD / 2 + frontT / 2 + pull3, frontMat, true, tag);
+        if (gt(pull3, 0.01)) {
+          addBox(cabGroup, 0.014, hs3[d3] * 0.62, pull3, -w / 2 + 0.02, y3 + hs3[d3] / 2, lowerD / 2 + pull3 / 2, mats.drawerSide, true, tag);
+          addBox(cabGroup, 0.014, hs3[d3] * 0.62, pull3, w / 2 - 0.02, y3 + hs3[d3] / 2, lowerD / 2 + pull3 / 2, mats.drawerSide, true, tag);
+          addBox(cabGroup, w - 0.05, 0.016, pull3, 0, y3 + 0.02, lowerD / 2 + pull3 / 2, mats.drawerSide, false, tag);
+        }
+        if (state.handles === "edge_black") { addBox(cabGroup, Math.min(0.20, w * 0.36), 0.012, 0.016, 0, y3 + hs3[d3] - 0.014, lowerD / 2 + frontT + 0.008 + pull3, mats.handle, false, tag); }
+        y3 += hs3[d3];
+      }
+    } else if (cab.type === "base_drawers_2") {
+      var hs2 = [0.355, 0.355], y2 = plinthH;
+      for (var d2 = 0; lt(d2, 2); d2 += 1) {
+        var pull2 = d2 === 1 ? openOff : 0;
+        addBox(cabGroup, w - gap, hs2[d2] - gap, frontT, 0, y2 + hs2[d2] / 2, lowerD / 2 + frontT / 2 + pull2, frontMat, true, tag);
+        if (gt(pull2, 0.01)) {
+          addBox(cabGroup, 0.014, hs2[d2] * 0.56, pull2, -w / 2 + 0.02, y2 + hs2[d2] / 2, lowerD / 2 + pull2 / 2, mats.drawerSide, true, tag);
+          addBox(cabGroup, 0.014, hs2[d2] * 0.56, pull2, w / 2 - 0.02, y2 + hs2[d2] / 2, lowerD / 2 + pull2 / 2, mats.drawerSide, true, tag);
+        }
+        if (state.handles === "edge_black") { addBox(cabGroup, Math.min(0.20, w * 0.36), 0.012, 0.016, 0, y2 + hs2[d2] - 0.014, lowerD / 2 + frontT + 0.008 + pull2, mats.handle, false, tag); }
+        y2 += hs2[d2];
+      }
+    } else if (cab.type === "base_cargo") {
+      addBox(cabGroup, w - gap, lowerH - gap, frontT, 0, plinthH + lowerH / 2, lowerD / 2 + frontT / 2 + openOff, frontMat, true, tag);
+    } else {
+      var twoDoors = gt(cab.widthCm, 65) && cab.type !== "base_dishwasher";
+      if (twoDoors) {
+        var dw = w / 2 - gap;
+        addBox(cabGroup, dw, lowerH - gap, frontT, -w / 4, plinthH + lowerH / 2, lowerD / 2 + frontT / 2, frontMat, true, tag);
+        addBox(cabGroup, dw, lowerH - gap, frontT, w / 4, plinthH + lowerH / 2, lowerD / 2 + frontT / 2, frontMat, true, tag);
+      } else {
+        addBox(cabGroup, w - gap, lowerH - gap, frontT, 0, plinthH + lowerH / 2, lowerD / 2 + frontT / 2, frontMat, true, tag);
+      }
+    }
+
+    if (cab.type === "base_hob") {
+      addBox(cabGroup, Math.min(0.58, w - 0.04), 0.008, 0.50, 0, plinthH + lowerH + topThick + 0.004, 0.01, mats.ovenGlass, false, tag);
+    } else if (cab.type === "base_sink") {
+      addBox(cabGroup, Math.min(0.54, w - 0.06), 0.012, 0.42, 0, plinthH + lowerH + topThick + 0.003, 0.01, mats.handle, false, tag);
+      addBox(cabGroup, 0.024, 0.25, 0.024, 0, plinthH + lowerH + topThick + 0.125, -0.20, mats.handle, true, tag);
+    }
+
+    var selHeight = plinthH + lowerH + topThick;
+    if (!isIsland && cab.upperType !== "none") {
+      var upperD1 = 0.34, zBack = -lowerD / 2;
+      var row1H = cab.upperType === "double" ? Math.min(0.76, upperTotalH * 0.62) : Math.min(0.84, upperTotalH);
+      var row2H = cab.upperType === "double" ? Math.max(0.24, upperTotalH - row1H) : 0;
+      if (cab.upperType === "open_shelf") {
+        addBox(cabGroup, w - 0.004, row1H, upperD1, 0, upperY0 + row1H / 2, zBack + upperD1 / 2, mats.top, true, tag);
+      } else {
+        var hoodLift = cab.upperType === "hood" ? 0.14 : 0;
+        var effRow1H = Math.max(0.40, row1H - hoodLift);
+        addBox(cabGroup, w - 0.003, effRow1H, upperD1, 0, upperY0 + hoodLift + effRow1H / 2, zBack + upperD1 / 2, mats.carcass, true, tag);
+        addBox(cabGroup, w - gap, effRow1H - gap, frontT, 0, upperY0 + hoodLift + effRow1H / 2, zBack + upperD1 + frontT / 2, upperFrontMat, true, tag);
+      }
+      if (cab.upperType === "double" && gt(row2H, 0.10)) {
+        var row2Y = upperY0 + row1H;
+        addBox(cabGroup, w - 0.003, row2H, lowerD, 0, row2Y + row2H / 2, zBack + lowerD / 2, mats.carcass, true, tag);
+        addBox(cabGroup, w - gap, row2H - gap, frontT, 0, row2Y + row2H / 2, zBack + lowerD + frontT / 2, upperFrontMat, true, tag);
+        addBox(cabGroup, w, blendH, lowerD + frontT, 0, hTotal - blendH / 2, zBack + (lowerD + frontT) / 2, upperFrontMat, true, tag);
+        selHeight = hTotal;
+      } else { selHeight = upperY0 + row1H; }
+      if (state.ledMode !== "off") {
+        var ledMat = new win.THREE.MeshBasicMaterial({ color: state.ledMode === "3000k" ? 0xffcf8b : 0xf0f6ff });
+        addBox(cabGroup, w - 0.02, 0.012, 0.016, 0, upperY0 - 0.006, zBack + upperD1 * 0.55, ledMat, false, tag);
+      }
+    } else if (!isIsland && cab.upperType === "none") {
+      var winH = Math.min(1.05, upperTotalH + 0.15), winY = upperY0 + winH / 2 - 0.10, zWin = -lowerD / 2 + 0.02;
+      addBox(cabGroup, Math.max(0.36, w - 0.08), winH, 0.03, 0, winY, zWin, mats.handle, false, tag);
+      addBox(cabGroup, Math.max(0.30, w - 0.14), winH - 0.06, 0.034, 0, winY, zWin + 0.003, mats.windowGlass, false, tag);
+    }
+
+    if (isSelected) { addSelectionOutline(cabGroup, w, selHeight, lowerD + frontT + 0.03, selHeight / 2, isIsland ? 0 : 0.01); }
+    return cabGroup;
+  }
+
+  function buildWallGroup(wallKey, hTotal, mats, isIsland) {
+    var group = new win.THREE.Group(), arr = state.walls[wallKey] || [], totalLen = getWallWidthCm(wallKey) / 100, cursorX = -totalLen / 2;
+    for (var i = 0; lt(i, arr.length); i += 1) {
+      var cab = arr[i], w = cab.widthCm / 100;
+      var cabMesh = buildCabinetMesh(wallKey, cab, hTotal, mats, isIsland);
+      cabMesh.position.set(cursorX + w / 2, 0, 0);
+      group.add(cabMesh);
+      cursorX += w;
+    }
+    if (!isIsland && state.ledMode !== "off" && gt(totalLen, 0.4)) {
+      var pl = new win.THREE.PointLight(state.ledMode === "3000k" ? 0xffcf8b : 0xf0f6ff, state.eveningMode ? 1.55 : 0.65, Math.max(2.4, totalLen), 1.8);
+      pl.position.set(0, 1.38, 0.05);
+      group.add(pl);
+    }
+    return group;
+  }
+
+  function buildKitchen3D() {
+    if (!threeReady || !kitchenRoot || !roomRoot) { return; }
+    disposeGroup(kitchenRoot); disposeGroup(roomRoot);
+    var wA = getWallWidthCm("A") / 100, wB = getWallWidthCm("B") / 100, wC = getWallWidthCm("C") / 100, hTotal = state.height / 100;
+    var mats = {
+      lowerFront: makeStandardMat(findDecor(FRONT_DECORS, state.lowerDecor)),
+      upperFront: makeStandardMat(findDecor(FRONT_DECORS, state.upperDecor)),
+      top: makeStandardMat(findTopDecor(state.topDecor)),
+      carcass: new win.THREE.MeshStandardMaterial({ color: 0xe9e4dc, roughness: 0.78 }),
+      plinth: new win.THREE.MeshStandardMaterial({ color: 0x1b1a18, roughness: 0.65 }),
+      handle: new win.THREE.MeshStandardMaterial({ color: 0x171716, roughness: 0.32, metalness: 0.75 }),
+      drawerSide: new win.THREE.MeshStandardMaterial({ color: 0x242629, roughness: 0.35, metalness: 0.65 }),
+      ovenGlass: new win.THREE.MeshStandardMaterial({ color: 0x141619, roughness: 0.14, metalness: 0.35 }),
+      goldMetal: new win.THREE.MeshStandardMaterial({ color: 0xc8a96e, roughness: 0.28, metalness: 0.85 }),
+      windowGlass: new win.THREE.MeshStandardMaterial({ color: state.eveningMode ? 0x1d2b3a : 0xdcebf7, roughness: 0.1, metalness: 0.15 })
+    };
+    var floorMesh = new win.THREE.Mesh(new win.THREE.PlaneGeometry(14, 14), new win.THREE.MeshStandardMaterial({ color: state.eveningMode ? 0x3b332b : 0xbba282, roughness: 0.78 }));
+    floorMesh.rotation.x = -Math.PI / 2; floorMesh.receiveShadow = true; roomRoot.add(floorMesh);
+    var wallMat = new win.THREE.MeshStandardMaterial({ color: state.eveningMode ? 0x262523 : 0xebe6de, roughness: 0.90 });
+    addBox(roomRoot, Math.max(wA + 1.8, 5.4), hTotal + 0.20, 0.08, 0, (hTotal + 0.20) / 2, -0.32, wallMat, false, null);
+    kitchenRoot.add(buildWallGroup("A", hTotal, mats, false));
+    if (state.layout === "L" || state.layout === "U") {
+      var groupB = buildWallGroup("B", hTotal, mats, false);
+      groupB.rotation.y = Math.PI / 2; groupB.position.set(-wA / 2 - 0.30, 0, 0.32 + wB / 2);
+      kitchenRoot.add(groupB);
+      addBox(kitchenRoot, 0.60, 0.72, 0.56, -wA / 2 - 0.30, 0.46, 0, mats.carcass, true, null);
+      addBox(kitchenRoot, 0.62, 0.038, 0.60, -wA / 2 - 0.30, 0.839, 0.015, mats.top, true, null);
+      addBox(roomRoot, 0.08, hTotal + 0.20, wB + 1.2, -wA / 2 - 0.62, (hTotal + 0.20) / 2, (wB + 0.6) / 2 - 0.34, wallMat, false, null);
+    }
+    if (state.layout === "U") {
+      var groupC = buildWallGroup("C", hTotal, mats, false);
+      groupC.rotation.y = -Math.PI / 2; groupC.position.set(wA / 2 + 0.30, 0, 0.32 + wC / 2);
+      kitchenRoot.add(groupC);
+      addBox(kitchenRoot, 0.60, 0.72, 0.56, wA / 2 + 0.30, 0.46, 0, mats.carcass, true, null);
+      addBox(kitchenRoot, 0.62, 0.038, 0.60, wA / 2 + 0.30, 0.839, 0.015, mats.top, true, null);
+      addBox(roomRoot, 0.08, hTotal + 0.20, wC + 1.2, wA / 2 + 0.62, (hTotal + 0.20) / 2, (wC + 0.6) / 2 - 0.34, wallMat, false, null);
+    }
+    if (state.island) {
+      var groupIs = buildWallGroup("ISLAND", hTotal, mats, true);
+      groupIs.position.set(0, 0, 1.72);
+      kitchenRoot.add(groupIs);
+    }
+    if (ambientLight && keyLight && fillLight && hemiLight) {
+      ambientLight.intensity = state.eveningMode ? 0.22 : 0.52;
+      hemiLight.intensity = state.eveningMode ? 0.20 : 0.58;
+      keyLight.intensity = state.eveningMode ? 0.34 : 0.88;
+      fillLight.intensity = state.eveningMode ? 0.16 : 0.36;
+    }
+  }
+
+  function fitCamera() {
+    if (!camera || !controls) { return; }
+    var spanA = getWallWidthCm("A") / 100;
+    var spanB = state.layout === "I" ? 2.4 : (getWallWidthCm("B") / 100 + 0.6);
+    var maxSpan = Math.max(spanA, spanB);
+    if (state.island) { maxSpan = Math.max(maxSpan, 3.8); }
+    var dist = Math.max(3.6, maxSpan * 1.25);
+    camera.position.set(dist * 0.58, 2.05, dist * 0.94);
+    controls.target.set(0, 1.12, state.island ? 0.55 : 0.15);
+    controls.update();
+  }
+
+  function handleCanvasClick(ev) {
+    if (!threeReady || !renderer || !camera || !kitchenRoot) { return; }
+    if (gt(Math.hypot(ev.clientX - pointerDownPos.x, ev.clientY - pointerDownPos.y), 6)) { return; }
+    var rect = renderer.domElement.getBoundingClientRect();
+    var mouse = new win.THREE.Vector2(((ev.clientX - rect.left) / rect.width) * 2 - 1, -((ev.clientY - rect.top) / rect.height) * 2 + 1);
+    raycaster.setFromCamera(mouse, camera);
+    var hits = raycaster.intersectObjects(kitchenRoot.children, true);
+    for (var i = 0; lt(i, hits.length); i += 1) {
+      var obj = hits[i].object;
+      if (obj && obj.userData && obj.userData.cabId && obj.userData.wallKey) {
+        state.selectedWall = obj.userData.wallKey;
+        state.selectedCabId = obj.userData.cabId;
+        switchStep("2"); syncUI(true);
+        return;
+      }
+    }
+  }
+
+  function initThreeEngine() {
+    var target = doc.getElementById("kmkThreeTarget"), loader = doc.getElementById("kmkLoader");
+    if (!target || typeof win.THREE === "undefined") {
+      if (loader) { loader.textContent = "Podgląd 3D wymaga obsługi WebGL — panel konfiguracji działa poniżej."; }
+      return;
+    }
+    var w = Math.max(280, target.clientWidth), h = Math.max(280, target.clientHeight), isMobile = lt(win.innerWidth, 768);
+    scene = new win.THREE.Scene();
+    camera = new win.THREE.PerspectiveCamera(42, w / h, 0.1, 45);
+    renderer = new win.THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+    renderer.setSize(w, h);
+    renderer.setPixelRatio(Math.min(win.devicePixelRatio || 1, isMobile ? 1.5 : 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = win.THREE.PCFSoftShadowMap;
+    renderer.outputEncoding = win.THREE.sRGBEncoding;
+    target.textContent = ""; target.appendChild(renderer.domElement);
+
+    renderer.domElement.addEventListener("webglcontextlost", function (ev) {
+      ev.preventDefault();
+      threeReady = false;
+      if (loader) { loader.classList.remove("is-hidden"); loader.textContent = "Utracono kontekst 3D — trwa przywracanie..."; }
+    }, false);
+    renderer.domElement.addEventListener("webglcontextrestored", function () {
+      threeReady = true;
+      buildKitchen3D();
+      if (loader) { loader.classList.add("is-hidden"); }
+    }, false);
+
+    raycaster = new win.THREE.Raycaster();
+    renderer.domElement.addEventListener("pointerdown", function (ev) { pointerDownPos.x = ev.clientX; pointerDownPos.y = ev.clientY; });
+    renderer.domElement.addEventListener("pointerup", handleCanvasClick);
+
+    if (typeof win.THREE.OrbitControls === "function") {
+      controls = new win.THREE.OrbitControls(camera, renderer.domElement);
+      controls.enableDamping = true; controls.dampingFactor = 0.06;
+      controls.maxPolarAngle = Math.PI / 2 - 0.04; controls.minPolarAngle = 0.15;
+      controls.minDistance = 1.9; controls.maxDistance = 11.5;
+      controls.enabled = state.touchRotate;
+    }
+
+    ambientLight = new win.THREE.AmbientLight(0xffffff, 0.52); scene.add(ambientLight);
+    hemiLight = new win.THREE.HemisphereLight(0xfffaf2, 0x3b352e, 0.58); scene.add(hemiLight);
+    keyLight = new win.THREE.DirectionalLight(0xfff7ec, 0.88);
+    keyLight.position.set(4.5, 6.8, 5.2); keyLight.castShadow = true;
+    var shSize = isMobile ? 1024 : 2048;
+    keyLight.shadow.mapSize.width = shSize; keyLight.shadow.mapSize.height = shSize;
+    keyLight.shadow.camera.near = 0.5; keyLight.shadow.camera.far = 22;
+    keyLight.shadow.camera.left = -5.5; keyLight.shadow.camera.right = 5.5;
+    keyLight.shadow.camera.top = 5.5; keyLight.shadow.camera.bottom = -5.5;
+    keyLight.shadow.bias = -0.0005; scene.add(keyLight);
+    fillLight = new win.THREE.DirectionalLight(0xdce8f8, 0.36); fillLight.position.set(-4.2, 3.6, 2.5); scene.add(fillLight);
+
+    roomRoot = new win.THREE.Group(); kitchenRoot = new win.THREE.Group();
+    scene.add(roomRoot); scene.add(kitchenRoot);
+    threeReady = true; buildKitchen3D(); fitCamera();
+    if (loader) { loader.classList.add("is-hidden"); }
+
+    var lastW = w, lastH = h;
+    win.addEventListener("resize", function () {
+      if (!renderer || !camera || !target) { return; }
+      var nw = Math.max(260, target.clientWidth), nh = Math.max(260, target.clientHeight);
+      if (lt(Math.abs(nw - lastW), 4) && lt(Math.abs(nh - lastH), 4)) { return; }
+      lastW = nw; lastH = nh;
+      camera.aspect = nw / nh; camera.updateProjectionMatrix(); renderer.setSize(nw, nh);
+    });
+    win.addEventListener("beforeunload", function () {
+      if (animId) { win.cancelAnimationFrame(animId); }
+      disposeGroup(kitchenRoot); disposeGroup(roomRoot); disposeTextures();
+      if (renderer) { renderer.dispose(); }
+    });
+    function loop() {
+      animId = win.requestAnimationFrame(loop);
+      if (controls) { controls.update(); }
+      if (threeReady && renderer && scene && camera) { renderer.render(scene, camera); }
+    }
+    loop();
+  }
+
+  function renderCabinetEditor() {
+    var ctx = getSelectedContext(), active = getActiveWallKeys();
+    var pillsBox = doc.getElementById("kmkWallPills"); pillsBox.textContent = "";
+    for (var w = 0; lt(w, active.length); w += 1) {
+      var wk = active[w], pBtn = doc.createElement("button");
+      pBtn.type = "button"; pBtn.className = "kmk-wall-pill" + (wk === state.selectedWall ? " is-active" : "");
+      pBtn.textContent = WALL_LABELS[wk] + " (" + getWallWidthCm(wk) + " cm)";
+      (function (key) { pBtn.addEventListener("click", function () { state.selectedWall = key; state.selectedCabId = state.walls[key][0].id; syncUI(true); }); })(wk);
+      pillsBox.appendChild(pBtn);
+    }
+    var chipsBox = doc.getElementById("kmkCabChips"); chipsBox.textContent = "";
+    for (var i = 0; lt(i, ctx.list.length); i += 1) {
+      var c = ctx.list[i], meta = CAB_TYPES[c.type] || CAB_TYPES.base_doors;
+      var chip = doc.createElement("button");
+      chip.type = "button"; chip.className = "kmk-cab-chip" + (c.id === ctx.cab.id ? " is-active" : "");
+      chip.textContent = "#" + (i + 1) + " " + meta.short + " \u2022 " + c.widthCm + " cm";
+      (function (id) { chip.addEventListener("click", function () { state.selectedCabId = id; syncUI(true); }); })(c.id);
+      chipsBox.appendChild(chip);
+    }
+    var selMeta = CAB_TYPES[ctx.cab.type] || CAB_TYPES.base_doors;
+    doc.getElementById("kmkCabBadge").textContent = "#" + (ctx.index + 1) + " \u2022 " + WALL_LABELS[ctx.wallKey];
+    doc.getElementById("kmkHudSelText").textContent = "Wybrana: #" + (ctx.index + 1) + " " + selMeta.short + " \u2022 " + WALL_LABELS[ctx.wallKey] + " \u2022 " + ctx.cab.widthCm + " cm";
+    doc.getElementById("kmkCabType").value = ctx.cab.type;
+    doc.getElementById("kmkCabWidth").value = String(ctx.cab.widthCm);
+    doc.getElementById("kmkCabWidthVal").textContent = ctx.cab.widthCm + " cm";
+    doc.getElementById("kmkCabUpper").value = ctx.cab.upperType;
+    doc.getElementById("kmkCabOverride").value = ctx.cab.frontOverride || "default";
+    doc.getElementById("kmkUpperWrap").hidden = selMeta.isTower || ctx.wallKey === "ISLAND";
+
+    var wpBox = doc.getElementById("kmkWidthPresets"); wpBox.textContent = "";
+    for (var p = 0; lt(p, WIDTH_PRESETS.length); p += 1) {
+      var val = WIDTH_PRESETS[p], wb = doc.createElement("button");
+      wb.type = "button"; wb.className = "kmk-w-btn" + (ctx.cab.widthCm === val ? " is-active" : "");
+      wb.textContent = val + " cm";
+      (function (newW) { wb.addEventListener("click", function () { pushUndo(); ctx.cab.widthCm = newW; syncUI(true); }); })(val);
+      wpBox.appendChild(wb);
+    }
+    doc.getElementById("kmkActLeft").disabled = ctx.index === 0;
+    doc.getElementById("kmkActRight").disabled = ctx.index === ctx.list.length - 1;
+    doc.getElementById("kmkActDel").disabled = le(ctx.list.length, 1);
+    doc.getElementById("kmkActUndo").disabled = undoStack.length === 0;
+    doc.getElementById("kmkBtnUndoTop").disabled = undoStack.length === 0;
+  }
+
+  function renderSwatches(containerId, list, activeId, onPick) {
+    var box = doc.getElementById(containerId); if (!box) { return; }
+    box.textContent = "";
+    for (var i = 0; lt(i, list.length); i += 1) {
+      var item = list[i], btn = doc.createElement("button");
+      btn.type = "button"; btn.className = "kmk-swatch" + (item.id === activeId ? " is-active" : "");
+      btn.setAttribute("aria-pressed", item.id === activeId ? "true" : "false");
+      var dot = doc.createElement("span"); dot.className = "kmk-swatch-dot"; dot.style.backgroundColor = item.hex;
+      var info = doc.createElement("span"); info.textContent = item.name;
+      var meta = doc.createElement("span"); meta.className = "kmk-swatch-meta"; meta.textContent = item.code;
+      info.appendChild(meta); btn.appendChild(dot); btn.appendChild(info);
+      (function (chosenId) { btn.addEventListener("click", function () { onPick(chosenId); }); })(item.id);
+      box.appendChild(btn);
+    }
+  }
+
+  function renderModuleSummaryList() {
+    var active = getActiveWallKeys(), ul = doc.getElementById("kmkModList"), stats = computeStats();
+    doc.getElementById("kmkModSummary").textContent = "Zestawienie zaprojektowanych szafek (" + stats.count + " modułów • " + stats.mb + " mb)";
+    ul.textContent = "";
+    for (var w = 0; lt(w, active.length); w += 1) {
+      var wk = active[w], arr = state.walls[wk];
+      for (var i = 0; lt(i, arr.length); i += 1) {
+        var c = arr[i], meta = CAB_TYPES[c.type] || CAB_TYPES.base_doors, li = doc.createElement("li");
+        var extra = (meta.isTower || wk === "ISLAND") ? "" : (" | Góra: " + (UPPER_LABELS[c.upperType] || ""));
+        li.textContent = WALL_LABELS[wk] + " #" + (i + 1) + ": " + meta.label + " (" + c.widthCm + " cm)" + extra;
+        ul.appendChild(li);
+      }
+    }
+  }
+
+  function switchStep(stepNum) {
+    state.step = String(stepNum);
+    var stepBtns = root.querySelectorAll("[data-kmk-step]");
+    for (var a = 0; lt(a, stepBtns.length); a += 1) {
+      var on = stepBtns[a].getAttribute("data-kmk-step") === state.step;
+      stepBtns[a].classList.toggle("is-active", on);
+      stepBtns[a].setAttribute("aria-selected", on ? "true" : "false");
+    }
+    var panes = root.querySelectorAll("[data-kmk-pane]");
+    for (var p = 0; lt(p, panes.length); p += 1) { panes[p].hidden = panes[p].getAttribute("data-kmk-pane") !== state.step; }
+  }
+
+  function syncUI(rebuildScene) {
+    ensureValidSelection();
+    var stats = computeStats(), price = computePriceRange(), rozrysUrl = buildRozrysUrl(), alerts = computeDrcAlerts();
+    doc.getElementById("kmkHeight").value = String(state.height);
+    doc.getElementById("kmkHeightVal").textContent = state.height + " cm";
+    doc.getElementById("kmkIsland").checked = state.island;
+    doc.getElementById("kmkHardware").value = state.hardware;
+    doc.getElementById("kmkHandles").value = state.handles;
+    doc.getElementById("kmkCity").value = state.city;
+    doc.getElementById("kmkCityAlert").hidden = !OVER_50_CITIES[state.city];
+
+    var layoutBtns = root.querySelectorAll("[data-kmk-layout]");
+    for (var l = 0; lt(l, layoutBtns.length); l += 1) { layoutBtns[l].classList.toggle("is-active", layoutBtns[l].getAttribute("data-kmk-layout") === state.layout); }
+    var ledBtns = root.querySelectorAll("[data-kmk-led]");
+    for (var lb = 0; lt(lb, ledBtns.length); lb += 1) { ledBtns[lb].classList.toggle("is-active", ledBtns[lb].getAttribute("data-kmk-led") === state.ledMode); }
+
+    doc.getElementById("kmkHudDims").textContent = "Układ " + state.layout + " \u2022 " + stats.mb.toLocaleString("pl-PL") + " mb \u2022 Wys. " + state.height + " cm";
+    doc.getElementById("kmkHudLed").textContent = state.ledMode === "off" ? "Bez COB LED" : ("COB LED " + state.ledMode.toUpperCase());
+    doc.getElementById("kmkStatMb").textContent = stats.mb.toLocaleString("pl-PL") + " mb \u2022 " + stats.count + " modułów";
+    doc.getElementById("kmkStatHw").textContent = state.hardware === "blum" ? "Blum + obrzeża PUR" : "GTV Super-Slim 14 mm + PUR";
+    doc.getElementById("kmkPriceRange").textContent = price.text;
+
+    var drcBox = doc.getElementById("kmkDrcBar"); drcBox.textContent = "";
+    for (var di = 0; lt(di, alerts.length); di += 1) {
+      var sp = doc.createElement("span");
+      sp.className = "kmk-drc-pill" + (alerts[di].lvl !== "ok" ? (" is-" + alerts[di].lvl) : "");
+      sp.textContent = alerts[di].txt;
+      drcBox.appendChild(sp);
+    }
+
+    var drawersBtn = doc.getElementById("kmkBtnDrawers");
+    drawersBtn.classList.toggle("is-active", state.drawersOpen);
+    drawersBtn.textContent = state.drawersOpen ? "Zamknij szuflady / cargo" : "Wysuń szuflady / cargo";
+    var moodBtn = doc.getElementById("kmkBtnMood");
+    moodBtn.classList.toggle("is-active", state.eveningMode);
+    moodBtn.textContent = state.eveningMode ? "Tryb: Wieczór (LED)" : "Tryb: Dzień";
+
+    var lockBtn = doc.getElementById("kmkBtnTouchLock"), canvasWrap = doc.getElementById("kmkCanvasWrap");
+    lockBtn.classList.toggle("is-active", state.touchRotate);
+    lockBtn.textContent = state.touchRotate ? "Obrót 3D: Włączony" : "Obrót 3D: Wyłączony";
+    canvasWrap.classList.toggle("is-scroll-unlocked", !state.touchRotate);
+    canvasWrap.classList.toggle("is-rotate", state.touchRotate);
+    if (controls) { controls.enabled = state.touchRotate; }
+
+    renderCabinetEditor(); renderModuleSummaryList();
+    renderSwatches("kmkSwatchesLower", FRONT_DECORS, state.lowerDecor, function (id) { state.lowerDecor = id; syncUI(true); });
+    renderSwatches("kmkSwatchesUpper", FRONT_DECORS, state.upperDecor, function (id) { state.upperDecor = id; syncUI(true); });
+    renderSwatches("kmkSwatchesTop", TOP_DECORS, state.topDecor, function (id) { state.topDecor = id; syncUI(true); });
+
+    var msg = buildSummaryMessage(rozrysUrl);
+    doc.getElementById("kmkBtnWa").href = "https://wa.me/48500310600?text=" + encodeURIComponent(msg);
+    doc.getElementById("kmkBtnMail").href = "mailto:info@kaszmir-meble.pl?bcc=montaz.glogow@gmail.com&subject="
+      + encodeURIComponent("Wycena kuchni 3D (" + state.layout + ", " + stats.count + " szafek) — Kaszmir Meble")
+      + "&body=" + encodeURIComponent(msg);
+    if (rebuildScene) { buildKitchen3D(); }
+  }
+
+  function legacyCopy(text, okMsg) {
+    var st = doc.getElementById("kmkStatus"), ta = doc.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    doc.body.appendChild(ta); ta.focus(); ta.select();
+    try { doc.execCommand("copy"); if (st) { st.textContent = okMsg; } }
+    catch (e) { if (st) { st.textContent = "Użyj przycisków WhatsApp lub E-mail powyżej."; } }
+    doc.body.removeChild(ta);
+  }
+
+  function copyTextSafe(text, okMsg) {
+    var st = doc.getElementById("kmkStatus");
+    if (win.navigator && win.navigator.clipboard && win.navigator.clipboard.writeText) {
+      win.navigator.clipboard.writeText(text).then(function () {
+        if (st) { st.textContent = okMsg; }
+      }, function () { legacyCopy(text, okMsg); });
+    } else { legacyCopy(text, okMsg); }
+  }
+
+  function bindEvents() {
+    var stepBtns = root.querySelectorAll("[data-kmk-step]");
+    for (var s = 0; lt(s, stepBtns.length); s += 1) { stepBtns[s].addEventListener("click", function () { switchStep(this.getAttribute("data-kmk-step")); }); }
+    var presetBtns = root.querySelectorAll("[data-kmk-preset]");
+    for (var pr = 0; lt(pr, presetBtns.length); pr += 1) { presetBtns[pr].addEventListener("click", function () { applyPreset(this.getAttribute("data-kmk-preset"), true); }); }
+    var layoutBtns = root.querySelectorAll("[data-kmk-layout]");
+    for (var l = 0; lt(l, layoutBtns.length); l += 1) { layoutBtns[l].addEventListener("click", function () { pushUndo(); state.layout = this.getAttribute("data-kmk-layout"); syncUI(true); fitCamera(); }); }
+    var ledBtns = root.querySelectorAll("[data-kmk-led]");
+    for (var k = 0; lt(k, ledBtns.length); k += 1) {
+      ledBtns[k].addEventListener("click", function () { state.ledMode = this.getAttribute("data-kmk-led"); syncUI(true); });
+    }
+    doc.getElementById("kmkHeight").addEventListener("input", function () { var v = parseInt(this.value, 10); state.height = isNaN(v) ? 260 : v; syncUI(true); });
+    doc.getElementById("kmkIsland").addEventListener("change", function () { pushUndo(); state.island = this.checked; syncUI(true); fitCamera(); });
+    doc.getElementById("kmkActLeft").addEventListener("click", function () { var ctx = getSelectedContext(); if (ctx.index === 0) { return; } pushUndo(); var tmp = ctx.list[ctx.index - 1]; ctx.list[ctx.index - 1] = ctx.list[ctx.index]; ctx.list[ctx.index] = tmp; syncUI(true); });
+    doc.getElementById("kmkActRight").addEventListener("click", function () { var ctx = getSelectedContext(); if (ctx.index === ctx.list.length - 1) { return; } pushUndo(); var tmp = ctx.list[ctx.index + 1]; ctx.list[ctx.index + 1] = ctx.list[ctx.index]; ctx.list[ctx.index] = tmp; syncUI(true); });
+    doc.getElementById("kmkActAdd").addEventListener("click", function () { var ctx = getSelectedContext(); pushUndo(); var nc = mkCab("base_drawers", 60, ctx.wallKey === "ISLAND" ? "none" : "double"); ctx.list.splice(ctx.index + 1, 0, nc); state.selectedCabId = nc.id; syncUI(true); });
+    doc.getElementById("kmkActDup").addEventListener("click", function () { var ctx = getSelectedContext(); pushUndo(); var cc = mkCab(ctx.cab.type, ctx.cab.widthCm, ctx.cab.upperType, ctx.cab.frontOverride); ctx.list.splice(ctx.index + 1, 0, cc); state.selectedCabId = cc.id; syncUI(true); });
+    doc.getElementById("kmkActDel").addEventListener("click", function () { var ctx = getSelectedContext(); if (le(ctx.list.length, 1)) { return; } pushUndo(); ctx.list.splice(ctx.index, 1); state.selectedCabId = ctx.list[Math.min(ctx.index, ctx.list.length - 1)].id; syncUI(true); });
+    doc.getElementById("kmkActUndo").addEventListener("click", performUndo);
+    doc.getElementById("kmkBtnUndoTop").addEventListener("click", performUndo);
+    doc.getElementById("kmkCabType").addEventListener("change", function () {
+      var ctx = getSelectedContext(); pushUndo(); ctx.cab.type = this.value;
+      if (ctx.cab.type === "base_cargo" && gt(ctx.cab.widthCm, 30)) { ctx.cab.widthCm = 20; }
+      if (ctx.cab.type === "base_dishwasher" && ctx.cab.widthCm !== 45 && ctx.cab.widthCm !== 60) { ctx.cab.widthCm = 60; }
+      if (ctx.cab.type === "base_hob" && ctx.wallKey !== "ISLAND") { ctx.cab.upperType = "hood"; }
+      syncUI(true);
+    });
+    doc.getElementById("kmkCabWidth").addEventListener("input", function () { var v = parseInt(this.value, 10); getSelectedContext().cab.widthCm = isNaN(v) ? 60 : v; syncUI(true); });
+    doc.getElementById("kmkCabUpper").addEventListener("change", function () { pushUndo(); getSelectedContext().cab.upperType = this.value; syncUI(true); });
+    doc.getElementById("kmkCabOverride").addEventListener("change", function () { pushUndo(); getSelectedContext().cab.frontOverride = this.value; syncUI(true); });
+    doc.getElementById("kmkHardware").addEventListener("change", function () { state.hardware = this.value; syncUI(false); });
+    doc.getElementById("kmkHandles").addEventListener("change", function () { state.handles = this.value; syncUI(true); });
+    doc.getElementById("kmkCity").addEventListener("change", function () { state.city = this.value; syncUI(false); });
+    doc.getElementById("kmkBundle").addEventListener("change", function () { state.bundle = this.checked; syncUI(false); });
+    doc.getElementById("kmkNote").addEventListener("input", function () { state.note = this.value; syncUI(false); });
+    doc.getElementById("kmkBtnDrawers").addEventListener("click", function () { state.drawersOpen = !state.drawersOpen; syncUI(true); });
+    doc.getElementById("kmkBtnMood").addEventListener("click", function () { state.eveningMode = !state.eveningMode; syncUI(true); });
+    doc.getElementById("kmkBtnResetCam").addEventListener("click", fitCamera);
+    doc.getElementById("kmkBtnTouchLock").addEventListener("click", function () { state.touchRotate = !state.touchRotate; syncUI(false); });
+    doc.getElementById("kmkBtnCopy").addEventListener("click", function () { copyTextSafe(buildSummaryMessage(buildRozrysUrl()), "Skopiowano podsumowanie projektu do schowka."); });
+    doc.getElementById("kmkBtnCopyRozrys").addEventListener("click", function () { copyTextSafe(buildRozrysUrl(), "Skopiowano link #proj z listą szafek dla /rozrys-pro."); });
+  }
+
+  bindEvents();
+  applyPreset("monolit_i", false);
+  if (importHashOnLoad()) { syncUI(true); fitCamera(); }
+
+  function startEngine() {
+    var attempts = 0;
+    function bootThree() {
+      if (typeof win.THREE !== "undefined") { initThreeEngine(); return; }
+      attempts += 1;
+      if (lt(attempts, 25)) { win.setTimeout(bootThree, 180); } else { initThreeEngine(); }
+    }
+    bootThree();
+  }
+  if (doc.readyState === "complete") { startEngine(); } else { win.addEventListener("load", startEngine); }
+})(window, document);
+</script>
+</div>
+<!-- KONIEC: KASZMIR MEBLE — KONFIGURATOR KUCHNI 3D FINAL v6.3 -->

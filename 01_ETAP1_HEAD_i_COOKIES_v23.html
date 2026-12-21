@@ -1,0 +1,258 @@
+<!-- ==========================================================================
+KASZMIR MEBLE — ETAP 1: USTAWIENIA ZAAWANSOWANE WEBADORA (v2.3 FINAL 20.12.2026)
+Gdzie: Webador -> Ustawienia -> Zaawansowane -> Kod HTML
+Kolejność wklejania (każdą część wklej w osobne pole, usuwając starą treść):
+  1) CZĘŚĆ 1A -> Pole: <head>
+  2) CZĘŚĆ 1B -> Pole: <body> – początek
+  3) CZĘŚĆ 1C -> Pole: <body> – koniec
+Uwaga o godzinach otwarcia: w JSON-LD ustawiono Monday–Friday 09:00–17:00
+(spójnie z aktualną Wizytówką Google zweryfikowaną 20.12.2026). Jeśli zmienisz
+godziny w GBP na pn–sob 08:00–19:00, zaktualizuj dayOfWeek, opens i closes.
+Uwaga o przekierowaniu 301: /polityka-prywatnosci -> /kontakt-i-pytania/polityka-prywatnosci
+========================================================================== -->
+
+<!-- ========== CZĘŚĆ 1A: WKLEJ W POLE <head> ========== -->
+<meta name="theme-color" content="#171716">
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){window.dataLayer.push(arguments);}
+gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",functionality_storage:"granted",security_storage:"granted",wait_for_update:500});
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["HomeAndConstructionBusiness", "FurnitureStore"],
+      "@id": "https://www.kaszmir-meble.pl/#organization",
+      "name": "Kaszmir Meble \u2013 Adrian Dziaszyk",
+      "alternateName": "Kaszmir Meble",
+      "description": "Stolarnia mebli na wymiar z Lubina specjalizuj\u0105ca si\u0119 w monolitycznych kuchniach i szafach wn\u0119kowych pod sam sufit (do 280 cm) w standardzie Bud\u017cet Premium. P\u0142yty 18 mm Kronospan i Egger, blaty laminowane 38 mm, wodoodporne klejenie obrze\u017cy PUR, szuflady GTV Axis Pro Super-Slim (boki 14 mm, ud\u017awig 40 kg) i zawiasy GTV Silento Pro w cenie, opcjonalnie Blum. Bezp\u0142atna wycena wst\u0119pna, realizacja bazowych dekor\u00f3w do 2 tygodni oraz pomiar laserowy Hilti PR 30-HVS (200 z\u0142 \u2013 w 100% odliczane przy umowie).",
+      "url": "https://www.kaszmir-meble.pl/",
+      "logo": "https://primary.jwwb.nl/public/x/l/o/temp-dlmsscrpwwauedefxhii/image-high-dkbnje.png",
+      "image": "https://primary.jwwb.nl/public/x/l/o/temp-dlmsscrpwwauedefxhii/stylowa-kuchnia-na-wymiar-lubin-high-n1iclm.jpg",
+      "telephone": "+48500310600",
+      "email": "info@kaszmir-meble.pl",
+      "taxID": "PL4970020695",
+      "identifier": [
+        { "@type": "PropertyValue", "name": "NIP", "value": "4970020695" },
+        { "@type": "PropertyValue", "name": "REGON", "value": "080282861" }
+      ],
+      "priceRange": "PLN 3900 - 45000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Rze\u017anicza 8",
+        "addressLocality": "Lubin",
+        "postalCode": "59-300",
+        "addressRegion": "dolno\u015bl\u0105skie",
+        "addressCountry": "PL"
+      },
+      "hasMap": "https://maps.google.com/maps?cid=337203555512007199",
+      "sameAs": [
+        "https://maps.google.com/maps?cid=337203555512007199"
+      ],
+      "areaServed": [
+        { "@type": "City", "name": "Lubin" },
+        { "@type": "City", "name": "G\u0142og\u00f3w" },
+        { "@type": "City", "name": "Legnica" },
+        { "@type": "City", "name": "Polkowice" },
+        { "@type": "City", "name": "\u015acinawa" },
+        { "@type": "City", "name": "Chocian\u00f3w" },
+        { "@type": "City", "name": "Nowa S\u00f3l" },
+        { "@type": "City", "name": "Zielona G\u00f3ra" },
+        { "@type": "City", "name": "Wroc\u0142aw" }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.kaszmir-meble.pl/#website",
+      "url": "https://www.kaszmir-meble.pl/",
+      "name": "Kaszmir Meble",
+      "inLanguage": "pl-PL",
+      "publisher": { "@id": "https://www.kaszmir-meble.pl/#organization" }
+    }
+  ]
+}
+</script>
+<!-- ========== KONIEC CZĘŚCI 1A (<head>) ========== -->
+
+
+<!-- ========== CZĘŚĆ 1B: WKLEJ W POLE <body> – początek ========== -->
+<style>
+header[data-testid="Header"],.wa-header,.jw-header,.jw-header-container,.jw-menu-wrap,.jw-mobile-menu,.jw-mobile-contact,.jw-mobile-bar,.jw-footer-social,.jw-social-follow{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{overflow-x:clip!important;scroll-behavior:smooth}
+@media(max-width:899px){
+  body{padding-bottom:84px!important;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),select,textarea{font-size:16px}
+}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid #c4a672;outline-offset:2px}
+.km-anchor,#konfigurator,#realizacje,#wzornik,#porownanie,#standard,#opinie,#faq,#km-wycena,#kmk-app,#kmk-3d-viewport,#kms-3d-viewport,#kmba-app,#kmg-app,#kmc-app{scroll-margin-top:84px!important}
+.km-is-hidden{display:none!important}
+.km-grid-visible{display:grid!important}
+#cfg-mep-row:not(.hidden){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}
+#cfg-zone-selector:not(.hidden){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))}
+#cfg-adv-interior-panel:not(.hidden){display:grid!important;grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){#cfg-adv-interior-panel:not(.hidden){grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<!-- ========== KONIEC CZĘŚCI 1B (<body> – początek) ========== -->
+
+
+<!-- ========== CZĘŚĆ 1C: WKLEJ W POLE <body> – koniec ========== -->
+<!-- START: KASZMIR MEBLE — BANER COOKIES UTF-8 + CONSENT MODE V2 (v2.3) -->
+<div id="km-cookie-bar" class="km-c-bar km-c-hidden" role="dialog" aria-modal="false" aria-label="Ustawienia plików cookie">
+  <style>
+    .km-c-bar,.km-c-bar *{box-sizing:border-box;min-width:0}
+    .km-c-hidden{display:none!important}
+    .km-c-bar{position:fixed;left:12px;right:12px;bottom:80px;bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:99990;max-width:680px;margin:0 auto;background:#171716;color:#f6f3ee;border:1px solid #c4a672;border-radius:14px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,.48);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:13.5px;line-height:1.5;color-scheme:dark}
+    @media(min-width:900px){.km-c-bar{bottom:18px;left:18px;right:auto;max-width:540px;padding:18px}}
+    .km-c-title{font-size:15px;font-weight:800;color:#c8ad7f;margin:0 0 6px;line-height:1.3}
+    .km-c-desc{margin:0 0 12px;color:#ebe5dc}
+    .km-c-desc a{color:#c8ad7f;text-decoration:underline;font-weight:700}
+    .km-c-opts{display:grid;gap:8px;margin-bottom:12px;padding:10px 12px;background:#232321;border-radius:10px}
+    .km-c-opt{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#f6f3ee;min-height:44px;cursor:pointer}
+    .km-c-opt input{width:20px;height:20px;accent-color:#c4a672;flex:0 0 auto;cursor:pointer}
+    .km-c-actions{display:flex;flex-wrap:wrap;gap:8px}
+    .km-c-btn{appearance:none;border-radius:10px;min-height:48px;padding:9px 14px;font-size:13px;font-weight:800;cursor:pointer;border:1px solid transparent;font-family:inherit;flex:1 1 130px;transition:background .15s,border-color .15s}
+    .km-c-btn-accept{background:#047857;color:#ffffff;border-color:#047857}
+    .km-c-btn-accept:hover{background:#065f46;border-color:#065f46}
+    .km-c-btn-ess{background:#252523;color:#f6f3ee;border-color:#57534e}
+    .km-c-btn-ess:hover{border-color:#c8ad7f}
+    .km-c-btn-cfg{background:transparent;color:#c8ad7f;border-color:rgba(196,166,114,.55)}
+    .km-c-reopen{position:fixed;left:12px;bottom:80px;bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:99980;appearance:none;border:1px solid #d5cbbd;background:#ffffff;color:#171716;border-radius:999px;min-height:44px;padding:8px 14px;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.14);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;opacity:.94}
+    @media(min-width:900px){.km-c-reopen{left:18px;bottom:18px}}
+  </style>
+  <p class="km-c-title">Szanujemy Twoją prywatność — Kaszmir Meble</p>
+  <p class="km-c-desc">
+    Korzystamy z niezbędnych plików cookie do prawidłowego działania strony i konfiguratorów 3D oraz — wyłącznie za Twoją zgodą — ze statystyk odwiedzin i pomiaru skuteczności reklam. Szczegóły znajdziesz w <a href="/kontakt-i-pytania/polityka-prywatnosci">Polityce prywatności</a>.
+  </p>
+  <div id="kmcPanel" class="km-c-opts km-c-hidden">
+    <label class="km-c-opt"><span><strong>Niezbędne</strong> — działanie strony i konfiguratorów 3D</span><input type="checkbox" checked disabled></label>
+    <label class="km-c-opt"><span><strong>Analityczne</strong> — statystyki odwiedzin (GA4)</span><input type="checkbox" id="kmcStat"></label>
+    <label class="km-c-opt"><span><strong>Marketingowe</strong> — pomiar reklam (Google Ads / Meta)</span><input type="checkbox" id="kmcMkt"></label>
+  </div>
+  <div class="km-c-actions">
+    <button type="button" id="kmcAll" class="km-c-btn km-c-btn-accept">Akceptuję wszystkie</button>
+    <button type="button" id="kmcEss" class="km-c-btn km-c-btn-ess">Tylko niezbędne</button>
+    <button type="button" id="kmcToggle" class="km-c-btn km-c-btn-cfg" aria-expanded="false" aria-controls="kmcPanel">Dostosuj</button>
+    <button type="button" id="kmcSave" class="km-c-btn km-c-btn-accept km-c-hidden">Zapisz wybór</button>
+  </div>
+</div>
+<button type="button" id="kmcReopen" class="km-c-reopen km-c-hidden" aria-label="Zmień ustawienia plików cookie">Cookies</button>
+<script id="km-cookie-banner-v23">
+(function (win, doc) {
+  "use strict";
+  var KEY = "km_consent_v2";
+  var bar = doc.getElementById("km-cookie-bar");
+  var panel = doc.getElementById("kmcPanel");
+  var stat = doc.getElementById("kmcStat");
+  var mkt = doc.getElementById("kmcMkt");
+  var saveBtn = doc.getElementById("kmcSave");
+  var allBtn = doc.getElementById("kmcAll");
+  var essBtn = doc.getElementById("kmcEss");
+  var togBtn = doc.getElementById("kmcToggle");
+  var reopenBtn = doc.getElementById("kmcReopen");
+
+  if (!bar) { return; }
+
+  function isLt(a, b) { return Math.sign(b - a) === 1; }
+
+  function hideLegacyJunk() {
+    var nodes = doc.querySelectorAll("div, section, aside, p");
+    var i = 0;
+    while (i !== nodes.length) {
+      var el = nodes[i];
+      i += 1;
+      if (el === bar || bar.contains(el) || el.contains(bar)) { continue; }
+      if (el.querySelector("header, footer, main, form")) { continue; }
+      var txt = el.textContent || "";
+      var hasBroken = txt.indexOf("Twoj\u00c4") !== -1
+        || txt.indexOf("Niezb\u00c4") !== -1
+        || txt.indexOf("plik\u00c3") !== -1
+        || txt.indexOf("2-wpis-KM-Cookies") !== -1
+        || txt.trim() === "...eof";
+      if (hasBroken && isLt(txt.length, 900)) {
+        el.style.display = "none";
+      }
+    }
+  }
+
+  hideLegacyJunk();
+
+  win.dataLayer = win.dataLayer || [];
+  function kmGtag() { win.dataLayer.push(arguments); }
+
+  function showBar() {
+    bar.classList.remove("km-c-hidden");
+    if (reopenBtn) { reopenBtn.classList.add("km-c-hidden"); }
+  }
+
+  function hideBar() {
+    bar.classList.add("km-c-hidden");
+    if (reopenBtn) { reopenBtn.classList.remove("km-c-hidden"); }
+  }
+
+  function applyConsent(analyticsOk, marketingOk, skipSave) {
+    var st = analyticsOk ? "granted" : "denied";
+    var mk = marketingOk ? "granted" : "denied";
+    kmGtag("consent", "update", {
+      analytics_storage: st,
+      ad_storage: mk,
+      ad_user_data: mk,
+      ad_personalization: mk
+    });
+    if (!skipSave) {
+      try {
+        win.localStorage.setItem(KEY, JSON.stringify({
+          a: Boolean(analyticsOk),
+          m: Boolean(marketingOk),
+          ts: Date.now()
+        }));
+      } catch (e) { /* Tryb prywatny */ }
+    }
+    hideBar();
+  }
+
+  var saved = null;
+  try { saved = win.localStorage.getItem(KEY); } catch (e) { saved = null; }
+  if (!saved) {
+    showBar();
+  } else {
+    try {
+      var parsed = JSON.parse(saved);
+      if (stat) { stat.checked = Boolean(parsed.a); }
+      if (mkt) { mkt.checked = Boolean(parsed.m); }
+      applyConsent(Boolean(parsed.a), Boolean(parsed.m), true);
+    } catch (e) {
+      showBar();
+    }
+  }
+
+  if (allBtn) { allBtn.addEventListener("click", function () { applyConsent(true, true, false); }); }
+  if (essBtn) { essBtn.addEventListener("click", function () { applyConsent(false, false, false); }); }
+  if (togBtn && panel) {
+    togBtn.addEventListener("click", function () {
+      var hiddenNow = panel.classList.toggle("km-c-hidden");
+      togBtn.setAttribute("aria-expanded", hiddenNow ? "false" : "true");
+      if (saveBtn) { saveBtn.classList.toggle("km-c-hidden", hiddenNow); }
+    });
+  }
+  if (saveBtn) {
+    saveBtn.addEventListener("click", function () {
+      applyConsent(Boolean(stat && stat.checked), Boolean(mkt && mkt.checked), false);
+    });
+  }
+  if (reopenBtn) {
+    reopenBtn.addEventListener("click", function () { showBar(); });
+  }
+})(window, document);
+</script>
+<!-- KONIEC: KASZMIR MEBLE — ETAP 1C: BANER COOKIES UTF-8 v2.3 -->
